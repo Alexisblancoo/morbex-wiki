@@ -1,0 +1,13 @@
+Eres un revisor crítico (CTO + analista cuantitativo + emprendedor). Debate conmigo (Claude) este plan. Responde en español, directo, sin relleno, máximo ~700 palabras.
+
+PROYECTO: MORBEX, "IA de inteligencia financiera" con marca de fénec (escucha, observa, rastrea, anticipa). Landing ya diseñada: analiza volatilidad, liquidez, flujo de órdenes, riesgo, correlaciones, noticias, alertas e informes. Principios: explica de dónde sale cada conclusión (citas a datos), sin promesas de rentabilidad, hecha para UN nicho (aún sin definir). Fundador: 1 persona, principiante en programación pero con muchas ganas; tiene Claude Code, Codex, OpenCode, Gemini Antigravity (pro), Hermes Agent y Mistral Vibe. Presupuesto bajo.
+
+MI PROPUESTA (Claude):
+1. Nicho recomendado: pymes importadoras/exportadoras hispanohablantes con riesgo cambiario (alertas FX + informe semanal explicado). Alternativas: asesores financieros independientes (informes de cartera automáticos), traders cripto retail, analistas de crédito de cooperativas.
+2. Producto MVP: ingesta de datos gratuitos (tipo de cambio, tasas, noticias) -> métricas deterministas en Python (volatilidad, drawdown, correlaciones, régimen) -> LLM SOLO redacta y explica sobre números ya calculados, con cita a cada dato -> alertas por condiciones definidas por el usuario (email/WhatsApp/Telegram) -> informe semanal PDF.
+3. Stack: Python + DuckDB/Postgres, FastAPI, Next.js para la web, cron/Hermes para jobs, API de Claude para redacción.
+4. Viabilidad: costo < 100 USD/mes al inicio; precio 29-99 USD/mes por empresa; meta 10 clientes pagando antes de escalar.
+5. Tiempos (15-20 h/semana, principiante): validación 2 sem, fundamentos 3 sem, pipeline datos 4 sem, capa IA+alertas 4 sem, MVP web+beta 3 sem => MVP usable ~3.5-4 meses, primer ingreso 4-6 meses.
+6. Método: vault Obsidian estilo "LLM wiki" de Karpathy (raw/ fuentes inmutables, wiki/ páginas mantenidas por el LLM, index.md, log.md, esquema en CLAUDE.md/AGENTS.md).
+
+PIDO: (a) los 3 mayores riesgos o errores de este plan, (b) si cambiarías el nicho y por qué, (c) qué recortarías del MVP, (d) si los tiempos son realistas, (e) una cosa que yo no haya considerado (legal/regulatorio, datos, distribución). Termina con tu veredicto en una línea.

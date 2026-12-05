@@ -1,0 +1,26 @@
+---
+type: decision
+status: activo
+created: 2026-12-04
+tags: [decisiones]
+---
+# Registro de decisiones
+
+| # | Fecha | Decisión | Opciones | Elegido | Motivo | Estado |
+|---|---|---|---|---|---|---|
+| 1 | 2026-12-04 | Nicho | Ver [[Nicho - candidatos]] | **Pymes e importadores de Santa Cruz frente al tipo de cambio flexible** | El fundador está en Santa Cruz; el dolor es nuevo, diario y con datos públicos ([[Bolivia - contexto cambiario]]) | **decidido (fundador)** |
+| 2 | 2026-12-04 | Memoria del proyecto | Notion / Obsidian / docs sueltos | Obsidian + método LLM wiki | Markdown local que todos los agentes leen | decidido |
+| 3 | 2026-12-04 | ¿Quién calcula los números? | LLM / código | Código Python; el LLM solo redacta con citas | "Explica, no adivina" | decidido |
+| 4 | 2026-12-04 | Primer canal | Email / Telegram / WhatsApp | Telegram (canal público + bot) | Gratis y rápido | ~~decidido~~ reemplazada por la nº 10 |
+| 5 | 2026-12-04 | Concierge vs automatizar | Informe a mano / bot automático | **Automatizar primero** | Decisión del fundador; no tiene contactos | **decidido (fundador)** |
+| 6 | 2026-12-04 | Validación sin contactos | Entrevistas / canal público | Canal público "Pulso cambiario" + `/quiero_alerta` | Debate 002: medir solicitudes, no solo suscriptores | propuesto |
+| 7 | 2026-12-04 | LLM en el bot v1 | Con LLM / sin LLM | Sin LLM en la v1 (plantilla fija); con LLM y validador en la v2 | Debate 002: evitar explicaciones inventadas | propuesto |
+| 8 | 2026-12-04 | Archivos de marca | — | Se quedan el logo del fénec, la identidad visual (última versión), la landing y el PDF. Los logos MV e insecto, la identidad vieja y la pintura de tulipanes fueron a la Papelera | Limpieza pedida por el fundador | hecho |
+| 9 | 2026-12-04 | ¿Cuándo se publica? | Publicar pronto / producto sólido primero | **Producto sólido primero**: nada público hasta que el motor sea confiable | Decisión del fundador | **decidido (fundador)** |
+| 10 | 2026-12-04 | Canal de entrega | Telegram / WhatsApp / web / email | Telegram privado (@Morbex_bot) para pruebas → web pública → WhatsApp para el plan pago. Ver [[Canales de entrega]] | El fundador creó el bot y aceptó Telegram para pruebas | **decidido (fundador)** |
+| 11 | 2026-12-04 | Repo de código | — | GitHub privado `Alexisblancoo/morbex` en `code/` | Autorizado por el fundador | hecho |
+| 12 | 2026-12-04 | Automatización diaria | PC del fundador / GitHub Actions / Hermes | GitHub Actions, 08:00 Bolivia | Gratis y no necesita la PC prendida | **decidido (fundador)** |
+| 13 | 2026-12-04 | Fuente P2P | Binance directo / CriptoYa | CriptoYa, mediana simple entre plataformas | Debate 003: agregador documentado > endpoint no oficial; mediana simple > ponderada | decidido (Claude + Codex, delegado por el fundador) |
+| 14 | 2026-12-04 | Gráficos | 1 / 2 gráficos | 1: TCO vs P2P, 45 días | Debate 003: lo que responde "¿cuánto me cuesta el dólar?" | decidido (Claude + Codex) |
+| 15 | 2026-12-04 | Auditoría | código corto / manifiesto | Manifiesto JSON diario + código corto | Debate 003: hace reproducible cada número | decidido (Claude + Codex) |
+| 16 | 2026-12-05 | Confiabilidad del envío diario | 1 cron / cron + respaldos / servidor propio | 3 crons (08:07, 08:41, 09:53 BOT) + "ya enviado hoy" según el archivo de auditoría | El cron gratis de GitHub no garantiza hora (el 04-dic llegó 8 h tarde); los respaldos no cuestan y nunca duplican | decidido (Claude, delegado por el fundador) |
