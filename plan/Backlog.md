@@ -126,3 +126,7 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [x] Biblioteca lote 5 (historia de Bolivia, sectores cruceños, IA, startups) · AG + OC + CX
 - [ ] Monitor de cambios normativos: el BCB no publica un listado de resoluciones fácil de leer por código; falta encontrar una fuente estable · CC · [[Monitor de cambios normativos]]
 
+
+## Servidor 24/7
+- [ ] Cuenta Oracle Cloud y máquina creada (fundador). Guía: [[Servidor Oracle - paso a paso]]
+- [ ] Instalar el bot en el servidor con `deploy/instalar.sh` (Claude)
