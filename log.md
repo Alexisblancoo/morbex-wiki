@@ -58,3 +58,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · Portada: la sección del bot ahora anima el proceso y trae un desglose en 4 pasos con las cuentas reales (`web/desglose.py`, con tests). El servidor Oracle se crea el lunes (fundador).
 - 2026-12-05 · Claude Code · Portada: texto de la portada que desaparecía en pantallas grandes (corregido), Baltasar enmarcado, dólar en tablero de dígitos y lectura que se entinta (ideas de React Bits, revisadas con Codex). **Beta privada** en el bot: /invitar, /usuarios, /quitar; revisada por Codex. 499 tests.
 - 2026-12-05 · Claude Code · [[Bibliotecas de animación]]: corrección sobre la licencia de React Bits (sí se puede usar en la web) y comparación con Magic UI, Aceternity, Motion Primitives, Animata, GSAP y Lenis.
+- 2026-12-05 · Claude Code · Stack web decidido: **Astro + islas de React** ([[2026-12-05 Stack web - Astro vs Next.js]]).
