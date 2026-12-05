@@ -37,6 +37,7 @@ tags: []
 ```
 
 ## Obsidian (plugins y etiquetas)
+- `mercado/` lo escribe el código (`code/src/morbex/obsidian.py`): una nota por día, el índice de cada mes y [[Mercado por mes]]. No se edita a mano. El escuchador del bot la actualiza en cada refresco; `uv run morbex obsidian historia` rellena días pasados.
 - Plugins: núcleo (Bases, Canvas, Notas diarias, Marcadores) y un solo plugin de la comunidad, **Templater**. No agregar plugins sin debate con Codex: corren código dentro del vault y se sincronizan al iPhone.
 - Etiquetas de estado: `estado/elaborar` (ampliar) y `estado/esquematizar` (dibujar en un Canvas).
 - El vault vive en `C:\MORBEX_wiki` y se sincroniza con el iPhone (Syncthing + VaultSync). Ver [[Syncthing iPhone]]. No borres `.stfolder` ni `.stignore`.

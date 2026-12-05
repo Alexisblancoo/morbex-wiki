@@ -1,0 +1,40 @@
+---
+type: moc
+status: activo
+created: 2026-10-01
+tags: [moc, mercado]
+---
+# Mercado de octubre de 2026
+Índice generado por MORBEX: una nota por día. ← [[Panel del mercado]]
+
+- [[Mercado 2026-10-01]]
+- [[Mercado 2026-10-02]]
+- [[Mercado 2026-10-03]]
+- [[Mercado 2026-10-04]]
+- [[Mercado 2026-10-05]]
+- [[Mercado 2026-10-06]]
+- [[Mercado 2026-10-07]]
+- [[Mercado 2026-10-08]]
+- [[Mercado 2026-10-09]]
+- [[Mercado 2026-10-10]]
+- [[Mercado 2026-10-11]]
+- [[Mercado 2026-10-12]]
+- [[Mercado 2026-10-13]]
+- [[Mercado 2026-10-14]]
+- [[Mercado 2026-10-15]]
+- [[Mercado 2026-10-16]]
+- [[Mercado 2026-10-17]]
+- [[Mercado 2026-10-18]]
+- [[Mercado 2026-10-19]]
+- [[Mercado 2026-10-20]]
+- [[Mercado 2026-10-21]]
+- [[Mercado 2026-10-22]]
+- [[Mercado 2026-10-23]]
+- [[Mercado 2026-10-24]]
+- [[Mercado 2026-10-25]]
+- [[Mercado 2026-10-26]]
+- [[Mercado 2026-10-27]]
+- [[Mercado 2026-10-28]]
+- [[Mercado 2026-10-29]]
+- [[Mercado 2026-10-30]]
+- [[Mercado 2026-10-31]]

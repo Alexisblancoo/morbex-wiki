@@ -1,0 +1,40 @@
+---
+type: moc
+status: activo
+created: 2026-08-01
+tags: [moc, mercado]
+---
+# Mercado de agosto de 2026
+Índice generado por MORBEX: una nota por día. ← [[Panel del mercado]]
+
+- [[Mercado 2026-08-01]]
+- [[Mercado 2026-08-02]]
+- [[Mercado 2026-08-03]]
+- [[Mercado 2026-08-04]]
+- [[Mercado 2026-08-05]]
+- [[Mercado 2026-08-06]]
+- [[Mercado 2026-08-07]]
+- [[Mercado 2026-08-08]]
+- [[Mercado 2026-08-09]]
+- [[Mercado 2026-08-10]]
+- [[Mercado 2026-08-11]]
+- [[Mercado 2026-08-12]]
+- [[Mercado 2026-08-13]]
+- [[Mercado 2026-08-14]]
+- [[Mercado 2026-08-15]]
+- [[Mercado 2026-08-16]]
+- [[Mercado 2026-08-17]]
+- [[Mercado 2026-08-18]]
+- [[Mercado 2026-08-19]]
+- [[Mercado 2026-08-20]]
+- [[Mercado 2026-08-21]]
+- [[Mercado 2026-08-22]]
+- [[Mercado 2026-08-23]]
+- [[Mercado 2026-08-24]]
+- [[Mercado 2026-08-25]]
+- [[Mercado 2026-08-26]]
+- [[Mercado 2026-08-27]]
+- [[Mercado 2026-08-28]]
+- [[Mercado 2026-08-29]]
+- [[Mercado 2026-08-30]]
+- [[Mercado 2026-08-31]]

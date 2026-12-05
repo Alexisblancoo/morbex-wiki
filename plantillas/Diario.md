@@ -18,7 +18,7 @@ Todo lo que tengas en la cabeza ahora mismo, sin ordenar.
 - [ ] 
 
 ## El dólar hoy
-Oficial: Bs  · P2P: Bs  (pregúntale a @Morbex_bot: /dolar)
+![[Mercado <% moment(tp.file.title, "YYYY-MM-DD").format("YYYY-MM-DD") %>]]
 
 ## Historia del día
 Lo que más merece recordarse de hoy.

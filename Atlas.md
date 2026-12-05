@@ -13,6 +13,9 @@ El mapa para navegar el segundo cerebro. [[index]] es el mapa técnico que leen 
 - [[Cuarto de estudio]]: qué estudiar, por nivel y por área
 - [[Escuelas de pensamiento económico]] · [[Modelos de trabajo - investigacion]]
 
+## Mercado
+- [[Panel del mercado]]: el dólar oficial, el P2P y la brecha de cada día (lo escribe MORBEX solo)
+
 ## Pensar y decidir
 - [[Refrigerador de ideas]]: ideas en reposo 2 semanas antes de evaluarlas
 - [[Decisiones]] · [[Backlog]] · [[Roadmap]]

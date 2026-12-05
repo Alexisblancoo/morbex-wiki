@@ -1,0 +1,40 @@
+---
+type: moc
+status: activo
+created: 2026-07-01
+tags: [moc, mercado]
+---
+# Mercado de julio de 2026
+Índice generado por MORBEX: una nota por día. ← [[Panel del mercado]]
+
+- [[Mercado 2026-07-01]]
+- [[Mercado 2026-07-02]]
+- [[Mercado 2026-07-03]]
+- [[Mercado 2026-07-04]]
+- [[Mercado 2026-07-05]]
+- [[Mercado 2026-07-06]]
+- [[Mercado 2026-07-07]]
+- [[Mercado 2026-07-08]]
+- [[Mercado 2026-07-09]]
+- [[Mercado 2026-07-10]]
+- [[Mercado 2026-07-11]]
+- [[Mercado 2026-07-12]]
+- [[Mercado 2026-07-13]]
+- [[Mercado 2026-07-14]]
+- [[Mercado 2026-07-15]]
+- [[Mercado 2026-07-16]]
+- [[Mercado 2026-07-17]]
+- [[Mercado 2026-07-18]]
+- [[Mercado 2026-07-19]]
+- [[Mercado 2026-07-20]]
+- [[Mercado 2026-07-21]]
+- [[Mercado 2026-07-22]]
+- [[Mercado 2026-07-23]]
+- [[Mercado 2026-07-24]]
+- [[Mercado 2026-07-25]]
+- [[Mercado 2026-07-26]]
+- [[Mercado 2026-07-27]]
+- [[Mercado 2026-07-28]]
+- [[Mercado 2026-07-29]]
+- [[Mercado 2026-07-30]]
+- [[Mercado 2026-07-31]]

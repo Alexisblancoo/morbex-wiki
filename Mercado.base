@@ -1,0 +1,52 @@
+filters:
+  and:
+    - file.inFolder("mercado")
+    - file.hasTag("mercado")
+
+properties:
+  fecha:
+    displayName: "Día"
+  tco:
+    displayName: "Oficial (Bs)"
+  var_pct:
+    displayName: "Var. %"
+  p2p:
+    displayName: "P2P (Bs)"
+  brecha_pct:
+    displayName: "Brecha %"
+  verificado:
+    displayName: "Verificado"
+  banco_top_pct:
+    displayName: "Banco top %"
+
+views:
+  - type: table
+    name: "Últimos días"
+    order:
+      - fecha
+      - tco
+      - var_pct
+      - p2p
+      - brecha_pct
+      - verificado
+      - banco_top_pct
+    sort:
+      - property: fecha
+        direction: DESC
+    limit: 60
+    summaries:
+      tco: Average
+      brecha_pct: Average
+  - type: table
+    name: "Días con brecha mayor a 1 %"
+    filters:
+      and:
+        - 'brecha_pct > 1'
+    order:
+      - fecha
+      - tco
+      - p2p
+      - brecha_pct
+    sort:
+      - property: fecha
+        direction: DESC

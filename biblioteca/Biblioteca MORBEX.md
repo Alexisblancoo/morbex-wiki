@@ -14,7 +14,7 @@ Fichas que el bot muestra con `/aprende` y `/biblioteca`. Nota generada por `uv 
 - **Auditoría:** [[Auditoría de la biblioteca]] (cada corrección de Codex, ficha por ficha)
 - **Estudiar:** [[Cuarto de estudio]]
 
-Total: 529 fichas en 27 áreas.
+Total: 582 fichas en 31 áreas.
 
 ## Mapas por área
 - [[Mapa - Administración]] (15)
@@ -28,9 +28,12 @@ Total: 529 fichas en 27 áreas.
 - [[Mapa - Derecho comercial y contratos]] (14)
 - [[Mapa - Economía]] (44)
 - [[Mapa - Economía conductual]] (14)
+- [[Mapa - Economía de Bolivia- historia y estructura|Mapa - Economía de Bolivia: historia y estructura]] (14)
+- [[Mapa - Emprendimiento y startups]] (14)
 - [[Mapa - Estadística y datos]] (25)
 - [[Mapa - Finanzas]] (23)
 - [[Mapa - Ingeniería financiera]] (13)
+- [[Mapa - Inteligencia artificial y datos]] (11)
 - [[Mapa - Inventarios y operaciones]] (14)
 - [[Mapa - Literatura y comunicación]] (23)
 - [[Mapa - Logística y transporte]] (15)
@@ -42,5 +45,6 @@ Total: 529 fichas en 27 áreas.
 - [[Mapa - Medios de pago internacionales]] (14)
 - [[Mapa - Modelos de pensamiento]] (20)
 - [[Mapa - Pensadores de la economía]] (30)
+- [[Mapa - Sectores productivos de Santa Cruz]] (14)
 - [[Mapa - Seguros y riesgo empresarial]] (14)
 - [[Mapa - Tesorería y gestión de caja]] (11)

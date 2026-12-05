@@ -117,3 +117,12 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [ ] Lote 3 de la biblioteca: finanzas corporativas avanzadas, derecho comercial boliviano, logística, más pensadores · AG + OC + CX
 - [ ] Diario cambiario privado (registro de pagos y decisiones, con exportación y borrado) · CC
 - [ ] Más adelante: qmd (búsqueda local), Canvas por área, FIBO como vocabulario · CC
+
+## Hecho el 2026-12-05 (ideas del refrigerador)
+- [x] `/caja`: simulador de caja de una importación · CC · [[Simulador de caja de una importación]]
+- [x] `/demurrage`: sobrestadía de contenedores · OC + CC · [[Calculadora de sobrestadía (demurrage)]]
+- [x] `/fletes`: comparador de cotizaciones · OC + CC · [[Comparador de cotizaciones de flete]]
+- [x] Nota diaria de mercado en Obsidian + panel (Bases) + índices mensuales · CC · [[Panel del mercado]]
+- [x] Biblioteca lote 5 (historia de Bolivia, sectores cruceños, IA, startups) · AG + OC + CX
+- [ ] Monitor de cambios normativos: el BCB no publica un listado de resoluciones fácil de leer por código; falta encontrar una fuente estable · CC · [[Monitor de cambios normativos]]
+
