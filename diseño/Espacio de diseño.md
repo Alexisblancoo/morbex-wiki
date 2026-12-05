@@ -24,7 +24,7 @@ Aquí se diseña la **web de MORBEX** junto con el fundador, antes de pasarla a 
 
 ## Prototipo de portada v3 (2026-12-05): movimiento
 ![[attachments/diseno/prototipo-portada-v3.jpg|420]]
-Lo que se tomó de las referencias del fundador, adaptado a MORBEX (detalle en [[Referencias - Deskathon y Hermes]]):
+Lo que se tomó de las referencias del fundador, adaptado a MORBEX (detalle en [[Referencias - Deskathon y Hermes]]): · [[Bibliotecas de animación]]
 - **De Deskathon:**
   - la pintura principal «deriva» muy lento (26 s, de ida y vuelta);
   - las secciones de papel entran como una hoja que se apoya;
