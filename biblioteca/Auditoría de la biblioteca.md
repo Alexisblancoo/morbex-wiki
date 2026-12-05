@@ -9,9 +9,9 @@ tags: [biblioteca, auditoria]
 Registro de cada corrección factual que hizo Codex antes de publicar una ficha en el bot. Sirve para medir la tasa de error de cada IA redactora y para saber qué se cambió y por qué.
 
 ## Resumen
-- Fichas publicadas: **419**
-- Correcciones de Codex registradas: **50** (12 % de las fichas)
-- En borrador hasta auditar contra la norma original: **16** (área Bolivia)
+- Fichas publicadas: **529**
+- Correcciones de Codex registradas: **61** (11,5 % de las fichas), más 1 dato agregado por Claude (CISG)
+- En borrador hasta auditar contra la norma original: **30** (16 de Bolivia y 14 de derecho comercial)
 
 ## Proceso
 1. Redacta una IA (Gemini Hydrogen/Neon/Carbon o DeepSeek) con reglas de exactitud y sin consejos.
@@ -75,3 +75,15 @@ Registro de cada corrección factual que hizo Codex antes de publicar una ficha 
 | Lote 3 · matematicas | [[John von Neumann]] | ejemplo | Falta el resultado del caso en que ambas ferreterías fijan precio alto, por lo que no se puede verificar la estrategia minimax ni que «bajo» garantice al menos cero. |
 | Lote 3 · matematicas | [[Cópulas]] | explicacion | El teorema de Sklar da una cópula única cuando las distribuciones marginales son continuas; con marginales discontinuas, la cópula no necesariamente es única. La frase actual omite esa condición. |
 | Lote 3 · matematicas | [[Kiyoshi Itô]] | ejemplo | La fórmula solo vale en la forma escrita si X tiene volatilidad proporcional, por ejemplo dX = μX dt + 0,20X dW. Una volatilidad anual de 0,20 por sí sola no especifica ese proceso. |
+| Lote 4 · A | [[Términos de pago con proveedores del exterior]] | explicacion | Una carta de crédito no es una garantía bancaria de pago en sentido estricto: el banco asume un compromiso independiente de honrar una presentación conforme a sus términos. |
+| Lote 4 · A | [[Clasificación ABC de inventario]] | ejemplo | La clasificación ABC suele basarse en el valor de consumo durante un período (demanda por costo unitario), no en el valor del inventario existente. El ejemplo debe precisar esa base. |
+| Lote 4 · A | [[Conocimiento de embarque (B-L)|Conocimiento de embarque (B/L)]] | en_una_frase | Un conocimiento de embarque negociable puede representar el derecho a reclamar la entrega de la mercancía; no acredita por sí mismo la titularidad o propiedad de esta. |
+| Lote 4 · A | [[Conocimiento de embarque (B-L)|Conocimiento de embarque (B/L)]] | explicacion | El B/L negociable no demuestra ni transfiere necesariamente la propiedad de la mercancía. Su función es representar el derecho documental a reclamar su entrega; la titularidad depende del contrato y la ley aplicable. |
+| Lote 4 · A | [[Cláusula de fuerza mayor]] | explicacion | Bolivia no es parte de la CISG. Además, el artículo 79 exime, bajo sus condiciones, de responsabilidad por daños; no suspende automáticamente el plazo ni elimina toda penalidad u otro remedio. Su aplicación depende de que la Convención rija el contrato. |
+| Lote 4 · B | [[Letra de cambio]] | ejemplo | En una cobranza documentaria contra aceptación, el banco puede entregar los documentos de embarque al aceptar la letra; llamarlos «documentos aduaneros» es impreciso, pues la aceptación no equivale a documentos de despacho aduanero. |
+| Lote 4 · B | [[Garantía bancaria internacional]] | ejemplo | La garantía no necesariamente se extingue por el solo cumplimiento de la entrega. Su vencimiento o liberación depende de sus términos, como la fecha de expiración o una devolución acordada. |
+| Lote 4 · B | [[Ciclo de conversión de efectivo]] | ejemplo | Multiplicar los 75 días por ventas diarias no calcula correctamente el efectivo inmovilizado, porque las ventas incluyen el margen. Para una aproximación se usa el costo diario de ventas o de operación financiado durante el ciclo. |
+| Lote 4 · precios | [[Fijación de precios basada en costos]] | explicacion | Llama «margen» al porcentaje que se suma al costo. Ese cálculo es un recargo o markup; el margen se calcula sobre el precio de venta. La explicación también presenta la rentabilidad sobre la inversión como variante del método sin distinguirla del cálculo costo más recargo. |
+| Lote 4 · precios | [[Costo puesto en almacén (landed cost)]] | explicacion | Presenta una definición única de «costo puesto en almacén», afirma que es la base correcta para calcular el margen y trata el costo financiero del tránsito como componente sin matizar que el concepto y su tratamiento contable dependen del propósito y de las normas aplicables. Los Incoterms distribuyen obligaciones, costos y riesgos, pero no definen el costo contable del inventario. |
+| Lote 4 · precios | [[Margen de seguridad operativo (punto de equilibrio)]] | explicacion | Atribuye al uso de precios una segunda acepción de «margen de seguridad» como colchón sobre el costo. Esa no es la definición de margen de seguridad en análisis de punto de equilibrio; el colchón sobre el costo es otro concepto y conviene nombrarlo por separado. |
+| Lote 4 · Claude | [[Convención de Viena sobre compraventa internacional (CISG)]] | para_su_negocio | Se agregó que Bolivia no es parte de la CISG y qué vecinos sí, verificado en la Colección de Tratados de la ONU (estado al 2026-12-05). |

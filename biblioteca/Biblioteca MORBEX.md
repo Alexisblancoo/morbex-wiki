@@ -13,7 +13,7 @@ Fichas que el bot muestra con `/aprende` y `/biblioteca`. Nota generada por `uv 
 - **Tabla comparativa:** [[Escuelas de pensamiento económico]]
 - **Auditoría:** [[Auditoría de la biblioteca]] (cada corrección de Codex, ficha por ficha)
 
-Total: 419 fichas en 19 áreas.
+Total: 529 fichas en 27 áreas.
 
 ## Administración (15)
 [[Análisis FODA]] · [[Cadena de valor]] · [[Ciclo PDCA]] · [[Cinco fuerzas de Porter]] · [[Cuadro de mando integral (Balanced Scorecard)]] · [[Delegación y estructura organizacional]] · [[Estrategia del océano azul]] · [[Gestión de inventarios (stock de seguridad)]] · [[Gestión de proveedores]] · [[Indicadores clave (KPI)]] · [[Mejora continua (kaizen)]] · [[Negociación y MAAN (BATNA)]] · [[OKR]] · [[Producto mínimo viable]] · [[Ventaja competitiva]]
@@ -30,8 +30,17 @@ Total: 419 fichas en 19 áreas.
 ## Comercio exterior (18)
 [[Admisión temporal]] · [[Carta de crédito]] · [[Certificado de origen y preferencias arancelarias]] · [[CIF (Costo, seguro y flete)]] · [[Cobranza documentaria]] · [[Contrabando y competencia desleal]] · [[DAP (Entregado en lugar)]] · [[DDP (Entregado derechos pagados)]] · [[Declaración de importación (DIM, antes DUI)]] · [[Despachante de aduana]] · [[EXW (En fábrica)]] · [[FOB (Franco a bordo)]] · [[Incoterms 2020 (visión general)]] · [[Pago anticipado y cuenta abierta]] · [[Partida arancelaria y Sistema Armonizado]] · [[Tránsito aduanero y puertos de salida al mar (país sin litoral)]] · [[Valor en aduana (Acuerdo de Valoración de la OMC)]] · [[Zona franca]]
 
+## Compras y proveedores (14)
+[[Anticipo y saldo contra documentos]] · [[Auditoría de fábrica]] · [[Cantidad mínima de pedido (MOQ)]] · [[Comparación de cotizaciones por costo total]] · [[Control de calidad por muestreo (AQL)]] · [[Diversificación de proveedores]] · [[Evaluación y homologación de proveedores]] · [[Factura proforma]] · [[Fraudes comunes en compras internacionales]] · [[Inspección previa al embarque]] · [[Muestras y aprobación de muestras]] · [[Orden de compra]] · [[Solicitud de cotización (RFQ)]] · [[Términos de pago con proveedores del exterior]]
+
 ## Contabilidad (31)
 [[Activo, pasivo y patrimonio]] · [[Ajuste por inflación]] · [[Amortización de intangibles]] · [[Antigüedad de cuentas por cobrar]] · [[Auditoría externa]] · [[Balance general]] · [[Capital de trabajo]] · [[Conciliación bancaria]] · [[Contribución marginal]] · [[Control interno]] · [[Costeo basado en actividades (ABC)]] · [[Costeo directo y costeo por absorción]] · [[Costo de ventas]] · [[Costos fijos y variables]] · [[Crédito y débito fiscal del IVA]] · [[Depreciación]] · [[Diferencia de cambio contable]] · [[Estado de evolución del patrimonio]] · [[Estado de flujo de efectivo]] · [[Estado de resultados]] · [[Flujo de caja]] · [[Libro diario y libro mayor]] · [[Margen bruto]] · [[NIIF (Normas Internacionales de Información Financiera)]] · [[Partida doble]] · [[Plan de cuentas]] · [[Presupuesto maestro]] · [[Principio de devengado]] · [[Provisiones y previsiones]] · [[Punto de equilibrio]] · [[Valuación de inventarios (PEPS y promedio ponderado)]]
+
+## Costos y precios (14)
+[[Análisis de sensibilidad del precio]] · [[Costo de reposición]] · [[Costo puesto en almacén (landed cost)]] · [[Descuentos por volumen y escalonados]] · [[Fijación de precios basada en costos]] · [[Fijación de precios basada en valor]] · [[Guerra de precios]] · [[Listas de precios en dos monedas]] · [[Margen de seguridad operativo (punto de equilibrio)]] · [[Markup frente a margen]] · [[Mezcla de ventas]] · [[Prorrateo de gastos de importación entre productos]] · [[Rentabilidad por producto (SKU)]] · [[Traslado del tipo de cambio a precios (pass-through)]]
+
+## Derecho comercial y contratos (14)
+[[Arbitraje comercial internacional]] · [[Cheque]] · [[Cláusula penal]] · [[Contrato de agencia o representación comercial]] · [[Contrato de compraventa internacional]] · [[Contrato de distribución y exclusividad]] · [[Convención de Viena sobre compraventa internacional (CISG)]] · [[Garantías reales y personales (prenda, hipoteca, fianza)]] · [[Incumplimiento contractual e indemnización]] · [[Letra de cambio]] · [[Ley aplicable y jurisdicción]] · [[Marcas y propiedad intelectual]] · [[Pagaré]] · [[Tipos de sociedades comerciales (en general- SRL, SA, unipersonal)|Tipos de sociedades comerciales (en general: SRL, SA, unipersonal)]]
 
 ## Economía (44)
 [[Balanza de pagos]] · [[Bienes públicos]] · [[Ciclo económico]] · [[Competencia perfecta y monopolio]] · [[Costo de oportunidad]] · [[Costo marginal]] · [[Costos de transacción]] · [[Crecimiento endógeno]] · [[Curva de Laffer]] · [[Curva de Phillips]] · [[Devaluación y depreciación cambiaria]] · [[Dilema del prisionero]] · [[Dolarización]] · [[Economía conductual]] · [[Economías de escala]] · [[Elasticidad precio de la demanda]] · [[Enfermedad holandesa]] · [[Equilibrio de Nash]] · [[Estanflación]] · [[Expectativas racionales]] · [[Externalidades]] · [[Inflación]] · [[Información asimétrica]] · [[Mano invisible]] · [[Mercado paralelo de divisas]] · [[Multiplicador keynesiano]] · [[Oferta y demanda]] · [[Oligopolio]] · [[Paridad de tasas de interés]] · [[Paridad del poder adquisitivo]] · [[PIB (Producto Interno Bruto)]] · [[Política fiscal]] · [[Política monetaria]] · [[Rendimientos decrecientes]] · [[Riesgo moral]] · [[Señoreaje]] · [[Teoría cuantitativa del dinero]] · [[Teoría de juegos]] · [[Teoría del consumidor]] · [[Tipo de cambio real]] · [[Tragedia de los comunes]] · [[Trinidad imposible (Mundell-Fleming)]] · [[Utilidad marginal]] · [[Ventaja comparativa]]
@@ -48,8 +57,14 @@ Total: 419 fichas en 19 áreas.
 ## Ingeniería financiera (13)
 [[Cobertura cambiaria]] · [[Cobertura natural]] · [[Contrato forward]] · [[Descalce de monedas]] · [[Exposición cambiaria (transaccional, contable y económica)]] · [[Frontera eficiente]] · [[Hipótesis de mercados eficientes]] · [[Modelo CAPM]] · [[Opciones financieras]] · [[Prueba de estrés]] · [[Simulación de Monte Carlo]] · [[Swap de monedas]] · [[Valor en riesgo (VaR)]]
 
+## Inventarios y operaciones (14)
+[[Clasificación ABC de inventario]] · [[Conteo cíclico]] · [[Costo de mantener inventario]] · [[Días de inventario o cobertura]] · [[Efecto látigo (bullwhip)]] · [[Gestión de almacén (recepción, ubicación, picking)]] · [[Justo a tiempo (JIT)]] · [[Lote económico de compra (EOQ)]] · [[Nivel de servicio]] · [[Obsolescencia y mermas]] · [[Punto de pedido]] · [[Quiebre de stock]] · [[Rotación de inventario]] · [[Tiempo de reposición (lead time)]]
+
 ## Literatura y comunicación (23)
 [[Adela Zamudio]] · [[Alcides Arguedas]] · [[Augusto Céspedes]] · [[El viaje del héroe]] · [[Escritura clara y lenguaje llano]] · [[Estructura en tres actos]] · [[Fiódor Dostoievski]] · [[Franz Kafka]] · [[Franz Tamayo]] · [[Gabriel García Márquez]] · [[George Orwell]] · [[Homero]] · [[Jaime Saenz]] · [[Jorge Luis Borges]] · [[León Tolstói]] · [[Mario Vargas Llosa]] · [[Metáfora y analogía]] · [[Miguel de Cervantes]] · [[Narrar con datos]] · [[Pirámide invertida]] · [[Principio de la pirámide de Minto]] · [[Retórica aristotélica (ethos, pathos, logos)]] · [[William Shakespeare]]
+
+## Logística y transporte (15)
+[[Almacenaje portuario y días libres]] · [[Carta de porte terrestre y manifiesto internacional de carga]] · [[Conocimiento de embarque (B-L)|Conocimiento de embarque (B/L)]] · [[Consolidación y desconsolidación de carga]] · [[Corredores de acceso a puertos para Bolivia]] · [[Flete aéreo y guía aérea]] · [[Flete marítimo FCL y LCL]] · [[Peso volumétrico y peso tasable]] · [[Recargos del flete (BAF, CAF, THC)]] · [[Seguimiento de carga]] · [[Sobrestadía de contenedores (demurrage y detention)]] · [[Tiempo de tránsito]] · [[Tipos de contenedor (20, 40, high cube, refrigerado)]] · [[Transitario o freight forwarder]] · [[Transporte multimodal]]
 
 ## Marketing (16)
 [[Canales de distribución]] · [[Ciclo de vida del producto]] · [[Costo de adquisición y valor de vida del cliente (CAC y LTV)]] · [[Embudo de ventas]] · [[Estrategias de precio]] · [[Investigación de mercados]] · [[Marca (branding)]] · [[Marketing digital]] · [[Mezcla de marketing (4P)]] · [[Net Promoter Score (NPS)]] · [[Posicionamiento]] · [[Precio ancla]] · [[Propuesta de valor]] · [[Retención y tasa de abandono (churn)]] · [[Segmentación de mercado]] · [[Ventas B2B]]
@@ -66,8 +81,17 @@ Total: 419 fichas en 19 áreas.
 ## Matemáticos y científicos (25)
 [[Al-Juarismi]] · [[Alan Turing]] · [[Andréi Kolmogorov]] · [[Arquímedes]] · [[Augustin-Louis Cauchy]] · [[Bernhard Riemann]] · [[Blaise Pascal]] · [[Carl Friedrich Gauss]] · [[Claude Shannon]] · [[David Hilbert]] · [[Emmy Noether]] · [[Euclides]] · [[Gottfried Leibniz]] · [[Henri Poincaré]] · [[Isaac Newton]] · [[John von Neumann]] · [[Joseph Fourier]] · [[Kiyoshi Itô]] · [[Kurt Gödel]] · [[Leonardo de Pisa (Fibonacci)]] · [[Leonhard Euler]] · [[Paul Dirac]] · [[Pierre de Fermat]] · [[René Descartes]] · [[Srinivasa Ramanujan]]
 
+## Medios de pago internacionales (14)
+[[Banco corresponsal]] · [[Carta de crédito stand-by]] · [[Custodia de pagos (escrow)]] · [[Códigos SWIFT-BIC e IBAN|Códigos SWIFT/BIC e IBAN]] · [[Diferencial cambiario bancario (spread)]] · [[Fraude por correo comprometido (BEC)]] · [[Garantía bancaria internacional]] · [[Gastos de transferencia OUR, SHA y BEN]] · [[Remesas]] · [[Riesgos del P2P (contraparte, fraude, bloqueo de fondos)]] · [[Stablecoins como USDT y mercado P2P]] · [[Tipo de cambio de referencia frente al tipo de cambio cerrado]] · [[Transferencia internacional SWIFT]] · [[Verificación del beneficiario antes de pagar]]
+
 ## Modelos de pensamiento (20)
 [[Antifragilidad]] · [[Análisis premortem]] · [[Cisne negro]] · [[Círculo de competencia]] · [[Efecto Lindy]] · [[El mapa no es el territorio]] · [[Falacia del costo hundido]] · [[Inversión (pensar al revés)]] · [[Margen de seguridad]] · [[Matriz de Eisenhower]] · [[Navaja de Hanlon]] · [[Navaja de Occam]] · [[Pensamiento de primeros principios]] · [[Pensamiento de segundo orden]] · [[Pensamiento probabilístico]] · [[Planificación por escenarios]] · [[Principio de Pareto (80-20)|Principio de Pareto (80/20)]] · [[Razonamiento bayesiano]] · [[Valor esperado]] · [[Árbol de decisión]]
 
 ## Pensadores de la economía (30)
 [[Adam Smith]] · [[Alfred Marshall]] · [[Amartya Sen]] · [[Daniel Kahneman]] · [[David Ricardo]] · [[Douglass North]] · [[Elinor Ostrom]] · [[Eugene Fama]] · [[Friedrich Hayek]] · [[Gary Becker]] · [[Harry Markowitz]] · [[Herbert Simon]] · [[Hyman Minsky]] · [[Irving Fisher]] · [[John Maynard Keynes]] · [[John Nash]] · [[Joseph Schumpeter]] · [[Joseph Stiglitz]] · [[Karl Marx]] · [[Ludwig von Mises]] · [[Milton Friedman]] · [[Paul Romer]] · [[Paul Samuelson]] · [[Peter Drucker]] · [[Raúl Prebisch]] · [[Richard Thaler]] · [[Robert Mundell]] · [[Robert Solow]] · [[Ronald Coase]] · [[Thomas Malthus]]
+
+## Seguros y riesgo empresarial (14)
+[[Avería gruesa]] · [[Avería particular]] · [[Cláusula de fuerza mayor]] · [[Cláusulas del Instituto (ICC A, B y C)]] · [[Deducible y franquicia]] · [[Matriz de riesgos (probabilidad por impacto)]] · [[Plan de continuidad del negocio]] · [[Póliza flotante o abierta]] · [[Riesgo de concentración de proveedores y clientes]] · [[Riesgo de contraparte]] · [[Seguro de transporte de carga]] · [[Siniestro y reclamo al seguro]] · [[Subrogación]] · [[Valor asegurado de la mercadería]]
+
+## Tesorería y gestión de caja (11)
+[[Colchón de liquidez]] · [[Conciliación en varias monedas]] · [[Confirming]] · [[Días de cobro (DSO)]] · [[Días de pago (DPO)]] · [[Exposición cambiaria contable (traducción)]] · [[Exposición cambiaria por transacción]] · [[Factoring]] · [[Línea de crédito rotativa]] · [[Presupuesto de caja semanal]] · [[Prueba de estrés de la caja]]

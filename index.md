@@ -39,6 +39,7 @@ tags: [index, moc]
 - [[Lo que necesitamos]]: qué tienes, qué falta y qué no hace falta
 - [[Aprendizaje]]: ruta para aprender
 - [[Decisiones]]: registro de decisiones
+- [[Syncthing iPhone]]: vault en `C:/MORBEX_wiki` sincronizado con el iPhone
 
 ## Debates
 - [[debates/2026-12-04 Claude vs Codex - plan inicial]]: "construye demasiado antes de demostrar que un cliente pagará"
