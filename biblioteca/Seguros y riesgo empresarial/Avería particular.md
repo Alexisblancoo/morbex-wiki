@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["averia-gruesa", "clausulas-del-instituto-icc-a-b-y-c", "siniestro-y-reclamo-al-seguro", "deducible-y-franquicia"]

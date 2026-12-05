@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["flete-maritimo-fcl-y-lcl", "transitario-o-freight-forwarder", "cif", "valor-en-aduana", "exposicion-cambiaria-transaccional-contable-y-economica"]

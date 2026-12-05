@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Joseph Fourier", "Peter Gustav Lejeune Dirichlet"]
 obras: ["Théorie analytique de la chaleur (1822)"]
 relacionados: ["transformada-de-fourier", "espacios-de-hilbert", "ecuaciones-en-derivadas-parciales", "tendencia-y-estacionalidad"]

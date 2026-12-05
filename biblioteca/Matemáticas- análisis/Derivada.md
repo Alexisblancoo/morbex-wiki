@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Isaac Newton", "Gottfried Wilhelm Leibniz"]
 obras: ["Nova Methodus pro Maximis et Minimis (1684)", "Philosophiae Naturalis Principia Mathematica (1687)"]
 relacionados: ["limite", "teorema-fundamental-del-calculo", "costo-marginal", "elasticidad-precio-de-la-demanda", "multiplicadores-de-lagrange"]

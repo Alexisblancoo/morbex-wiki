@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Abraham de Moivre", "Carl Friedrich Gauss", "Pierre-Simon Laplace"]
 obras: ["The Doctrine of Chances (1738)", "Theoria motus corporum coelestium (1809)"]
 relacionados: ["desviacion-estandar", "puntaje-z", "teorema-central-del-limite", "distribuciones-de-colas-pesadas"]

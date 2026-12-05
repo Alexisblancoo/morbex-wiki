@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["exw", "fob", "cif", "dap", "ddp"]

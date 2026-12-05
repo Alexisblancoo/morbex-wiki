@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["conciliacion-bancaria", "diferencia-de-cambio-contable", "descalce-de-monedas", "control-interno"]

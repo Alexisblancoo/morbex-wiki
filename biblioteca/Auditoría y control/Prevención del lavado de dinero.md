@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Financial Action Task Force (FATF)"]
 obras: ["The Forty Recommendations (1990; revisadas en 2012)"]
 relacionados: ["cumplimiento-normativo-compliance", "auditoria-forense", "triangulo-del-fraude", "control-interno"]

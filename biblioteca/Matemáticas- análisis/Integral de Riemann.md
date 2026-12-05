@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Bernhard Riemann"]
 obras: []
 relacionados: ["teorema-fundamental-del-calculo", "limite", "integral-de-lebesgue", "flujo-de-caja"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Sidney Homer", "Martin L. Leibowitz"]
 obras: ["Inside the Yield Book (1972)"]
 relacionados: ["valor-del-dinero-en-el-tiempo", "valor-actual-neto", "tasa-interna-de-retorno", "riesgo-de-credito", "costo-de-capital"]

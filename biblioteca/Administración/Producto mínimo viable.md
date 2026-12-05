@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Frank Robinson", "Eric Ries"]
 obras: ["The Lean Startup (2011)"]
 relacionados: ["propuesta-de-valor", "segmentacion-de-mercado", "indicadores-clave-kpi"]

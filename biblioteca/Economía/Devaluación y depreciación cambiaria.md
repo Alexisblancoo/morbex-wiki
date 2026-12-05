@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: []
 obras: []
 relacionados: ["tipo-de-cambio-real", "balanza-de-pagos", "descalce-de-monedas", "cobertura-cambiaria", "inflacion"]

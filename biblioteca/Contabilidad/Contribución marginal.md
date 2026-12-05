@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: []
 relacionados: ["punto-de-equilibrio", "costos-fijos-y-variables", "margen-bruto", "costeo-directo-y-costeo-por-absorcion"]

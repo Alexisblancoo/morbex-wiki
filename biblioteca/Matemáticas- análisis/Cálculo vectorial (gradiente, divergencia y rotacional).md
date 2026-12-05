@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Josiah Willard Gibbs", "Oliver Heaviside", "James Clerk Maxwell"]
 obras: ["A Treatise on Electricity and Magnetism (1873)"]
 relacionados: ["derivada", "teorema-de-stokes", "ecuaciones-en-derivadas-parciales", "multiplicadores-de-lagrange"]

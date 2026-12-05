@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["diversificacion", "gestion-de-proveedores", "cinco-fuerzas-de-porter", "riesgo-de-contraparte", "punto-de-equilibrio"]

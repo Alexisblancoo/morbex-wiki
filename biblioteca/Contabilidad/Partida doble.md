@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: ["Luca Pacioli"]
 obras: ["Summa de arithmetica, geometria, proportioni et proportionalita (1494)"]
 relacionados: ["activo-pasivo-patrimonio", "balance-general", "estado-de-resultados"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["John C. Cox", "Stephen A. Ross", "Mark Rubinstein"]
 obras: ["Option Pricing: A Simplified Approach (1979)"]
 relacionados: ["modelo-de-black-scholes-merton", "valoracion-neutral-al-riesgo", "opciones-financieras", "arbol-de-decision"]

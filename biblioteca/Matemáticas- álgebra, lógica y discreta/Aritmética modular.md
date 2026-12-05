@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Leonhard Euler", "Carl Friedrich Gauss"]
 obras: ["Disquisitiones Arithmeticae (1801)"]
 relacionados: ["numeros-primos", "grupos", "anillos-y-cuerpos", "criptografia-de-clave-publica", "facturacion-electronica"]

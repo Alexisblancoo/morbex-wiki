@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Nova methodus pro maximis et minimis (1684)", "Explication de l'arithmétique binaire (1703)", "Essais de Théodicée (1710)", "Monadologie (1714)"]
 relacionados: ["isaac-newton", "augustin-louis-cauchy", "claude-shannon", "alan-turing"]

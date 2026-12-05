@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: []
 obras: []
 relacionados: ["prueba-retrospectiva-backtesting", "regresion-lineal", "sesgo-de-supervivencia", "significancia-estadistica-y-valor-p"]

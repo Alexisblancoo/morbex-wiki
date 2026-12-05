@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Benjamin Graham", "David Dodd"]
 obras: ["Security Analysis (1934)", "The Intelligent Investor (1949)"]
 relacionados: ["antifragilidad", "inversion-pensar-al-reves", "punto-de-equilibrio", "gestion-de-inventarios-stock-de-seguridad"]

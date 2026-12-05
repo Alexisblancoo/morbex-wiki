@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: []
 obras: []
 relacionados: ["inversion-pensar-al-reves", "el-mapa-no-es-el-territorio", "cadena-de-valor", "costo-de-oportunidad"]

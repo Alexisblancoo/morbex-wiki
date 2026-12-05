@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Edward Lorenz"]
 obras: ["Deterministic Nonperiodic Flow (1963)", "The Essence of Chaos (1993)"]
 relacionados: ["sistemas-complejos-y-emergencia", "modelos-y-simulacion", "retroalimentacion-positiva-y-negativa", "pensamiento-probabilistico"]

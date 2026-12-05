@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Karl Popper"]
 obras: ["Logik der Forschung (1934)", "Conjectures and Refutations (1963)"]
 relacionados: ["metodo-cientifico", "paradigmas-cientificos", "navaja-de-la-evidencia", "correlacion-no-implica-causalidad"]

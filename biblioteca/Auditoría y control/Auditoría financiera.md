@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Robert H. Montgomery"]
 obras: ["Auditing Theory and Practice (1912)"]
 relacionados: ["auditoria-externa", "niif", "control-interno", "tipos-de-opinion-del-auditor", "evidencia-de-auditoria"]

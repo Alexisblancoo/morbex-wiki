@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["David A. Aaker", "Al Ries", "Jack Trout"]
 obras: ["Managing Brand Equity (1991)", "Positioning: The Battle for Your Mind (1981)"]
 relacionados: ["posicionamiento", "propuesta-de-valor", "marketing-digital", "net-promoter-score", "ventaja-competitiva"]

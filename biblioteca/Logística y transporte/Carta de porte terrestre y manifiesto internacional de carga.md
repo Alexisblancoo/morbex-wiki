@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["transito-aduanero-y-puertos-de-salida", "conocimiento-de-embarque-bl", "despachante-de-aduana", "declaracion-de-importacion-dim", "corredores-de-acceso-a-puertos-para-bolivia"]

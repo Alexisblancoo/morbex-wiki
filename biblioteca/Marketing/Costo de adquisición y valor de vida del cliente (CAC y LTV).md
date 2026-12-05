@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: []
 obras: []
 relacionados: ["embudo-de-ventas", "indicadores-clave-kpi", "segmentacion-de-mercado"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: []
 obras: []
 relacionados: ["tendencia-y-estacionalidad", "media-movil", "valores-atipicos", "indicadores-clave-kpi"]

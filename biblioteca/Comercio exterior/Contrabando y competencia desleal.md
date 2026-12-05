@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["declaracion-de-importacion-dim", "propuesta-de-valor", "margen-bruto", "credito-debito-fiscal-iva", "externalidades"]

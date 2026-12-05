@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Essai pour les coniques (1640)", "Traité de l'équilibre des liqueurs (1663)", "Traité du triangle arithmétique (1665)", "Pensées (1670)"]
 relacionados: ["pierre-de-fermat", "valor-esperado", "pensamiento-probabilistico", "arbol-de-decision"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Joseph T. Wells"]
 obras: ["Fraud Examiners Manual"]
 relacionados: ["triangulo-del-fraude", "evidencia-de-auditoria", "pista-de-auditoria", "prevencion-del-lavado-de-dinero"]

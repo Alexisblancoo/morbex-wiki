@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["despachante-de-aduana", "valor-en-aduana", "partida-arancelaria-y-sistema-armonizado", "credito-debito-fiscal-iva"]

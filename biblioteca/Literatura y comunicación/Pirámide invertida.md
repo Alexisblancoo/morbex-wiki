@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: []
 relacionados: ["principio-de-la-piramide-de-minto", "escritura-clara-y-lenguaje-llano", "narrar-con-datos"]

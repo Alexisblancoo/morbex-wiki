@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: []
 obras: []
 relacionados: ["generacion-aumentada-por-recuperacion-rag", "calidad-de-datos", "fuentes-primarias-y-secundarias-de-datos"]

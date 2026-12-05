@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Henri Fayol", "Alfred D. Chandler"]
 obras: ["Administration industrielle et générale (1916)", "Strategy and Structure (1962)"]
 relacionados: ["okr", "cuadro-de-mando-integral", "gestion-de-proveedores", "mejora-continua", "ventaja-competitiva"]

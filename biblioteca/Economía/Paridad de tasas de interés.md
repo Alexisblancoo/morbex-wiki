@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["John Maynard Keynes"]
 obras: ["A Tract on Monetary Reform (1923)"]
 relacionados: ["contrato-forward", "cobertura-cambiaria", "paridad-del-poder-adquisitivo", "trinidad-imposible-mundell-fleming", "john-maynard-keynes"]

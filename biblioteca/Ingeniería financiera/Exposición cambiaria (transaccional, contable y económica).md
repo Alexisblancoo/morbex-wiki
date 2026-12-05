@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["Alan C. Shapiro", "Michael Adler", "Bernard Dumas"]
 obras: ["Exposure to Currency Risk: Definition and Measurement (1984)"]
 relacionados: ["descalce-de-monedas", "cobertura-cambiaria", "cobertura-natural", "tipo-de-cambio-real", "contrato-forward"]

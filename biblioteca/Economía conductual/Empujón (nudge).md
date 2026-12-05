@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Richard Thaler", "Cass Sunstein"]
 obras: ["Nudge: Improving Decisions About Health, Wealth, and Happiness (2008)"]
 relacionados: ["sesgo-del-statu-quo", "efecto-marco-framing", "descuento-hiperbolico", "economia-conductual", "embudo-de-ventas"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Economics of Discrimination (1957)", "Human Capital (1964)", "A Treatise on the Family (1981)"]
 relacionados: ["costo-de-oportunidad", "milton-friedman", "teoria-del-consumidor", "crecimiento-endogeno"]

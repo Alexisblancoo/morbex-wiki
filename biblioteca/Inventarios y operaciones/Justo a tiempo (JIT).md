@@ -8,6 +8,7 @@ tipo: teoria
 area: "Inventarios y operaciones"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: ["Taiichi Ohno"]
 obras: ["Toyota Production System: Beyond Large-Scale Production (1988)"]
 relacionados: ["efecto-latigo-bullwhip", "tiempo-de-reposicion-lead-time", "quiebre-de-stock", "mejora-continua", "gestion-de-almacen"]

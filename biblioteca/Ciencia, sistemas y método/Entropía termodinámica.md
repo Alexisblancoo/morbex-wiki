@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Rudolf Clausius", "Ludwig Boltzmann"]
 obras: ["Über die bewegende Kraft der Wärme und die Gesetze, welche sich daraus für die Wärmelehre selbst ableiten lassen (1850)", "Vorlesungen über Gastheorie (1896-1898)"]
 relacionados: ["teoria-general-de-sistemas", "sistemas-complejos-y-emergencia", "teoria-de-control"]

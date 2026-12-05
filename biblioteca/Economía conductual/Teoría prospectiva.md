@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Daniel Kahneman", "Amos Tversky"]
 obras: ["Prospect Theory: An Analysis of Decision under Risk (1979)", "Advances in Prospect Theory: Cumulative Representation of Uncertainty (1992)"]
 relacionados: ["aversion-a-la-perdida", "efecto-marco-framing", "efecto-dotacion", "daniel-kahneman", "economia-conductual"]

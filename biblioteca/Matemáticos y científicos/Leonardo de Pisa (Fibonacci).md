@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Liber Abaci (1202)", "Practica Geometriae (1220)", "Liber Quadratorum (1225)"]
 relacionados: ["al-juarismi", "partida-doble", "interes-simple-y-compuesto"]

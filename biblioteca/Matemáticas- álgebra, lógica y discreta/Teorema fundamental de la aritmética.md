@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Euclides", "Carl Friedrich Gauss"]
 obras: ["Disquisitiones Arithmeticae (1801)"]
 relacionados: ["numeros-primos", "induccion-matematica", "anillos-y-cuerpos", "criptografia-de-clave-publica", "teoremas-de-incompletitud-de-godel"]

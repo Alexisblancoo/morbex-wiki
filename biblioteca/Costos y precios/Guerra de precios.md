@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["teoria-de-juegos", "dilema-del-prisionero", "oligopolio", "contrabando-y-competencia-desleal"]

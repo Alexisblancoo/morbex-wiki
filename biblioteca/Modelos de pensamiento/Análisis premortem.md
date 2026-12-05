@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Gary Klein"]
 obras: []
 relacionados: ["inversion-pensar-al-reves", "planificacion-por-escenarios", "margen-de-seguridad", "producto-minimo-viable"]

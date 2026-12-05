@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Arthur Laffer", "Jude Wanniski"]
 obras: []
 relacionados: ["politica-fiscal", "elasticidad-precio-de-la-demanda", "credito-debito-fiscal-iva", "pib"]

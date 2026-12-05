@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Irving Fisher", "John Hicks", "Oldrich Vasicek", "John C. Cox", "Jonathan E. Ingersoll", "Stephen A. Ross"]
 obras: ["Value and Capital (1939)", "An equilibrium characterization of the term structure (1977)"]
 relacionados: ["bonos-y-rendimiento", "duracion-y-convexidad-de-bonos", "tasa-nominal-efectiva-y-real", "valor-del-dinero-en-el-tiempo"]

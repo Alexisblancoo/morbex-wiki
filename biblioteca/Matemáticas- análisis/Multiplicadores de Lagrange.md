@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Joseph-Louis Lagrange"]
 obras: ["Mécanique analytique (1788)"]
 relacionados: ["derivada", "calculo-vectorial-gradiente-divergencia-y-rotacional", "frontera-eficiente", "teoria-del-consumidor", "utilidad-marginal"]

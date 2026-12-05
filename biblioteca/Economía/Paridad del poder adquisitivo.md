@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Gustav Cassel"]
 obras: ["Abnormal Deviations in International Exchanges (1918)"]
 relacionados: ["tipo-de-cambio-real", "inflacion", "devaluacion-y-depreciacion-cambiaria", "paridad-de-tasas-de-interes"]

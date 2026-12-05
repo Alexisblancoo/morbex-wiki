@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Norma Internacional de Contabilidad 21: Efectos de las variaciones en los tipos de cambio de la moneda extranjera (1993)"]
 relacionados: ["cobertura-cambiaria", "descalce-de-monedas", "tipo-de-cambio-real", "contrato-forward"]

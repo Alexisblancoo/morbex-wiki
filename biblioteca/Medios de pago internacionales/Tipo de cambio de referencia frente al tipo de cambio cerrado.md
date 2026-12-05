@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["diferencial-cambiario-bancario-spread", "exposicion-cambiaria-transaccional-contable-y-economica", "diferencia-de-cambio-contable", "cobertura-cambiaria", "contrato-forward"]

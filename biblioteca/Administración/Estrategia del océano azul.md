@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["W. Chan Kim", "Renée Mauborgne"]
 obras: ["Blue Ocean Strategy (2005)"]
 relacionados: ["ventaja-competitiva", "cinco-fuerzas-de-porter", "posicionamiento", "propuesta-de-valor", "segmentacion-de-mercado"]

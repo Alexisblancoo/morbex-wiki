@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Bernhard Riemann", "Hassler Whitney", "Henri Poincaré"]
 obras: ["Differentiable Manifolds (1936)"]
 relacionados: ["teorema-de-stokes", "calculo-vectorial-gradiente-divergencia-y-rotacional", "multiplicadores-de-lagrange", "espacios-metricos-y-completitud"]

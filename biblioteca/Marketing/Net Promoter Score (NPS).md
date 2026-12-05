@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Frederick F. Reichheld"]
 obras: ["The Ultimate Question (2006)"]
 relacionados: ["retencion-y-churn", "costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "investigacion-de-mercados", "marca", "indicadores-clave-kpi"]

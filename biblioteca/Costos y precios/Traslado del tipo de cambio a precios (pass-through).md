@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["exposicion-cambiaria-transaccional-contable-y-economica", "elasticidad-precio-de-la-demanda", "tipo-de-cambio-real", "cobertura-cambiaria", "costo-de-reposicion"]

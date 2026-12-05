@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ingeniería financiera"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["Eugene F. Fama", "Paul Samuelson"]
 obras: ["Proof That Properly Anticipated Prices Fluctuate Randomly (1965)", "Efficient Capital Markets: A Review of Theory and Empirical Work (1970)"]
 relacionados: ["expectativas-racionales", "economia-conductual", "paul-samuelson", "daniel-kahneman", "informacion-asimetrica"]

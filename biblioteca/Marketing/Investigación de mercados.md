@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Naresh K. Malhotra"]
 obras: ["Marketing Research: An Applied Orientation (1993)"]
 relacionados: ["segmentacion-de-mercado", "net-promoter-score", "marketing-digital", "embudo-de-ventas", "precio-ancla"]

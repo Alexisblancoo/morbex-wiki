@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["valuacion-de-inventarios", "costo-de-mantener-inventario", "rotacion-de-inventario", "provisiones-y-previsiones", "conteo-ciclico"]

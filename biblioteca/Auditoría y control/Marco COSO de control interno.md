@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Committee of Sponsoring Organizations of the Treadway Commission (COSO)"]
 obras: ["Internal Control — Integrated Framework (1992; actualizado en 2013)"]
 relacionados: ["control-interno", "segregacion-de-funciones", "auditoria-interna", "gobierno-corporativo"]

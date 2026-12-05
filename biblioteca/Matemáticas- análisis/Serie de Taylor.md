@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Brook Taylor", "Colin Maclaurin", "James Gregory"]
 obras: ["Methodus Incrementorum Directa et Inversa (1715)"]
 relacionados: ["derivada", "series-infinitas-y-criterios-de-convergencia", "el-numero-e", "analisis-complejo-y-formula-integral-de-cauchy", "opciones-financieras"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Essays in Positive Economics (1953)", "A Theory of the Consumption Function (1957)", "Capitalism and Freedom (1962)", "A Monetary History of the United States, 1867-1960 (1963)"]
 relacionados: ["john-maynard-keynes", "inflacion", "politica-monetaria", "tipo-de-cambio"]

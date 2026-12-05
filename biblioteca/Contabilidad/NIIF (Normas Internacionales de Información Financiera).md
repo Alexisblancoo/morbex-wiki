@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: ["International Accounting Standards Board (IASB)"]
 obras: ["Normas Internacionales de Información Financiera (2003)"]
 relacionados: ["principio-de-devengado", "valuacion-de-inventarios", "provisiones-y-previsiones", "auditoria-externa"]

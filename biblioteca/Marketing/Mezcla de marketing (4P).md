@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["E. Jerome McCarthy"]
 obras: ["Basic Marketing: A Managerial Approach (1960)"]
 relacionados: ["segmentacion-de-mercado", "propuesta-de-valor", "posicionamiento", "estrategias-de-precio"]

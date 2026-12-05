@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Internal Control - Integrated Framework (1992)"]
 relacionados: ["auditoria-externa", "conciliacion-bancaria", "libro-diario-y-libro-mayor", "riesgo-moral"]

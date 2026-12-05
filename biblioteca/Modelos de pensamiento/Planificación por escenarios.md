@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Herman Kahn", "Pierre Wack", "Peter Schwartz"]
 obras: ["The Art of the Long View (1991)"]
 relacionados: ["pensamiento-de-segundo-orden", "pensamiento-probabilistico", "analisis-premortem", "flujo-de-caja"]

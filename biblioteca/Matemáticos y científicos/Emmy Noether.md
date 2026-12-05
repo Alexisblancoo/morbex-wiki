@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Invariante Variationsprobleme (1918)", "Idealtheorie in Ringbereichen (1921)", "Abstrakter Aufbau der Idealtheorie in algebraischen Zahl- und Funktionenkörpern (1927)"]
 relacionados: ["david-hilbert", "paul-dirac", "pensamiento-de-primeros-principios"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Pueblo enfermo (1909)", "Raza de bronce (1919)", "Historia general de Bolivia (1922)"]
 relacionados: ["franz-tamayo", "augusto-cespedes", "adela-zamudio", "sesgo-de-confirmacion"]

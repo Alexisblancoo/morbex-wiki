@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["clasificacion-abc-de-inventario", "conteo-ciclico", "tiempo-de-reposicion-lead-time", "indicadores-clave-kpi", "transito-aduanero-y-puertos-de-salida"]

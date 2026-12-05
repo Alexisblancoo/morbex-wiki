@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["valuacion-de-inventarios", "costo-de-ventas", "ajuste-por-inflacion", "costo-puesto-en-almacen-landed-cost", "traslado-del-tipo-de-cambio-a-precios-pass-through"]

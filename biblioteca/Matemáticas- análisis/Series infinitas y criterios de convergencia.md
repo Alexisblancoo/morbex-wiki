@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Jean le Rond d'Alembert", "Augustin-Louis Cauchy", "Gottfried Wilhelm Leibniz"]
 obras: ["Cours d'analyse de l'École Royale Polytechnique (1821)"]
 relacionados: ["sucesiones-y-convergencia", "serie-geometrica", "serie-de-taylor", "funcion-zeta-e-hipotesis-de-riemann"]

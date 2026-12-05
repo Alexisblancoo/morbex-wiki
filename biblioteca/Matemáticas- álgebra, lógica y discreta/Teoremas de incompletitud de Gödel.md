@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Kurt Gödel", "J. Barkley Rosser"]
 obras: ["Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)"]
 relacionados: ["logica-proposicional-y-de-predicados", "maquina-de-turing-y-computabilidad", "teorema-fundamental-de-la-aritmetica", "auditoria-externa", "el-mapa-no-es-el-territorio"]

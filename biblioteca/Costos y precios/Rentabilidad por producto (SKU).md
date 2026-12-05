@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["margen-bruto", "costeo-basado-en-actividades-abc", "mezcla-de-ventas", "contribucion-marginal"]

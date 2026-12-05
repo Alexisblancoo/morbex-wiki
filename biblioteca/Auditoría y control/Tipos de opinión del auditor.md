@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: ["ISA 700 Formación de la opinión y emisión del informe de auditoría (2016)", "ISA 705 Modificaciones a la opinión en el informe del auditor independiente (2016)"]
 relacionados: ["auditoria-financiera", "materialidad", "evidencia-de-auditoria", "auditoria-externa"]

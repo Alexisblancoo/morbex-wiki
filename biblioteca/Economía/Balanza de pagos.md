@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["David Hume", "James Meade"]
 obras: ["Political Discourses (1752)", "The Balance of Payments (1951)"]
 relacionados: ["tipo-de-cambio-real", "ventaja-comparativa", "politica-fiscal", "politica-monetaria"]

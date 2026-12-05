@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["seguro-de-transporte-de-carga", "riesgo-moral", "siniestro-y-reclamo-al-seguro", "valor-asegurado-de-la-mercaderia"]

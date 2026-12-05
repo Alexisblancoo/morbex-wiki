@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Michael C. Jensen", "Alfred Rappaport"]
 obras: ["Agency Costs of Free Cash Flow, Corporate Finance, and Takeovers (1986)", "Creating Shareholder Value (1986)"]
 relacionados: ["flujo-de-caja", "capital-de-trabajo", "valor-actual-neto", "ebitda", "principio-de-devengado"]

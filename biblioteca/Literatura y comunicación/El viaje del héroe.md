@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Joseph Campbell", "Christopher Vogler"]
 obras: ["The Hero with a Thousand Faces (1949)", "The Writer's Journey (1992)"]
 relacionados: ["estructura-en-tres-actos", "homero", "marca", "propuesta-de-valor"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["John Maynard Keynes", "Richard Musgrave"]
 obras: ["The General Theory of Employment, Interest and Money (1936)", "The Theory of Public Finance (1959)"]
 relacionados: ["pib", "politica-monetaria", "balanza-de-pagos", "inflacion"]

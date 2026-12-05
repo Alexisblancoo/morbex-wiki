@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["transito-aduanero-y-puertos-de-salida", "transporte-multimodal", "tiempo-de-transito", "carta-de-porte-terrestre-y-manifiesto-internacional-de-carga", "costos-de-transaccion"]

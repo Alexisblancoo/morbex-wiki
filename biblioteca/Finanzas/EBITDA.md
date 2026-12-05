@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["John C. Malone (popularizó el uso del EBITDA)"]
 obras: []
 relacionados: ["estado-de-resultados", "depreciacion", "flujo-de-caja-libre", "valoracion-por-multiplos"]

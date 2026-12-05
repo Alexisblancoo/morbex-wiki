@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["valor-del-dinero-en-el-tiempo", "apalancamiento-financiero", "costo-de-capital"]

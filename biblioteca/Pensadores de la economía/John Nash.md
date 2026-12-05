@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Equilibrium Points in N-Person Games (1950)", "The Bargaining Problem (1950)", "Non-Cooperative Games (1951)"]
 relacionados: ["competencia-perfecta-y-monopolio", "estrategias-de-precio", "elinor-ostrom", "cinco-fuerzas-de-porter"]

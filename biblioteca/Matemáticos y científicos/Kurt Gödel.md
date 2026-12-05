@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Die Vollständigkeit der Axiome des logischen Funktionenkalküls (1930)", "Über formal unentscheidbare Sätze der Principia Mathematica und verwandter Systeme I (1931)", "The Consistency of the Axiom of Choice and of the Generalized Continuum-Hypothesis with the Axioms of Set Theory (1940)"]
 relacionados: ["david-hilbert", "alan-turing", "el-mapa-no-es-el-territorio"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Pierre de Fermat", "Ernst Kummer", "Gerhard Frey", "Ken Ribet", "Andrew Wiles", "Richard Taylor"]
 obras: ["Modular elliptic curves and Fermat's Last Theorem (1995)", "Ring-theoretic properties of certain Hecke algebras (1995)"]
 relacionados: ["numeros-primos", "anillos-y-cuerpos", "criptografia-de-clave-publica", "problemas-del-milenio", "teorema-fundamental-de-la-aritmetica"]

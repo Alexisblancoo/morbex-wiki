@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["carta-de-credito", "cobranza-documentaria", "capital-de-trabajo", "flujo-de-caja", "informacion-asimetrica"]

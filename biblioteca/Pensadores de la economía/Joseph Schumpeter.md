@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Business Cycles (1939)", "Capitalism, Socialism and Democracy (1942)", "History of Economic Analysis (1954)"]
 relacionados: ["destruccion-creativa", "paul-romer", "innovacion", "emprendimiento"]

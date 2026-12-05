@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: ["Jonathan N. Harris"]
 obras: ["What Did We Earn Last Month? (1936)"]
 relacionados: ["valuacion-de-inventarios", "margen-bruto", "punto-de-equilibrio", "contribucion-marginal", "estado-de-resultados"]

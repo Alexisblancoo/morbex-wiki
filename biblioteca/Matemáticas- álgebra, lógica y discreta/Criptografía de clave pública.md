@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Whitfield Diffie", "Martin E. Hellman", "Ronald L. Rivest", "Adi Shamir", "Leonard M. Adleman"]
 obras: ["New Directions in Cryptography (1976)", "A Method for Obtaining Digital Signatures and Public-Key Cryptosystems (1978)"]
 relacionados: ["numeros-primos", "teorema-fundamental-de-la-aritmetica", "aritmetica-modular", "grupos", "facturacion-electronica"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: ["ISA 530 Muestreo de auditoría (2009)"]
 relacionados: ["evidencia-de-auditoria", "materialidad", "ley-de-benford", "riesgo-de-auditoria"]

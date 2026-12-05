@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Francis Bacon", "René Descartes"]
 obras: ["Novum Organum (1620)", "Discours de la méthode (1637)"]
 relacionados: ["falsacionismo", "paradigmas-cientificos", "reproducibilidad-cientifica", "sesgo-de-confirmacion"]

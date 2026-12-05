@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["matriz-de-riesgos-probabilidad-por-impacto", "planificacion-por-escenarios", "gestion-de-inventarios-stock-de-seguridad", "riesgo-de-liquidez", "antifragilidad"]

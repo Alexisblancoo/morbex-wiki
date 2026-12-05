@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["transferencia-internacional-swift", "gastos-de-transferencia-our-sha-y-ben", "codigos-swift-bic-e-iban", "prevencion-del-lavado-de-dinero"]

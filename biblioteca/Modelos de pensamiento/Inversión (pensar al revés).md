@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Carl Gustav Jacobi", "Charlie Munger"]
 obras: []
 relacionados: ["analisis-premortem", "margen-de-seguridad", "pensamiento-de-primeros-principios", "flujo-de-caja"]

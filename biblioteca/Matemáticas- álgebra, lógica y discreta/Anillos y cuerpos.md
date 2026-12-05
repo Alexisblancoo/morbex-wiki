@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Richard Dedekind", "David Hilbert", "Ernst Steinitz", "Emmy Noether"]
 obras: ["Algebraische Theorie der Körper (1910)", "Idealtheorie in Ringbereichen (1921)"]
 relacionados: ["grupos", "aritmetica-modular", "espacios-vectoriales", "numeros-primos", "criptografia-de-clave-publica"]

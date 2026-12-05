@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["valor-en-aduana", "declaracion-de-importacion-dim", "certificado-de-origen-y-preferencias-arancelarias", "despachante-de-aduana"]

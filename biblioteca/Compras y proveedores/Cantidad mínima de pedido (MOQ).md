@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["economias-de-escala", "costos-fijos-y-variables", "capital-de-trabajo", "ciclo-de-conversion-de-efectivo"]

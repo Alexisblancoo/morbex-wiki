@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Norbert Wiener", "Arturo Rosenblueth", "Julian Bigelow"]
 obras: ["Behavior, Purpose and Teleology (1943)", "Cybernetics (1948)"]
 relacionados: ["teoria-de-control", "sistemas-complejos-y-emergencia", "teoria-del-caos-y-efecto-mariposa", "gestion-de-inventarios-stock-de-seguridad"]

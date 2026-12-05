@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Richard Thaler"]
 obras: ["Mental Accounting and Consumer Choice (1985)", "Mental Accounting Matters (1999)"]
 relacionados: ["flujo-de-caja", "costo-de-oportunidad", "efecto-marco-framing", "capital-de-trabajo", "economia-conductual"]

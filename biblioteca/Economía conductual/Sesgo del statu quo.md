@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["William Samuelson", "Richard Zeckhauser"]
 obras: ["Status Quo Bias in Decision Making (1988)"]
 relacionados: ["aversion-a-la-perdida", "efecto-dotacion", "empujon-nudge", "costo-de-oportunidad", "economia-conductual"]

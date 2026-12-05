@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Nature of the Firm (1937)", "The Problem of Social Cost (1960)"]
 relacionados: ["externalidades", "douglass-north", "elinor-ostrom", "costo-de-oportunidad"]

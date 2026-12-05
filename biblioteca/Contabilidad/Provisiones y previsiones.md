@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Norma Internacional de Contabilidad 37: Provisiones, pasivos contingentes y activos contingentes (1998)"]
 relacionados: ["antiguedad-de-cuentas-por-cobrar", "niif", "principio-de-devengado", "riesgo-moral"]

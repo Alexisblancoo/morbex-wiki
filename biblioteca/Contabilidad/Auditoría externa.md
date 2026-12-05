@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: []
 relacionados: ["control-interno", "niif", "balance-general", "provisiones-y-previsiones"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["On Computable Numbers, with an Application to the Entscheidungsproblem (1936)", "Computing Machinery and Intelligence (1950)", "The Chemical Basis of Morphogenesis (1952)"]
 relacionados: ["john-von-neumann", "kurt-godel", "claude-shannon", "modelos-de-lenguaje-llm-y-alucinaciones"]

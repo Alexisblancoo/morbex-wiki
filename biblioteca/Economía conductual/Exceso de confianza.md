@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Baruch Fischhoff", "Paul Slovic", "Sarah Lichtenstein"]
 obras: ["Knowing with Certainty: The Appropriateness of Extreme Confidence (1977)"]
 relacionados: ["sesgo-de-confirmacion", "sesgo-de-supervivencia", "heuristica-de-disponibilidad", "riesgo-y-rendimiento", "flujo-de-caja"]

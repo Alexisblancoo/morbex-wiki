@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["solicitud-de-cotizacion-rfq", "orden-de-compra", "carta-de-credito", "declaracion-de-importacion-dim"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["transferencia-internacional-swift", "banco-corresponsal", "costos-de-transaccion", "pago-anticipado-y-cuenta-abierta"]

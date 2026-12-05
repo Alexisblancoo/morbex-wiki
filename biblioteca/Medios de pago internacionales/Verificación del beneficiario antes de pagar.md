@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["fraude-por-correo-comprometido-bec", "codigos-swift-bic-e-iban", "segregacion-de-funciones", "control-interno", "gestion-de-proveedores"]

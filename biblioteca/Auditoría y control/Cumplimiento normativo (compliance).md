@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["International Organization for Standardization (ISO)"]
 obras: ["ISO 37301:2021 Compliance management systems — Requirements with guidance for use"]
 relacionados: ["gobierno-corporativo", "prevencion-del-lavado-de-dinero", "control-interno", "auditoria-interna"]

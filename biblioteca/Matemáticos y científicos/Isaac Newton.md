@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Philosophiae Naturalis Principia Mathematica (1687)", "Opticks (1704)", "Method of Fluxions (1736)"]
 relacionados: ["gottfried-leibniz", "tasa-interna-de-retorno", "costo-marginal"]

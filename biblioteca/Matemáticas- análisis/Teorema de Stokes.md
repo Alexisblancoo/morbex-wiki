@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["George Gabriel Stokes", "William Thomson", "Élie Cartan"]
 obras: []
 relacionados: ["teorema-fundamental-del-calculo", "calculo-vectorial-gradiente-divergencia-y-rotacional", "variedades-diferenciables", "analisis-complejo-y-formula-integral-de-cauchy"]

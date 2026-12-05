@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Michael E. Porter"]
 obras: ["Competitive Advantage: Creating and Sustaining Superior Performance (1985)", "Competitive Strategy (1980)"]
 relacionados: ["estrategia-del-oceano-azul", "cinco-fuerzas-de-porter", "cadena-de-valor", "ventaja-comparativa", "propuesta-de-valor"]

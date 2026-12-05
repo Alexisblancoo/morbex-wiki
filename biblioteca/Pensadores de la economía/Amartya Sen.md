@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Collective Choice and Social Welfare (1970)", "Poverty and Famines (1981)", "Development as Freedom (1999)"]
 relacionados: ["pib", "costo-de-oportunidad", "joseph-stiglitz", "utilidad-marginal"]

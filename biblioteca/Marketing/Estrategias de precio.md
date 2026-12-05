@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: []
 obras: []
 relacionados: ["mezcla-de-marketing-4p", "propuesta-de-valor", "posicionamiento", "cinco-fuerzas-de-porter"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Purchasing Power of Money (1911)", "The Theory of Interest (1930)", "The Debt-Deflation Theory of Great Depressions (1933)"]
 relacionados: ["teoria-cuantitativa-del-dinero", "inflacion", "valor-del-dinero-en-el-tiempo", "hyman-minsky", "milton-friedman"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Michael E. Porter"]
 obras: ["Competitive Strategy: Techniques for Analyzing Industries and Competitors (1980)"]
 relacionados: ["analisis-foda", "cadena-de-valor", "estrategias-de-precio"]

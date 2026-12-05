@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["William Stanley Jevons", "Carl Menger", "Léon Walras", "Vilfredo Pareto", "John Hicks"]
 obras: ["The Theory of Political Economy (1871)", "Value and Capital (1939)"]
 relacionados: ["utilidad-marginal", "elasticidad-precio-de-la-demanda", "oferta-y-demanda", "economia-conductual"]

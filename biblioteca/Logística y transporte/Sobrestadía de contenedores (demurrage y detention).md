@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["almacenaje-portuario-y-dias-libres", "flete-maritimo-fcl-y-lcl", "corredores-de-acceso-a-puertos-para-bolivia", "margen-bruto", "transito-aduanero-y-puertos-de-salida"]

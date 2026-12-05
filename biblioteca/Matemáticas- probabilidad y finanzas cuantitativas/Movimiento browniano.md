@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Robert Brown", "Louis Bachelier", "Albert Einstein", "Norbert Wiener"]
 obras: ["Théorie de la spéculation (1900)"]
 relacionados: ["procesos-estocasticos", "calculo-de-ito", "distribucion-normal", "modelo-de-black-scholes-merton"]

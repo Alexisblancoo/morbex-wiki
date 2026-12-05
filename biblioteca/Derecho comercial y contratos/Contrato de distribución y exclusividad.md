@@ -8,6 +8,7 @@ tipo: concepto
 area: "Derecho comercial y contratos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Derecho comercial y contratos]]"
 autores: []
 obras: []
 relacionados: ["contrato-de-agencia-o-representacion-comercial", "canales-de-distribucion", "marcas-y-propiedad-intelectual", "clausula-penal"]

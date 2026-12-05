@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Euclides", "Arquímedes"]
 obras: []
 relacionados: ["series-infinitas-y-criterios-de-convergencia", "valor-del-dinero-en-el-tiempo", "valor-actual-neto", "multiplicador-keynesiano", "retencion-y-churn"]

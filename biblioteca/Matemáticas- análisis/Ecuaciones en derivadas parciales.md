@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Jean le Rond d'Alembert", "Leonhard Euler", "Pierre-Simon Laplace", "Joseph Fourier"]
 obras: ["Théorie analytique de la chaleur (1822)"]
 relacionados: ["ecuaciones-diferenciales-ordinarias", "series-de-fourier", "calculo-vectorial-gradiente-divergencia-y-rotacional", "opciones-financieras"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Cours d'analyse de l'École Royale Polytechnique (1821)", "Résumé des leçons données à l'École Royale Polytechnique sur le calcul infinitésimal (1823)", "Exercices de mathématiques (1826-1830)"]
 relacionados: ["leonhard-euler", "bernhard-riemann", "gottfried-leibniz"]

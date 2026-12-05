@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["riesgo-de-credito", "carta-de-credito", "pago-anticipado-y-cuenta-abierta", "cobranza-documentaria", "informacion-asimetrica"]

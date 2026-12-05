@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Arthur Pigou", "Ronald Coase"]
 obras: ["The Economics of Welfare (1920)", "The Problem of Social Cost (1960)"]
 relacionados: ["mano-invisible", "crecimiento-endogeno", "informacion-asimetrica"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Kiyosi Itô"]
 obras: ["On stochastic differential equations (1951)"]
 relacionados: ["movimiento-browniano", "modelo-de-black-scholes-merton", "procesos-estocasticos", "martingala"]

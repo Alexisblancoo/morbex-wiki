@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["tiempo-de-transito", "conocimiento-de-embarque-bl", "flete-aereo-y-guia-aerea", "transporte-multimodal", "almacenaje-portuario-y-dias-libres"]

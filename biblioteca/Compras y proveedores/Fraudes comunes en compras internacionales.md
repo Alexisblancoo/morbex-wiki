@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["auditoria-de-fabrica", "evaluacion-y-homologacion-de-proveedores", "control-interno", "segregacion-de-funciones", "triangulo-del-fraude"]

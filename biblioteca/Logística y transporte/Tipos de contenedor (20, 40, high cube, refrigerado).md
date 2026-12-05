@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["flete-maritimo-fcl-y-lcl", "sobrestadia-de-contenedores-demurrage-y-detention", "transporte-multimodal", "peso-volumetrico-y-peso-tasable"]

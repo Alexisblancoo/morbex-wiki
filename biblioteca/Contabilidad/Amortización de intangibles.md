@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Norma Internacional de Contabilidad 38: Activos intangibles (1998)"]
 relacionados: ["depreciacion", "niif", "estado-de-resultados", "balance-general"]

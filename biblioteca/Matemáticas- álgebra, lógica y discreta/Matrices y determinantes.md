@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Gottfried Wilhelm Leibniz", "Augustin-Louis Cauchy", "James Joseph Sylvester", "Arthur Cayley"]
 obras: ["A Memoir on the Theory of Matrices (1858)"]
 relacionados: ["espacios-vectoriales", "valores-y-vectores-propios", "descomposicion-en-valores-singulares-svd", "regresion-lineal", "diversificacion"]

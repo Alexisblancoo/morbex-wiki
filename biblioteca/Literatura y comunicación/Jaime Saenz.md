@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["El escalpelo (1955)", "Visitante profundo (1964)", "Felipe Delgado (1979)", "Imágenes paceñas (1979)"]
 relacionados: ["franz-tamayo", "augusto-cespedes", "metafora-y-analogia", "investigacion-de-mercados"]

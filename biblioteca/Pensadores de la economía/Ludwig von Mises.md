@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Theorie des Geldes und der Umlaufsmittel (1912)", "Die Gemeinwirtschaft (1922)", "Human Action (1949)"]
 relacionados: ["friedrich-hayek", "politica-monetaria", "inflacion", "john-maynard-keynes"]

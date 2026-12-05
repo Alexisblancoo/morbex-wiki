@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["costo-de-oportunidad", "lote-economico-de-compra-eoq", "obsolescencia-y-mermas", "capital-de-trabajo", "valuacion-de-inventarios"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Isaac Newton", "Joseph Raphson", "Thomas Simpson"]
 obras: ["Analysis aequationum universalis (1690)"]
 relacionados: ["tasa-interna-de-retorno", "optimizacion-convexa", "modelo-de-black-scholes-merton"]

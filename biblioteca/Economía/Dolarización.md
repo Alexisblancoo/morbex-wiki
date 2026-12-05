@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: []
 obras: []
 relacionados: ["inflacion", "politica-monetaria", "senoreaje", "trinidad-imposible-mundell-fleming", "descalce-de-monedas"]

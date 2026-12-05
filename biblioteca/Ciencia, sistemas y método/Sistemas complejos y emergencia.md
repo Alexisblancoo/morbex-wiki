@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Philip W. Anderson", "John H. Holland"]
 obras: ["More Is Different (1972)", "Emergence: From Chaos to Order (1998)"]
 relacionados: ["teoria-de-redes", "teoria-general-de-sistemas", "teoria-del-caos-y-efecto-mariposa", "modelos-y-simulacion"]

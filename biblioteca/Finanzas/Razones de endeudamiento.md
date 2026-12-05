@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["activo-pasivo-patrimonio", "apalancamiento-financiero", "balance-general", "costo-de-capital"]

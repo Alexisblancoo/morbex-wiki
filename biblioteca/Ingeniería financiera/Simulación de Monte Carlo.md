@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["Stanislaw Ulam", "John von Neumann", "Nicholas Metropolis", "Phelim P. Boyle"]
 obras: ["The Monte Carlo Method (1949)", "Options: A Monte Carlo Approach (1977)"]
 relacionados: ["ley-de-los-grandes-numeros", "valor-en-riesgo-var", "prueba-de-estres", "valor-actual-neto", "opciones-financieras"]

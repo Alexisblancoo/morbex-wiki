@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["W. Max Corden", "J. Peter Neary"]
 obras: ["Booming Sector and De-Industrialisation in a Small Open Economy (1982)"]
 relacionados: ["tipo-de-cambio-real", "balanza-de-pagos", "devaluacion-y-depreciacion-cambiaria", "ventaja-comparativa"]

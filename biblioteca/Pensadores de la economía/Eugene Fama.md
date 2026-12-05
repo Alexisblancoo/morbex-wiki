@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Efficient Capital Markets: A Review of Theory and Empirical Work (1970)", "Foundations of Finance (1976)", "Common Risk Factors in the Returns on Stocks and Bonds (1993)"]
 relacionados: ["riesgo-y-rendimiento", "modelo-capm", "harry-markowitz", "richard-thaler", "expectativas-racionales"]

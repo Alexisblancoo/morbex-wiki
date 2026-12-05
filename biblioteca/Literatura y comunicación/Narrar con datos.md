@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Edward Tufte", "Cole Nussbaumer Knaflic"]
 obras: ["The Visual Display of Quantitative Information (1983)", "Storytelling with Data (2015)"]
 relacionados: ["visualizacion-honesta-de-datos", "calidad-de-datos", "principio-de-la-piramide-de-minto", "indicadores-clave-kpi"]

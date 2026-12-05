@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Juris Hartmanis", "Richard E. Stearns", "Stephen A. Cook", "Leonid Levin", "Richard M. Karp"]
 obras: ["On the Computational Complexity of Algorithms (1965)", "The Complexity of Theorem-Proving Procedures (1971)", "Computers and Intractability: A Guide to the Theory of NP-Completeness (1979)"]
 relacionados: ["maquina-de-turing-y-computabilidad", "teoria-de-grafos", "combinatoria", "criptografia-de-clave-publica", "problemas-del-milenio"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["George Boole", "Gottlob Frege", "Charles Sanders Peirce", "Bertrand Russell", "David Hilbert"]
 obras: ["An Investigation of the Laws of Thought (1854)", "Begriffsschrift (1879)", "Grundzüge der theoretischen Logik (1928)"]
 relacionados: ["teoria-de-conjuntos", "induccion-matematica", "teoremas-de-incompletitud-de-godel", "maquina-de-turing-y-computabilidad", "correlacion-no-implica-causalidad"]

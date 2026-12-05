@@ -8,6 +8,7 @@ tipo: teoria
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Donald R. Cressey"]
 obras: ["Other People's Money: A Study in the Social Psychology of Embezzlement (1953)"]
 relacionados: ["auditoria-forense", "segregacion-de-funciones", "control-interno", "prevencion-del-lavado-de-dinero"]

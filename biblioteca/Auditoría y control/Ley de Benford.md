@@ -8,6 +8,7 @@ tipo: teoria
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Simon Newcomb", "Frank Benford"]
 obras: ["Note on the Frequency of Use of the Different Digits in Natural Numbers (1881)", "The Law of Anomalous Numbers (1938)"]
 relacionados: ["muestreo-de-auditoria", "auditoria-forense", "valores-atipicos", "calidad-de-datos"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Robert J. Hanlon"]
 obras: []
 relacionados: ["navaja-de-occam", "el-mapa-no-es-el-territorio", "conciliacion-bancaria", "riesgo-moral"]

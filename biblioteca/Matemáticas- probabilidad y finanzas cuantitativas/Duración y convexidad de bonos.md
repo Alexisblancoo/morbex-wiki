@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Frederick Macaulay", "John Hicks"]
 obras: ["Some Theoretical Problems Suggested by the Movements of Interest Rates, Bond Yields and Stock Prices in the United States since 1856 (1938)"]
 relacionados: ["bonos-y-rendimiento", "estructura-temporal-de-tasas-de-interes", "valor-actual-neto", "riesgo-de-liquidez"]

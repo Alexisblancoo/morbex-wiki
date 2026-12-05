@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["diferencia-de-cambio-contable", "exposicion-cambiaria-por-transaccion", "descalce-de-monedas", "niif"]

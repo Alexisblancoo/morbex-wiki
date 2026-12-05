@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["razones-de-liquidez", "presupuesto-de-caja", "flujo-de-caja", "capital-de-trabajo", "prueba-de-estres"]

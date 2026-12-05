@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["declaracion-de-importacion-dim", "partida-arancelaria-y-sistema-armonizado", "cif", "fob"]

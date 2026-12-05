@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Apuntes del subsuelo (1864)", "Crimen y castigo (1866)", "Los demonios (1872)", "Los hermanos Karamázov (1880)"]
 relacionados: ["leon-tolstoi", "economia-conductual", "teoria-prospectiva", "riesgo-moral"]

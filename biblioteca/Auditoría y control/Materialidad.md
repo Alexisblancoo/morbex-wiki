@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: ["ISA 320 Materialidad en la planificación y ejecución de la auditoría (2009)"]
 relacionados: ["riesgo-de-auditoria", "evidencia-de-auditoria", "auditoria-financiera", "muestreo-de-auditoria"]

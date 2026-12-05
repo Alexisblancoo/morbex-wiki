@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["dias-de-inventario-o-cobertura", "clasificacion-abc-de-inventario", "costo-de-ventas", "valuacion-de-inventarios", "ciclo-de-conversion-de-efectivo"]

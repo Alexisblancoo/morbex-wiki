@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Jacob Bernoulli", "Leonhard Euler"]
 obras: ["Introductio in analysin infinitorum (1748)"]
 relacionados: ["limite", "serie-de-taylor", "interes-simple-y-compuesto", "escala-logaritmica", "tasa-de-crecimiento-anual-compuesta-cagr"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["John P. A. Ioannidis"]
 obras: ["Why Most Published Research Findings Are False (2005)"]
 relacionados: ["metodo-cientifico", "calidad-de-datos", "modelos-y-simulacion", "sesgo-de-confirmacion"]

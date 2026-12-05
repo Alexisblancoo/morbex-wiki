@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Aristóteles", "George Lakoff", "Mark Johnson"]
 obras: ["Poética (siglo IV a. C.)", "Metaphors We Live By (1980)"]
 relacionados: ["el-mapa-no-es-el-territorio", "efecto-marco-framing", "retorica-aristotelica", "escritura-clara-y-lenguaje-llano"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Amos Tversky", "Daniel Kahneman"]
 obras: ["The Framing of Decisions and the Psychology of Choice (1981)"]
 relacionados: ["teoria-prospectiva", "aversion-a-la-perdida", "anclaje", "estrategias-de-precio", "daniel-kahneman"]

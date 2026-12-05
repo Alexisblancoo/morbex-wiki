@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Creación de la pedagogía nacional (1910)", "La Prometheida o las Oceánides (1917)", "Scherzos (1932)"]
 relacionados: ["alcides-arguedas", "adela-zamudio", "jaime-saenz", "investigacion-de-mercados"]

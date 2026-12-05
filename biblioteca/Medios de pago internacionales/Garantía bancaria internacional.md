@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: ["ICC Uniform Rules for Demand Guarantees — URDG 758 (2010)"]
 relacionados: ["carta-de-credito-stand-by", "carta-de-credito", "riesgo-de-credito", "gestion-de-proveedores"]

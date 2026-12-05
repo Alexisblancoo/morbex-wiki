@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["David Hilbert", "John von Neumann"]
 obras: ["Mathematische Grundlagen der Quantenmechanik (1932)"]
 relacionados: ["espacios-de-banach", "series-de-fourier", "integral-de-lebesgue", "regresion-lineal"]

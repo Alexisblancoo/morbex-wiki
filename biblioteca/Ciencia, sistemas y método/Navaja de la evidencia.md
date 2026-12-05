@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Marcello Truzzi", "Carl Sagan"]
 obras: ["On the Extraordinary: An Attempt at Clarification (1978)", "The Demon-Haunted World: Science as a Candle in the Dark (1995)"]
 relacionados: ["metodo-cientifico", "falsacionismo", "razonamiento-bayesiano", "pensamiento-probabilistico", "sesgo-de-confirmacion"]

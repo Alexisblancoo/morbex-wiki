@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["John von Neumann", "Oskar Morgenstern", "Leonard J. Savage"]
 obras: ["Theory of Games and Economic Behavior (1944)", "The Foundations of Statistics (1954)"]
 relacionados: ["teoria-de-juegos", "valor-esperado", "razonamiento-bayesiano", "riesgo-y-rendimiento", "modelos-y-simulacion"]

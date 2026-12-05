@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["John von Neumann", "Oskar Morgenstern", "John Nash"]
 obras: ["Theory of Games and Economic Behavior (1944)"]
 relacionados: ["equilibrio-de-nash", "dilema-del-prisionero", "oligopolio", "informacion-asimetrica"]

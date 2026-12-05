@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Dwight D. Eisenhower", "Stephen Covey"]
 obras: ["The 7 Habits of Highly Effective People (1989)"]
 relacionados: ["principio-de-pareto-80-20", "costo-de-oportunidad", "analisis-foda", "indicadores-clave-kpi"]

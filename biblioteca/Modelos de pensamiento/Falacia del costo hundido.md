@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Hal Arkes", "Catherine Blumer", "Richard Thaler"]
 obras: []
 relacionados: ["costo-de-oportunidad", "economia-conductual", "daniel-kahneman", "inversion-pensar-al-reves"]

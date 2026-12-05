@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Francis Galton", "Karl Pearson"]
 obras: ["Natural Inheritance (1889)"]
 relacionados: ["correlacion-no-implica-causalidad", "puntaje-z", "promedio-y-mediana"]

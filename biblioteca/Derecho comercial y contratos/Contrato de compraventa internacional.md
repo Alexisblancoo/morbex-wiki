@@ -8,6 +8,7 @@ tipo: concepto
 area: "Derecho comercial y contratos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Derecho comercial y contratos]]"
 autores: []
 obras: []
 relacionados: ["convencion-de-viena-cisg", "incoterms-2020", "ley-aplicable-y-jurisdiccion", "carta-de-credito", "incumplimiento-contractual-e-indemnizacion"]

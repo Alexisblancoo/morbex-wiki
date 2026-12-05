@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Henri Lebesgue"]
 obras: ["Intégrale, longueur, aire (1902)", "Leçons sur l'intégration et la recherche des fonctions primitives (1904)"]
 relacionados: ["teoria-de-la-medida", "integral-de-riemann", "espacios-de-hilbert", "valor-esperado"]

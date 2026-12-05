@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Les méthodes nouvelles de la mécanique céleste (1892-1899)", "Analysis Situs (1895)", "La Science et l'Hypothèse (1902)", "Science et Méthode (1908)"]
 relacionados: ["planificacion-por-escenarios", "cisne-negro", "el-mapa-no-es-el-territorio", "david-hilbert"]

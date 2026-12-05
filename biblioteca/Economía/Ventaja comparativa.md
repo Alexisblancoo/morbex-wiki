@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["David Ricardo"]
 obras: ["On the Principles of Political Economy and Taxation (1817)"]
 relacionados: ["costo-de-oportunidad", "balanza-de-pagos", "tipo-de-cambio-real"]

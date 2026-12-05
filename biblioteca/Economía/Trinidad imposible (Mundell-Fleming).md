@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Robert Mundell", "Marcus Fleming"]
 obras: ["Domestic Financial Policies under Fixed and under Floating Exchange Rates (1962)", "Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates (1963)"]
 relacionados: ["politica-monetaria", "balanza-de-pagos", "devaluacion-y-depreciacion-cambiaria", "paridad-de-tasas-de-interes", "dolarizacion"]

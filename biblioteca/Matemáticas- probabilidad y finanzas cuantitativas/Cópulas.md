@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Abe Sklar", "David X. Li"]
 obras: ["Fonctions de répartition à n dimensions et leurs marges (1959)"]
 relacionados: ["distribuciones-de-colas-pesadas", "diversificacion", "correlacion-no-implica-causalidad", "valor-en-riesgo-var"]

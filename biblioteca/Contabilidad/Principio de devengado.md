@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: []
 relacionados: ["flujo-de-caja", "estado-de-resultados", "costo-de-ventas"]

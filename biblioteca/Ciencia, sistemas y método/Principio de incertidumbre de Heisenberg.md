@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Werner Heisenberg"]
 obras: ["Über den anschaulichen Inhalt der quantentheoretischen Kinematik und Mechanik (1927)", "Physics and Philosophy (1958)"]
 relacionados: ["mecanica-cuantica", "pensamiento-probabilistico", "modelos-y-simulacion", "teoria-de-la-decision"]

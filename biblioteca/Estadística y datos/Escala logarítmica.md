@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["John Napier"]
 obras: ["Mirifici Logarithmorum Canonis Descriptio (1614)"]
 relacionados: ["tasa-de-crecimiento-anual-compuesta-cagr", "visualizacion-honesta-de-datos", "series-de-tiempo", "numeros-indice"]

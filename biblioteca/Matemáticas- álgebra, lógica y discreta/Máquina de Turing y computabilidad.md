@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Alan Turing", "Alonzo Church", "Kurt Gödel", "Stephen Cole Kleene"]
 obras: ["On Computable Numbers, with an Application to the Entscheidungsproblem (1936)", "An Unsolvable Problem of Elementary Number Theory (1936)"]
 relacionados: ["teoremas-de-incompletitud-de-godel", "complejidad-computacional-y-p-vs-np", "logica-proposicional-y-de-predicados", "modelos-de-lenguaje-llm-y-alucinaciones"]

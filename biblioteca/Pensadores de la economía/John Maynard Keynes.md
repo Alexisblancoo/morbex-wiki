@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Economic Consequences of the Peace (1919)", "A Treatise on Money (1930)", "The General Theory of Employment, Interest and Money (1936)"]
 relacionados: ["friedrich-hayek", "milton-friedman", "demanda-agregada", "politica-fiscal"]

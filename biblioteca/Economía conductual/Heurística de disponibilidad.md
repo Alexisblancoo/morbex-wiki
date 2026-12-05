@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Amos Tversky", "Daniel Kahneman"]
 obras: ["Availability: A Heuristic for Judging Frequency and Probability (1973)", "Judgment under Uncertainty: Heuristics and Biases (1974)"]
 relacionados: ["anclaje", "sesgo-de-confirmacion", "ley-de-los-grandes-numeros", "daniel-kahneman", "economia-conductual"]

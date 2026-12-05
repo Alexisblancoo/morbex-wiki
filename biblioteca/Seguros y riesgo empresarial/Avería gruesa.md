@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["averia-particular", "clausulas-del-instituto-icc-a-b-y-c", "seguro-de-transporte-de-carga", "transito-aduanero-y-puertos-de-salida"]

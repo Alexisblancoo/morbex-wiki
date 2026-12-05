@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Ficciones (1944)", "El Aleph (1949)", "Otras inquisiciones (1952)"]
 relacionados: ["el-mapa-no-es-el-territorio", "navaja-de-occam", "miguel-de-cervantes", "metafora-y-analogia"]

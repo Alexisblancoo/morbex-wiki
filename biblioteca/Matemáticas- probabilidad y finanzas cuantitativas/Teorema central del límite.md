@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Abraham de Moivre", "Pierre-Simon Laplace", "Aleksandr Lyapunov"]
 obras: ["Théorie analytique des probabilités (1812)"]
 relacionados: ["distribucion-normal", "ley-de-los-grandes-numeros", "intervalo-de-confianza", "distribuciones-de-colas-pesadas"]

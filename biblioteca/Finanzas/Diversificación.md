@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Harry Markowitz"]
 obras: ["Portfolio Selection (1952)", "Portfolio Selection: Efficient Diversification of Investments (1959)"]
 relacionados: ["riesgo-y-rendimiento", "modelo-capm", "descalce-de-monedas"]

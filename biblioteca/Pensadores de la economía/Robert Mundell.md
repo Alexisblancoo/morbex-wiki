@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["A Theory of Optimum Currency Areas (1961)", "Capital Mobility and Stabilization Policy under Fixed and Flexible Exchange Rates (1963)", "International Economics (1968)"]
 relacionados: ["tipo-de-cambio-real", "balanza-de-pagos", "politica-monetaria", "politica-fiscal", "descalce-de-monedas"]

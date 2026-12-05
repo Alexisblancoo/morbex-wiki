@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Leonhard Euler", "Bernhard Riemann"]
 obras: ["Über die Anzahl der Primzahlen unter einer gegebenen Grösse (1859)"]
 relacionados: ["series-infinitas-y-criterios-de-convergencia", "analisis-complejo-y-formula-integral-de-cauchy", "pensamiento-de-primeros-principios"]

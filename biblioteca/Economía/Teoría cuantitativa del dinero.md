@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Irving Fisher", "Milton Friedman"]
 obras: ["The Purchasing Power of Money (1911)", "Studies in the Quantity Theory of Money (1956)"]
 relacionados: ["inflacion", "politica-monetaria", "pib", "expectativas-racionales"]

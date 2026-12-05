@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Administrative Behavior (1947)", "Models of Man (1957)", "The Sciences of the Artificial (1969)"]
 relacionados: ["economia-conductual", "daniel-kahneman", "richard-thaler", "teoria-del-consumidor"]

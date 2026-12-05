@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Irving Fisher", "Joel Dean"]
 obras: ["The Rate of Interest (1907)", "Capital Budgeting (1951)"]
 relacionados: ["valor-del-dinero-en-el-tiempo", "tasa-interna-de-retorno", "costo-de-capital"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Alfred Marshall"]
 obras: ["Principles of Economics (1890)"]
 relacionados: ["oferta-y-demanda", "teoria-del-consumidor", "competencia-perfecta-y-monopolio"]

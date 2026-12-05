@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["John C. Cox", "Stephen A. Ross", "J. Michael Harrison", "David M. Kreps"]
 obras: ["The valuation of options for alternative stochastic processes (1976)", "Martingales and arbitrage in multiperiod securities markets (1979)"]
 relacionados: ["martingala", "modelo-de-black-scholes-merton", "modelo-binomial-de-valoracion-de-opciones", "contrato-forward"]

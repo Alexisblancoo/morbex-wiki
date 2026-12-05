@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Adolf A. Berle", "Gardiner C. Means"]
 obras: ["The Modern Corporation and Private Property (1932)", "Report of the Committee on the Financial Aspects of Corporate Governance (1992)"]
 relacionados: ["auditoria-interna", "control-interno", "cumplimiento-normativo-compliance", "transparencia"]

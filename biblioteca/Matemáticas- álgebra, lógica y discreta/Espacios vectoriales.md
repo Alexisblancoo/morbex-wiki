@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Hermann Grassmann", "Giuseppe Peano", "Stefan Banach", "Paul Halmos"]
 obras: ["Théorie des opérations linéaires (1932)", "Finite-Dimensional Vector Spaces (1942)"]
 relacionados: ["matrices-y-determinantes", "valores-y-vectores-propios", "anillos-y-cuerpos", "regresion-lineal", "generacion-aumentada-por-recuperacion-rag"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Adam Smith", "Alfred Marshall"]
 obras: ["An Inquiry into the Nature and Causes of the Wealth of Nations (1776)", "Principles of Economics (1890)"]
 relacionados: ["costo-marginal", "rendimientos-decrecientes", "adam-smith", "alfred-marshall", "punto-de-equilibrio"]

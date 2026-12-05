@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: ["Benjamin Graham", "David Dodd"]
 obras: ["Security Analysis (1934)", "The Intelligent Investor (1949)"]
 relacionados: ["analisis-de-sensibilidad-del-precio", "costos-fijos-y-variables", "margen-bruto", "margen-de-seguridad", "punto-de-equilibrio"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Dave Chaffey", "Philip Kotler"]
 obras: ["Digital Marketing (2019)", "Marketing Management (1967)"]
 relacionados: ["embudo-de-ventas", "marca", "segmentacion-de-mercado", "investigacion-de-mercados", "costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv"]

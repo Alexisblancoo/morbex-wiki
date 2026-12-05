@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["nivel-de-servicio", "gestion-de-inventarios-stock-de-seguridad", "punto-de-pedido", "tiempo-de-reposicion-lead-time", "ventas-perdidas"]

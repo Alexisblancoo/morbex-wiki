@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["diversificacion", "gestion-de-proveedores", "cantidad-minima-de-pedido-moq", "gestion-de-inventarios-stock-de-seguridad"]

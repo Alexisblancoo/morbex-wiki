@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Irving Fisher", "Étienne Laspeyres", "Hermann Paasche"]
 obras: ["The Making of Index Numbers (1922)"]
 relacionados: ["inflacion", "tipo-de-cambio-real", "series-de-tiempo", "tasa-de-crecimiento-anual-compuesta-cagr"]

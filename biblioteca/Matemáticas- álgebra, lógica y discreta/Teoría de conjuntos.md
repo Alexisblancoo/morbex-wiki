@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Georg Cantor", "Richard Dedekind", "Ernst Zermelo", "Abraham Fraenkel"]
 obras: ["Was sind und was sollen die Zahlen? (1888)", "Untersuchungen über die Grundlagen der Mengenlehre I (1908)"]
 relacionados: ["funciones-y-relaciones", "logica-proposicional-y-de-predicados", "combinatoria", "segmentacion-de-mercado", "calidad-de-datos"]

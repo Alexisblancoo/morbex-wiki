@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["terminos-de-pago-con-proveedores-del-exterior", "cobranza-documentaria", "inspeccion-previa-al-embarque", "flujo-de-caja"]

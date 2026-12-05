@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["siniestro-y-reclamo-al-seguro", "seguro-de-transporte-de-carga", "deducible-y-franquicia", "cumplimiento-normativo-compliance"]

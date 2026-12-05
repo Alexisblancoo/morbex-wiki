@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Portfolio Selection (1952)", "Portfolio Selection: Efficient Diversification of Investments (1959)"]
 relacionados: ["diversificacion", "riesgo-y-rendimiento", "desviacion-estandar", "modelo-capm", "eugene-fama"]

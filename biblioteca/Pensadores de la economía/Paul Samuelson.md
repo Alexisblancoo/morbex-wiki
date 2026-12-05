@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Foundations of Economic Analysis (1947)", "Economics: An Introductory Analysis (1948)"]
 relacionados: ["alfred-marshall", "john-maynard-keynes", "bienes-publicos", "preferencia-revelada"]

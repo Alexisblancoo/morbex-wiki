@@ -8,6 +8,7 @@ tipo: concepto
 area: "Derecho comercial y contratos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Derecho comercial y contratos]]"
 autores: []
 obras: []
 relacionados: ["pagare", "letra-de-cambio", "conciliacion-bancaria", "riesgo-de-liquidez"]

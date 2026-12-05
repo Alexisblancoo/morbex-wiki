@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Thomas Bayes", "Pierre-Simon Laplace"]
 obras: ["An Essay towards solving a Problem in the Doctrine of Chances (1763)"]
 relacionados: ["pensamiento-probabilistico", "valor-esperado", "sesgo-de-supervivencia", "correlacion-no-implica-causalidad"]

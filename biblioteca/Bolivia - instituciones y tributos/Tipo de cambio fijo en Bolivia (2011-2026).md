@@ -8,6 +8,7 @@ tipo: concepto
 area: "Bolivia - instituciones y tributos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Bolivia - instituciones y tributos]]"
 autores: []
 obras: []
 relacionados: ["tipo-de-cambio-real", "balanza-de-pagos", "banco-central-de-bolivia", "bolivianizacion", "descalce-de-monedas"]

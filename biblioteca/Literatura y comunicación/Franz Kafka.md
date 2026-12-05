@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Die Verwandlung (1915)", "Der Prozess (1925)", "Das Schloss (1926)"]
 relacionados: ["escritura-clara-y-lenguaje-llano", "george-orwell", "costos-de-transaccion", "control-interno"]

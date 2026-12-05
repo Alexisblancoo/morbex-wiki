@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["flete-aereo-y-guia-aerea", "flete-maritimo-fcl-y-lcl", "tipos-de-contenedor", "consolidacion-y-desconsolidacion-de-carga", "costo-de-ventas"]

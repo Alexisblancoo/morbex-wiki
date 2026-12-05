@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Prices and Production (1931)", "The Road to Serfdom (1944)", "The Constitution of Liberty (1960)"]
 relacionados: ["john-maynard-keynes", "sistema-de-precios", "ciclo-economico", "adam-smith"]

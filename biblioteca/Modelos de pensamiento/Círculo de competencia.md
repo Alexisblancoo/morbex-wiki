@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Warren Buffett", "Charlie Munger"]
 obras: []
 relacionados: ["margen-de-seguridad", "el-mapa-no-es-el-territorio", "riesgo-y-rendimiento", "informacion-asimetrica"]

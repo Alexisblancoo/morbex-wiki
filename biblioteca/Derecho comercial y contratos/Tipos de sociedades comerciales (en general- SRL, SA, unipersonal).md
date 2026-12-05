@@ -8,6 +8,7 @@ tipo: concepto
 area: "Derecho comercial y contratos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Derecho comercial y contratos]]"
 autores: []
 obras: []
 relacionados: ["seprec-y-registro-de-comercio", "gobierno-corporativo", "estado-de-evolucion-del-patrimonio", "cumplimiento-normativo-compliance"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Adam Smith", "Alfred Marshall"]
 obras: ["An Inquiry into the Nature and Causes of the Wealth of Nations (1776)", "Principles of Economics (1890)"]
 relacionados: ["mano-invisible", "elasticidad-precio-de-la-demanda", "competencia-perfecta-y-monopolio", "teoria-del-consumidor"]

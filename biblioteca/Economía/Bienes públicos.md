@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Paul Samuelson"]
 obras: ["The Pure Theory of Public Expenditure (1954)"]
 relacionados: ["externalidades", "tragedia-de-los-comunes", "paul-samuelson", "politica-fiscal"]

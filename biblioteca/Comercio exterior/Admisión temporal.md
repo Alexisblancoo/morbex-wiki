@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["zona-franca", "declaracion-de-importacion-dim", "capital-de-trabajo", "flujo-de-caja"]

@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["James Clerk Maxwell", "Norbert Wiener"]
 obras: ["On Governors (1868)", "Cybernetics (1948)"]
 relacionados: ["retroalimentacion-positiva-y-negativa", "teoria-general-de-sistemas", "teoria-del-caos-y-efecto-mariposa", "teoria-de-la-decision"]

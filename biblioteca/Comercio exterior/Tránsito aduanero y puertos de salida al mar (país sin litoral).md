@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["fob", "cif", "dap", "gestion-de-inventarios-stock-de-seguridad", "declaracion-de-importacion-dim"]

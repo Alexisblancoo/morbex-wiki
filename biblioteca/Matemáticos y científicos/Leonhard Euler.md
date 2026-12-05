@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Mechanica (1736)", "Introductio in analysin infinitorum (1748)", "Institutiones calculi differentialis (1755)", "Vollständige Anleitung zur Algebra (1770)"]
 relacionados: ["augustin-louis-cauchy", "interes-simple-y-compuesto", "tasa-de-crecimiento-anual-compuesta-cagr", "escala-logaritmica"]

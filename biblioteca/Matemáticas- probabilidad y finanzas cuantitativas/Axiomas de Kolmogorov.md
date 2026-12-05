@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Andrey Kolmogorov"]
 obras: ["Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)"]
 relacionados: ["variable-aleatoria-y-esperanza", "pensamiento-probabilistico", "inferencia-bayesiana"]

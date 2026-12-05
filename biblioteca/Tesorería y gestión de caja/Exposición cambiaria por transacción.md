@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["descalce-de-monedas", "cobertura-natural", "contrato-forward", "exposicion-cambiaria-contable", "cobertura-cambiaria"]

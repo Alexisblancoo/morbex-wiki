@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Al-Kitab al-mukhtasar fi hisab al-jabr wal-muqabala (c. 820)", "Kitab surat al-ard (c. 833)"]
 relacionados: ["leonardo-de-pisa-fibonacci", "rene-descartes", "alan-turing"]

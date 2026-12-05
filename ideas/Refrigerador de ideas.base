@@ -1,0 +1,43 @@
+filters:
+  and:
+    - file.inFolder("ideas")
+    - 'type == "idea"'
+
+formulas:
+  dias_en_reposo: 'if(created, (today() - date(created)).days, "")'
+  lista: 'if(revisar_desde, if(date(revisar_desde) <= today(), "Lista para revisar", "En reposo"), "")'
+
+properties:
+  estado:
+    displayName: "Estado"
+  origen:
+    displayName: "De dónde salió"
+  revisar_desde:
+    displayName: "Revisar desde"
+  formula.dias_en_reposo:
+    displayName: "Días en reposo"
+  formula.lista:
+    displayName: "¿Lista?"
+
+views:
+  - type: table
+    name: "Todas"
+    order:
+      - file.name
+      - formula.lista
+      - formula.dias_en_reposo
+      - revisar_desde
+      - origen
+    groupBy:
+      property: estado
+      direction: ASC
+  - type: table
+    name: "Listas para revisar"
+    filters:
+      and:
+        - 'estado == "reposo"'
+        - 'date(revisar_desde) <= today()'
+    order:
+      - file.name
+      - origen
+      - revisar_desde

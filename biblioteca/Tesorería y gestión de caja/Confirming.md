@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["dias-de-pago-dpo", "factoring", "gestion-de-proveedores", "linea-de-credito-rotativa"]

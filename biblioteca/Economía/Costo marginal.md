@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Alfred Marshall", "William Stanley Jevons", "Carl Menger"]
 obras: ["The Theory of Political Economy (1871)", "Principles of Economics (1890)"]
 relacionados: ["economias-de-escala", "rendimientos-decrecientes", "punto-de-equilibrio", "utilidad-marginal", "alfred-marshall"]

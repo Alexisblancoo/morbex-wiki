@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Adrien-Marie Legendre", "Carl Friedrich Gauss"]
 obras: ["Nouvelles méthodes pour la détermination des orbites des comètes (1805)"]
 relacionados: ["regresion-lineal", "optimizacion-convexa", "valores-atipicos", "sobreajuste"]

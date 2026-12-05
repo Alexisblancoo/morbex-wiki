@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["El ingenioso hidalgo don Quijote de la Mancha (1605)", "Novelas ejemplares (1613)", "Segunda parte del ingenioso caballero don Quijote de la Mancha (1615)"]
 relacionados: ["el-mapa-no-es-el-territorio", "sesgo-de-confirmacion", "exceso-de-confianza", "jorge-luis-borges"]

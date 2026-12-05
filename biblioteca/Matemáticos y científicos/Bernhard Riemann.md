@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Grundlagen für eine allgemeine Theorie der Functionen einer veränderlichen complexen Grösse (1851)", "Über die Anzahl der Primzahlen unter einer gegebenen Grösse (1859)", "Über die Hypothesen, welche der Geometrie zu Grunde liegen (1868)"]
 relacionados: ["euclides", "carl-friedrich-gauss", "augustin-louis-cauchy", "david-hilbert"]

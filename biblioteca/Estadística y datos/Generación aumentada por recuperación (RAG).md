@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Patrick Lewis"]
 obras: ["Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks (2020)"]
 relacionados: ["modelos-de-lenguaje-llm-y-alucinaciones", "calidad-de-datos", "fuentes-primarias-y-secundarias-de-datos"]

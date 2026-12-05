@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Richard F. Kahn", "John Maynard Keynes (desarrollo posterior del multiplicador de inversión)"]
 obras: ["The Relation of Home Investment to Unemployment (1931)", "The General Theory of Employment, Interest and Money (1936)"]
 relacionados: ["john-maynard-keynes", "politica-fiscal", "pib", "ciclo-economico"]

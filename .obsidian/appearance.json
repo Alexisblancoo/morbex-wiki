@@ -1,3 +1,7 @@
 {
-  "showRibbon": false
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "Daily Note Themes",
+    "Notebook Backgrounds"
+  ]
 }

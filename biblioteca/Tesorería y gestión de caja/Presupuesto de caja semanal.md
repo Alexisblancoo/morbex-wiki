@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["presupuesto-de-caja", "flujo-de-caja", "colchon-de-liquidez", "prueba-de-estres-de-la-caja"]

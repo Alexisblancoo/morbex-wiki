@@ -8,6 +8,7 @@ tipo: teoria
 area: "Inventarios y operaciones"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: ["Ford W. Harris", "R. H. Wilson"]
 obras: ["How Many Parts to Make at Once (1913)"]
 relacionados: ["punto-de-pedido", "costo-de-mantener-inventario", "rotacion-de-inventario", "gestion-de-inventarios-stock-de-seguridad", "costos-de-transaccion"]

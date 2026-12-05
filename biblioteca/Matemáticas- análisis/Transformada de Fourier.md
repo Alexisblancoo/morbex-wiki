@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Joseph Fourier"]
 obras: ["Théorie analytique de la chaleur (1822)"]
 relacionados: ["series-de-fourier", "series-de-tiempo", "tendencia-y-estacionalidad", "analisis-complejo-y-formula-integral-de-cauchy"]

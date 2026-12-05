@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Roger Fisher", "William Ury"]
 obras: ["Getting to Yes: Negotiating Agreement Without Giving In (1981)"]
 relacionados: ["ventas-b2b", "gestion-de-proveedores", "informacion-asimetrica", "costo-de-oportunidad", "precio-ancla"]

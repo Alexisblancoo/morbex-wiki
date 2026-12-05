@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: []
 obras: []
 relacionados: ["valor-en-riesgo-var", "riesgo-de-liquidez", "presupuesto-de-caja", "punto-de-equilibrio", "simulacion-de-monte-carlo"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["John Doerr", "Andrew S. Grove"]
 obras: ["Measure What Matters (2018)", "High Output Management (1983)"]
 relacionados: ["cuadro-de-mando-integral", "indicadores-clave-kpi", "ciclo-pdca", "mejora-continua", "delegacion-y-estructura-organizacional"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["banco-corresponsal", "codigos-swift-bic-e-iban", "gastos-de-transferencia-our-sha-y-ben", "pago-anticipado-y-cuenta-abierta", "carta-de-credito"]

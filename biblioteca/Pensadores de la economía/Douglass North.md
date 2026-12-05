@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Rise of the Western World (1973)", "Structure and Change in Economic History (1981)", "Institutions, Institutional Change and Economic Performance (1990)"]
 relacionados: ["ronald-coase", "elinor-ostrom", "crecimiento-endogeno", "robert-solow"]

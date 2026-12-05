@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Leonid Kantorovich", "George Dantzig", "John von Neumann"]
 obras: ["Linear Programming and Extensions (1963)"]
 relacionados: ["optimizacion-convexa", "costo-de-oportunidad", "contribucion-marginal", "gestion-de-inventarios-stock-de-seguridad"]

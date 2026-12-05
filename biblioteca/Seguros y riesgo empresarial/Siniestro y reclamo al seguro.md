@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["subrogacion", "deducible-y-franquicia", "averia-particular", "seguro-de-transporte-de-carga", "pista-de-auditoria"]

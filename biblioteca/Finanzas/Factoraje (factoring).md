@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["capital-de-trabajo", "ciclo-de-conversion-de-efectivo", "riesgo-de-credito", "tasa-nominal-efectiva-y-real"]

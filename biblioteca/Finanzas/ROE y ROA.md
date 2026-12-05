@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["analisis-dupont", "estado-de-resultados", "activo-pasivo-patrimonio", "apalancamiento-financiero", "costo-de-oportunidad"]

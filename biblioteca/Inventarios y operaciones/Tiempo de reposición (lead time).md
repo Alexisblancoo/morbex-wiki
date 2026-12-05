@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["punto-de-pedido", "gestion-de-inventarios-stock-de-seguridad", "efecto-latigo-bullwhip", "transito-aduanero-y-puertos-de-salida", "nivel-de-servicio"]

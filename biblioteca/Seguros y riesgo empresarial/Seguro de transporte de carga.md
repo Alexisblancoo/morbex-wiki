@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["clausulas-del-instituto-icc-a-b-y-c", "cif", "fob", "incoterms-2020", "transito-aduanero-y-puertos-de-salida"]

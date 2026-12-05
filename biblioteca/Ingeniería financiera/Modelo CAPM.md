@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ingeniería financiera"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["William F. Sharpe", "John Lintner", "Jan Mossin"]
 obras: ["Capital Asset Prices: A Theory of Market Equilibrium under Conditions of Risk (1964)", "The Valuation of Risk Assets and the Selection of Risky Investments in Stock Portfolios and Capital Budgets (1965)"]
 relacionados: ["riesgo-y-rendimiento", "diversificacion", "costo-de-capital"]

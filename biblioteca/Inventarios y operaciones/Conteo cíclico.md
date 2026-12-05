@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["clasificacion-abc-de-inventario", "control-interno", "valuacion-de-inventarios", "gestion-de-almacen", "segregacion-de-funciones"]

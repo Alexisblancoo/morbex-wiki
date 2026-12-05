@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Grundbegriffe der Wahrscheinlichkeitsrechnung (1933)", "The Local Structure of Turbulence in Incompressible Viscous Fluid for Very Large Reynolds Numbers (1941)", "Three Approaches to the Quantitative Definition of Information (1965)"]
 relacionados: ["pensamiento-probabilistico", "ley-de-los-grandes-numeros", "simulacion-de-monte-carlo", "claude-shannon"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["markup-frente-a-margen", "fijacion-de-precios-basada-en-valor", "costo-puesto-en-almacen-landed-cost", "punto-de-equilibrio"]

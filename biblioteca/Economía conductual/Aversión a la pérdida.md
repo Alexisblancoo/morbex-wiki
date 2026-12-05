@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Daniel Kahneman", "Amos Tversky"]
 obras: ["Prospect Theory: An Analysis of Decision under Risk (1979)", "Thinking, Fast and Slow (2011)"]
 relacionados: ["teoria-prospectiva", "efecto-dotacion", "sesgo-del-statu-quo", "daniel-kahneman", "costo-de-oportunidad"]

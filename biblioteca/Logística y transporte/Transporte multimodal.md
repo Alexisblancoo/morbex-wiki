@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["corredores-de-acceso-a-puertos-para-bolivia", "transitario-o-freight-forwarder", "tipos-de-contenedor", "seguimiento-de-carga", "dap"]

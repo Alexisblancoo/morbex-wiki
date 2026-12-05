@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Amos Tversky", "Daniel Kahneman"]
 obras: ["Judgment under Uncertainty: Heuristics and Biases (1974)", "Thinking, Fast and Slow (2011)"]
 relacionados: ["heuristica-de-disponibilidad", "efecto-marco-framing", "estrategias-de-precio", "daniel-kahneman", "economia-conductual"]

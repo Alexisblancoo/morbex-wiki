@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Norma Internacional de Contabilidad 7: Estado de flujos de efectivo (1992)"]
 relacionados: ["flujo-de-caja", "estado-de-resultados", "balance-general", "capital-de-trabajo"]

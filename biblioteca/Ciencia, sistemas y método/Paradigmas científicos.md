@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Thomas Kuhn"]
 obras: ["The Structure of Scientific Revolutions (1962)", "The Copernican Revolution (1957)"]
 relacionados: ["falsacionismo", "metodo-cientifico", "sesgo-de-confirmacion", "reproducibilidad-cientifica"]

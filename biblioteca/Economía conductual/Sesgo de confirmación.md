@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Peter Wason", "Raymond Nickerson"]
 obras: ["On the Failure to Eliminate Hypotheses in a Conceptual Task (1960)", "Confirmation Bias: A Ubiquitous Phenomenon in Many Guises (1998)"]
 relacionados: ["exceso-de-confianza", "heuristica-de-disponibilidad", "sesgo-de-supervivencia", "correlacion-no-implica-causalidad", "economia-conductual"]

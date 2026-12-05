@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Robert F. Engle", "Tim Bollerslev"]
 obras: ["Autoregressive Conditional Heteroscedasticity with Estimates of the Variance of United Kingdom Inflation (1982)", "Generalized Autoregressive Conditional Heteroskedasticity (1986)"]
 relacionados: ["series-de-tiempo", "desviacion-estandar", "valor-en-riesgo-var", "cointegracion"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["diferencial-cambiario-bancario-spread", "transferencia-internacional-swift", "balanza-de-pagos", "prevencion-del-lavado-de-dinero"]

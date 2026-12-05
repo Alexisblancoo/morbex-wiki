@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Walter A. Shewhart", "W. Edwards Deming"]
 obras: ["Economic Control of Quality of Manufactured Product (1931)", "Out of the Crisis (1986)"]
 relacionados: ["mejora-continua", "okr", "gestion-de-proveedores", "cuadro-de-mando-integral", "indicadores-clave-kpi"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: []
 relacionados: ["estado-de-resultados", "capital-de-trabajo", "principio-de-devengado", "conciliacion-bancaria"]

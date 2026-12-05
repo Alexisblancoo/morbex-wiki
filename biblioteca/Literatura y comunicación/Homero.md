@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Ilíada (siglo VIII a. C.)", "Odisea (siglo VIII a. C.)"]
 relacionados: ["el-viaje-del-heroe", "estructura-en-tres-actos", "retorica-aristotelica", "negociacion-y-maan"]

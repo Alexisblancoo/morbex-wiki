@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Homage to Catalonia (1938)", "Animal Farm (1945)", "Politics and the English Language (1946)", "Nineteen Eighty-Four (1949)"]
 relacionados: ["escritura-clara-y-lenguaje-llano", "franz-kafka", "efecto-marco-framing", "visualizacion-honesta-de-datos"]

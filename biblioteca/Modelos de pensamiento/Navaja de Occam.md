@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Guillermo de Ockham"]
 obras: []
 relacionados: ["navaja-de-hanlon", "el-mapa-no-es-el-territorio", "correlacion-no-implica-causalidad", "analisis-foda"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["ISACA"]
 obras: ["COBIT (Control Objectives for Information and Related Technologies) (1996)"]
 relacionados: ["control-interno", "pista-de-auditoria", "calidad-de-datos", "reproducibilidad-y-trazabilidad-de-calculos"]

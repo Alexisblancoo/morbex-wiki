@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Andrey Markov"]
 obras: []
 relacionados: ["procesos-estocasticos", "riesgo-de-credito", "retencion-y-churn", "simulacion-de-monte-carlo"]

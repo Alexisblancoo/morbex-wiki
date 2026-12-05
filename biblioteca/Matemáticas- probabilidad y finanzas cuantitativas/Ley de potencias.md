@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Vilfredo Pareto", "George Kingsley Zipf"]
 obras: []
 relacionados: ["distribuciones-de-colas-pesadas", "principio-de-pareto-80-20", "escala-logaritmica", "valores-atipicos"]

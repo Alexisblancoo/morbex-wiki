@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Iain Macleod", "Milton Friedman", "Edmund Phelps"]
 obras: []
 relacionados: ["inflacion", "curva-de-phillips", "pib", "milton-friedman", "expectativas-racionales"]

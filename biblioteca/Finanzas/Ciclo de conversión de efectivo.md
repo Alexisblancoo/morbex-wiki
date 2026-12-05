@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Verlyn D. Richards", "Eugene J. Laughlin"]
 obras: ["A Cash Conversion Cycle Approach to Liquidity Analysis (1980)"]
 relacionados: ["capital-de-trabajo", "flujo-de-caja", "razones-de-liquidez", "gestion-de-inventarios-stock-de-seguridad", "factoraje-factoring"]

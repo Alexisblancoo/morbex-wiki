@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["John Nash"]
 obras: ["Equilibrium Points in N-Person Games (1950)", "Non-Cooperative Games (1951)"]
 relacionados: ["teoria-de-juegos", "dilema-del-prisionero", "oligopolio", "estrategias-de-precio"]

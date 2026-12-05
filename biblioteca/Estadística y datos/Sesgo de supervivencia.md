@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Abraham Wald"]
 obras: []
 relacionados: ["correlacion-no-implica-causalidad", "promedio-y-mediana", "ley-de-los-grandes-numeros"]

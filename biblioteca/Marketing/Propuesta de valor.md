@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Alexander Osterwalder", "Yves Pigneur"]
 obras: ["Value Proposition Design (2014)"]
 relacionados: ["segmentacion-de-mercado", "posicionamiento", "producto-minimo-viable", "cadena-de-valor"]

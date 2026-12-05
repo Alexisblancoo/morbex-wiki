@@ -14,6 +14,8 @@ tags: [index, moc]
 2. Revisar a mano los reportes del 5 al 11 de diciembre (hito antes de mostrarlo afuera)
 3. Fase 0 → [[Backlog]]
 
+**Mapa personal del fundador:** [[Atlas]]
+
 ## Visión y negocio
 - [[MORBEX - vision]]: qué es, el fénec y sus 4 sentidos, principios
 - [[Nicho - candidatos]]: matriz de nichos → propuesto: Bolivia/Santa Cruz
@@ -57,6 +59,7 @@ tags: [index, moc]
 - [[Auditoria de datos BCB - Benford y concentracion]] — Benford y cuánto pesan pocas operaciones en el oficial
 - [[2026-12-05 Claude vs Codex - matematicas y auditorias]] — /mate, /calc, /auditoria, Benford y concentración
 - [[2026-12-05 Claude vs Codex vs Gemini - bibliotecas y funciones]] — lote 4 práctico y /precio
+- [[2026-12-05 Claude vs Codex vs Gemini - segundo cerebro en Obsidian]] — Atlas, cuarto de estudio, refrigerador, diario y plantillas
 - [[Biblioteca MORBEX]] — conceptos, teorías y pensadores (fuente del comando /aprende)
 - [[Importar - tributos]] — cómo estima MORBEX el costo de importar
 

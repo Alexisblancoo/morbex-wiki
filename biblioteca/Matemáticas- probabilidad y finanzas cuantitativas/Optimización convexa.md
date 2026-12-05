@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["R. Tyrrell Rockafellar", "Yurii Nesterov", "Stephen Boyd"]
 obras: ["Convex Analysis (1970)", "Convex Optimization (2004)"]
 relacionados: ["programacion-lineal", "minimos-cuadrados", "frontera-eficiente", "metodo-de-newton-raphson"]

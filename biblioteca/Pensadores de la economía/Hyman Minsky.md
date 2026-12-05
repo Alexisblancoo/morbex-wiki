@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["John Maynard Keynes (1975)", "Can \"It\" Happen Again? (1982)", "Stabilizing an Unstable Economy (1986)"]
 relacionados: ["apalancamiento-financiero", "flujo-de-caja", "john-maynard-keynes", "irving-fisher"]

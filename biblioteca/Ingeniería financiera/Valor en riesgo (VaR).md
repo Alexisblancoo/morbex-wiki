@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["Till Guldimann", "Philippe Jorion"]
 obras: []
 relacionados: ["desviacion-estandar", "percentiles", "prueba-de-estres", "simulacion-de-monte-carlo", "riesgo-y-rendimiento"]

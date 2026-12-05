@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Richard Herrnstein", "George Ainslie", "David Laibson"]
 obras: ["Specious Reward: A Behavioral Theory of Impulsiveness and Impulse Control (1975)", "Golden Eggs and Hyperbolic Discounting (1997)"]
 relacionados: ["valor-del-dinero-en-el-tiempo", "valor-actual-neto", "empujon-nudge", "flujo-de-caja", "economia-conductual"]

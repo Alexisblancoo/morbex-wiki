@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Governing the Commons (1990)", "Understanding Institutional Diversity (2005)"]
 relacionados: ["externalidades", "ronald-coase", "douglass-north", "john-nash"]

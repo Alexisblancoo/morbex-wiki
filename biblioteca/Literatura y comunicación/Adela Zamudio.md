@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Ensayos poéticos (1887)", "Íntimas (1913)", "Ráfagas (1914)"]
 relacionados: ["franz-tamayo", "alcides-arguedas", "retorica-aristotelica", "delegacion-y-estructura-organizacional"]

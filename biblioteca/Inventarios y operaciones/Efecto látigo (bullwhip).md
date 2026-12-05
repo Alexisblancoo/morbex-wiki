@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: ["Jay Forrester", "Hau L. Lee"]
 obras: ["Industrial Dynamics (1961)", "The Bullwhip Effect in Supply Chains (1997)"]
 relacionados: ["justo-a-tiempo-jit", "punto-de-pedido", "tiempo-de-reposicion-lead-time", "informacion-asimetrica", "teoria-de-redes"]

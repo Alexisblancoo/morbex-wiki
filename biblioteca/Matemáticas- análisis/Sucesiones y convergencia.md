@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Augustin-Louis Cauchy", "Karl Weierstrass"]
 obras: ["Cours d'analyse de l'École Royale Polytechnique (1821)"]
 relacionados: ["limite", "series-infinitas-y-criterios-de-convergencia", "espacios-metricos-y-completitud", "tasa-interna-de-retorno"]

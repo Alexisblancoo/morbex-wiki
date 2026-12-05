@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Irving Fisher"]
 obras: ["Appreciation and Interest (1896)", "The Theory of Interest (1930)"]
 relacionados: ["interes-simple-y-compuesto", "inflacion", "valor-del-dinero-en-el-tiempo", "costo-de-capital"]

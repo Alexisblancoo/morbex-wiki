@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: ["Norma Internacional de Contabilidad 1: Presentación de estados financieros (1997)"]
 relacionados: ["activo-pasivo-patrimonio", "balance-general", "estado-de-resultados", "partida-doble"]

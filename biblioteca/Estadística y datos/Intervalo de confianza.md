@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Jerzy Neyman"]
 obras: ["Outline of a Theory of Statistical Estimation Based on the Classical Theory of Probability (1937)"]
 relacionados: ["significancia-estadistica-y-valor-p", "desviacion-estandar", "ley-de-los-grandes-numeros", "fuentes-primarias-y-secundarias-de-datos"]

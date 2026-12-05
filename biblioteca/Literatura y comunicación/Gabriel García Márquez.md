@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["El coronel no tiene quien le escriba (1961)", "Cien años de soledad (1967)", "Crónica de una muerte anunciada (1981)", "El amor en los tiempos del cólera (1985)"]
 relacionados: ["mario-vargas-llosa", "estructura-en-tres-actos", "el-viaje-del-heroe", "sesgo-de-supervivencia"]

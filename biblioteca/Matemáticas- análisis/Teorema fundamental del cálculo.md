@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: análisis"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Isaac Barrow", "Isaac Newton", "Gottfried Wilhelm Leibniz"]
 obras: ["Lectiones Geometricae (1670)"]
 relacionados: ["derivada", "integral-de-riemann", "ecuaciones-diferenciales-ordinarias", "teorema-de-stokes"]

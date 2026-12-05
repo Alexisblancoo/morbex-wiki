@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["costo-puesto-en-almacen-landed-cost", "rentabilidad-por-producto-sku", "valuacion-de-inventarios", "costeo-basado-en-actividades-abc"]

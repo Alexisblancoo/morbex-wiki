@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Grundlagen der Geometrie (1899)", "Mathematische Probleme (1900)", "Methoden der mathematischen Physik (1924)"]
 relacionados: ["euclides", "kurt-godel", "emmy-noether", "john-von-neumann"]

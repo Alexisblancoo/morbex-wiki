@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Theodore Levitt"]
 obras: ["Exploit the Product Life Cycle (1965)"]
 relacionados: ["producto-minimo-viable", "estrategias-de-precio", "segmentacion-de-mercado", "mezcla-de-marketing-4p", "embudo-de-ventas"]

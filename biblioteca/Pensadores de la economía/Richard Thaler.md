@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["The Winner's Curse (1992)", "Nudge (2008)", "Misbehaving (2015)"]
 relacionados: ["economia-conductual", "daniel-kahneman", "herbert-simon", "eugene-fama"]

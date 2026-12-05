@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: []
 relacionados: ["pista-de-auditoria", "auditoria-de-sistemas-de-informacion", "calidad-de-datos", "control-interno"]

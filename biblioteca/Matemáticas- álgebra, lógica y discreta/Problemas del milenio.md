@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Arthur Jaffe", "Andrew Wiles", "Stephen A. Cook", "Edward Witten", "Alain Connes"]
 obras: ["The Millennium Prize Problems (2006)"]
 relacionados: ["complejidad-computacional-y-p-vs-np", "numeros-primos", "ultimo-teorema-de-fermat", "criptografia-de-clave-publica", "induccion-matematica"]

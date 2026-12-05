@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Augustin-Louis Cauchy", "Camille Jordan", "David Hilbert", "James H. Wilkinson"]
 obras: ["Grundzüge einer allgemeinen Theorie der linearen Integralgleichungen (1912)", "The Algebraic Eigenvalue Problem (1965)"]
 relacionados: ["matrices-y-determinantes", "espacios-vectoriales", "descomposicion-en-valores-singulares-svd", "frontera-eficiente"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Tesorería y gestión de caja"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Tesorería y gestión de caja]]"
 autores: []
 obras: []
 relacionados: ["dias-de-cobro-dso", "confirming", "linea-de-credito-rotativa", "costo-de-oportunidad", "antiguedad-de-cuentas-por-cobrar"]

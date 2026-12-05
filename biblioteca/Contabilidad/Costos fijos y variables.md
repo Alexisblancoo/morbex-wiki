@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: []
 obras: []
 relacionados: ["punto-de-equilibrio", "contribucion-marginal", "costo-de-ventas", "margen-bruto", "presupuesto-maestro"]

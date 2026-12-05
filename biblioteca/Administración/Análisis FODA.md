@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: []
 obras: []
 relacionados: ["cinco-fuerzas-de-porter", "cadena-de-valor", "posicionamiento"]

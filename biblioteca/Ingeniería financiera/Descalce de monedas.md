@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: ["Morris Goldstein", "Philip Turner"]
 obras: ["Controlling Currency Mismatches in Emerging Markets (2004)"]
 relacionados: ["cobertura-cambiaria", "swap-de-monedas", "contrato-forward", "apalancamiento-financiero"]

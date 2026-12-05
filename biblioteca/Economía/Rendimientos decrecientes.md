@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Anne-Robert-Jacques Turgot", "David Ricardo", "Thomas Robert Malthus"]
 obras: ["Réflexions sur la formation et la distribution des richesses (Anne-Robert-Jacques Turgot, 1766)", "An Essay on the Principle of Population (Thomas Robert Malthus, 1798)", "On the Principles of Political Economy and Taxation (David Ricardo, 1817)"]
 relacionados: ["costo-marginal", "economias-de-escala", "david-ricardo", "oferta-y-demanda"]

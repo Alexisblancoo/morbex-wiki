@@ -8,6 +8,7 @@ tipo: teoria
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Jakob Bernoulli"]
 obras: ["Ars Conjectandi (1713)"]
 relacionados: ["promedio-y-mediana", "desviacion-estandar", "sesgo-de-supervivencia", "percentiles"]

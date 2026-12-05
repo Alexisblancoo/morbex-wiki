@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Richard Thaler", "Daniel Kahneman", "Jack Knetsch"]
 obras: ["Toward a Positive Theory of Consumer Choice (1980)", "Experimental Tests of the Endowment Effect and the Coase Theorem (1990)"]
 relacionados: ["aversion-a-la-perdida", "sesgo-del-statu-quo", "teoria-prospectiva", "costo-de-oportunidad", "economia-conductual"]

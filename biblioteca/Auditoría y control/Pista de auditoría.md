@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: []
 relacionados: ["control-interno", "segregacion-de-funciones", "auditoria-de-sistemas-de-informacion", "reproducibilidad-y-trazabilidad-de-calculos"]

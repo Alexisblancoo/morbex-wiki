@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["La ciudad y los perros (1963)", "La casa verde (1966)", "Conversación en La Catedral (1969)", "La fiesta del Chivo (2000)"]
 relacionados: ["gabriel-garcia-marquez", "estructura-en-tres-actos", "control-interno", "sesgo-de-confirmacion"]

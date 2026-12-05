@@ -8,6 +8,7 @@ tipo: concepto
 area: "Bolivia - instituciones y tributos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Bolivia - instituciones y tributos]]"
 autores: []
 obras: []
 relacionados: ["nit", "servicio-de-impuestos-nacionales", "iva-en-bolivia", "impuesto-sobre-las-utilidades-de-las-empresas"]

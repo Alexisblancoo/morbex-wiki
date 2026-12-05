@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["margen-bruto", "fijacion-de-precios-basada-en-costos", "rentabilidad-por-producto-sku", "contribucion-marginal"]

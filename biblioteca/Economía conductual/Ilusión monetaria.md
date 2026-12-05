@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Irving Fisher", "Eldar Shafir", "Peter Diamond", "Amos Tversky"]
 obras: ["The Money Illusion (1928)", "Money Illusion (1997)"]
 relacionados: ["inflacion", "tipo-de-cambio-real", "efecto-marco-framing", "margen-bruto", "economia-conductual"]

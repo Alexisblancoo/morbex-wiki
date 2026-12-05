@@ -8,6 +8,34 @@
   "collapse-color-groups": false,
   "colorGroups": [
     {
+      "query": "file:\"Mapa - \"",
+      "color": {
+        "a": 1,
+        "rgb": 16766720
+      }
+    },
+    {
+      "query": "path:ideas",
+      "color": {
+        "a": 1,
+        "rgb": 58879
+      }
+    },
+    {
+      "query": "path:diario",
+      "color": {
+        "a": 1,
+        "rgb": 16740039
+      }
+    },
+    {
+      "query": "file:Atlas OR file:\"Cuarto de estudio\" OR file:\"Revisión semanal\"",
+      "color": {
+        "a": 1,
+        "rgb": 16777215
+      }
+    },
+    {
       "query": "path:\"biblioteca/Economía conductual\"",
       "color": {
         "a": 1,
@@ -158,6 +186,6 @@
   "repelStrength": 12,
   "linkStrength": 0.8,
   "linkDistance": 180,
-  "scale": 0.13873223932666034,
+  "scale": 0.0503441773665178,
   "close": false
 }

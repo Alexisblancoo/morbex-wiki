@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Merrill Flood", "Melvin Dresher", "Albert Tucker"]
 obras: []
 relacionados: ["teoria-de-juegos", "equilibrio-de-nash", "oligopolio", "tragedia-de-los-comunes"]

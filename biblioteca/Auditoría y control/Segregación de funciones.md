@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: []
 relacionados: ["control-interno", "marco-coso-de-control-interno", "pista-de-auditoria", "triangulo-del-fraude"]

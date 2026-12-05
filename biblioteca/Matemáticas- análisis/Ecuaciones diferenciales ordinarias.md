@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Isaac Newton", "Gottfried Wilhelm Leibniz", "Leonhard Euler", "Henri Poincaré"]
 obras: []
 relacionados: ["derivada", "teorema-fundamental-del-calculo", "ecuaciones-en-derivadas-parciales", "el-numero-e"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["despachante-de-aduana", "consolidacion-y-desconsolidacion-de-carga", "transporte-multimodal", "exw", "fob"]

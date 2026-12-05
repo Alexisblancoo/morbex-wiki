@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["El desarrollo económico de la América Latina y algunos de sus principales problemas (1949)", "Hacia una dinámica del desarrollo latinoamericano (1963)", "Capitalismo periférico: crisis y transformación (1981)"]
 relacionados: ["ventaja-comparativa", "balanza-de-pagos", "tipo-de-cambio-real", "david-ricardo"]

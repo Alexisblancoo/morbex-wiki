@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: []
 obras: []
 relacionados: ["devaluacion-y-depreciacion-cambiaria", "tipo-de-cambio-real", "balanza-de-pagos", "trinidad-imposible-mundell-fleming", "descalce-de-monedas"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Edward Tufte", "Darrell Huff"]
 obras: ["The Visual Display of Quantitative Information (1983)", "How to Lie with Statistics (1954)"]
 relacionados: ["escala-logaritmica", "series-de-tiempo", "numeros-indice", "calidad-de-datos"]

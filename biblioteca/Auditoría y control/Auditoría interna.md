@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["Institute of Internal Auditors (IIA)"]
 obras: ["International Standards for the Professional Practice of Internal Auditing"]
 relacionados: ["control-interno", "gobierno-corporativo", "marco-coso-de-control-interno", "auditoria-externa"]

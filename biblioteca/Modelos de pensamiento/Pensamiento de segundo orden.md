@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Howard Marks"]
 obras: ["The Most Important Thing (2011)"]
 relacionados: ["planificacion-por-escenarios", "arbol-de-decision", "estrategias-de-precio", "externalidades"]

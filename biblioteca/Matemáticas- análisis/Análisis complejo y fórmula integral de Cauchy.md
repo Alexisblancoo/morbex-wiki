@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Augustin-Louis Cauchy", "Bernhard Riemann", "Karl Weierstrass"]
 obras: ["Mémoire sur les intégrales définies, prises entre des limites imaginaires (1825)"]
 relacionados: ["serie-de-taylor", "transformada-de-fourier", "funcion-zeta-e-hipotesis-de-riemann", "teorema-de-stokes"]

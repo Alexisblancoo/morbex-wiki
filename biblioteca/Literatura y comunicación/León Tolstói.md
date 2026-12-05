@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Guerra y paz (1869)", "Ana Karénina (1878)", "La muerte de Iván Ilich (1886)"]
 relacionados: ["fiodor-dostoievski", "sesgo-de-supervivencia", "pensamiento-de-segundo-orden", "exceso-de-confianza"]

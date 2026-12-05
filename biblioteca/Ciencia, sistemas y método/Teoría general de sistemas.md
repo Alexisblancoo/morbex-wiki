@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Ludwig von Bertalanffy", "Kenneth Boulding"]
 obras: ["General System Theory: Foundations, Development, Applications (1968)", "General Systems Theory: The Skeleton of Science (1956)"]
 relacionados: ["sistemas-complejos-y-emergencia", "retroalimentacion-positiva-y-negativa", "teoria-de-control", "el-mapa-no-es-el-territorio"]

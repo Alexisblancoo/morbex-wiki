@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Euclides", "Eratóstenes de Cirene", "Carl Friedrich Gauss", "Bernhard Riemann"]
 obras: ["Disquisitiones Arithmeticae (1801)"]
 relacionados: ["teorema-fundamental-de-la-aritmetica", "aritmetica-modular", "criptografia-de-clave-publica", "problemas-del-milenio"]

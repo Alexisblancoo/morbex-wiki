@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Louis P. Bucklin"]
 obras: ["A Theory of Distribution Channel Structure (1966)"]
 relacionados: ["ventas-b2b", "gestion-de-inventarios-stock-de-seguridad", "cadena-de-valor", "margen-bruto", "marketing-digital"]

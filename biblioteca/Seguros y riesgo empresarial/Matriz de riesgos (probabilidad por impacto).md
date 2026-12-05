@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["planificacion-por-escenarios", "prueba-de-estres", "cisne-negro", "analisis-premortem", "plan-de-continuidad-del-negocio"]

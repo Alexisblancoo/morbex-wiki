@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: ["Henry W. Sweeney"]
 obras: ["Stabilized Accounting (1936)"]
 relacionados: ["inflacion", "diferencia-de-cambio-contable", "estado-de-resultados", "valor-del-dinero-en-el-tiempo"]

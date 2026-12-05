@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Mathematische Grundlagen der Quantenmechanik (1932)", "Theory of Games and Economic Behavior (1944)", "First Draft of a Report on the EDVAC (1945)", "The Computer and the Brain (1958)"]
 relacionados: ["alan-turing", "teoria-de-juegos", "john-nash", "herbert-simon", "daniel-kahneman"]

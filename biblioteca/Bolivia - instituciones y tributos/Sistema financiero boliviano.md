@@ -8,6 +8,7 @@ tipo: concepto
 area: "Bolivia - instituciones y tributos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Bolivia - instituciones y tributos]]"
 autores: []
 obras: []
 relacionados: ["asfi", "banco-central-de-bolivia", "costo-de-capital", "apalancamiento-financiero", "encaje-legal"]

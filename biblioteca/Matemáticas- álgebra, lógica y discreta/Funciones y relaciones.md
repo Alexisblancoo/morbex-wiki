@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Gottfried Wilhelm Leibniz", "Leonhard Euler", "Peter Gustav Lejeune Dirichlet", "Richard Dedekind"]
 obras: ["Introductio in analysin infinitorum (1748)", "Was sind und was sollen die Zahlen? (1888)"]
 relacionados: ["teoria-de-conjuntos", "costos-fijos-y-variables", "regresion-lineal", "calidad-de-datos"]

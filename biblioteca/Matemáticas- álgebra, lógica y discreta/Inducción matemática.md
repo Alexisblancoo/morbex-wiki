@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Francesco Maurolico", "Blaise Pascal", "Augustus De Morgan", "Richard Dedekind", "Giuseppe Peano"]
 obras: ["Arithmeticorum libri duo (1575)", "Arithmetices principia, nova methodo exposita (1889)"]
 relacionados: ["logica-proposicional-y-de-predicados", "teorema-fundamental-de-la-aritmetica", "interes-simple-y-compuesto", "pensamiento-de-primeros-principios"]

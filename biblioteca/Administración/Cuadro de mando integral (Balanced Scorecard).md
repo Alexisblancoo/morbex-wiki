@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Robert S. Kaplan", "David P. Norton"]
 obras: ["The Balanced Scorecard: Translating Strategy into Action (1996)", "Strategy Maps (2004)"]
 relacionados: ["okr", "indicadores-clave-kpi", "ventaja-competitiva", "mejora-continua", "gestion-de-proveedores"]

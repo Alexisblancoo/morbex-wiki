@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["balance-general", "capital-de-trabajo", "riesgo-de-liquidez", "ciclo-de-conversion-de-efectivo"]

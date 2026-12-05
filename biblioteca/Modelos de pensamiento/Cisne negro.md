@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Nassim Nicholas Taleb"]
 obras: ["The Black Swan (2007)"]
 relacionados: ["antifragilidad", "margen-de-seguridad", "planificacion-por-escenarios", "descalce-de-monedas"]

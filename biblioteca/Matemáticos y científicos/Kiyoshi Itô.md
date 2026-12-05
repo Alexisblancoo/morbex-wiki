@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Stochastic Integral (1944)", "On Stochastic Differential Equations (1951)", "Diffusion Processes and Their Sample Paths (1965)"]
 relacionados: ["andrei-kolmogorov", "opciones-financieras", "simulacion-de-monte-carlo", "valor-en-riesgo-var"]

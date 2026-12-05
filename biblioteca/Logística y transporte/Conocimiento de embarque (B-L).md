@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["carta-de-credito", "cobranza-documentaria", "carta-de-porte-terrestre-y-manifiesto-internacional-de-carga", "almacenaje-portuario-y-dias-libres", "fob"]

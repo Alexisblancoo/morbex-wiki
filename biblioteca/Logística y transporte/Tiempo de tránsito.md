@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["gestion-de-inventarios-stock-de-seguridad", "ciclo-de-conversion-de-efectivo", "corredores-de-acceso-a-puertos-para-bolivia", "seguimiento-de-carga", "flete-aereo-y-guia-aerea"]

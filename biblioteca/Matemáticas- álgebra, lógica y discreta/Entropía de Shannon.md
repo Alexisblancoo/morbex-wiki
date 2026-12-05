@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Claude E. Shannon"]
 obras: ["A Mathematical Theory of Communication (1948)"]
 relacionados: ["escala-logaritmica", "pensamiento-probabilistico", "arbol-de-decision", "criptografia-de-clave-publica", "modelos-de-lenguaje-llm-y-alucinaciones"]

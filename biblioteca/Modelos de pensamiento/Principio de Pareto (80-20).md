@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Vilfredo Pareto", "Joseph Juran"]
 obras: []
 relacionados: ["matriz-de-eisenhower", "gestion-de-inventarios-stock-de-seguridad", "margen-bruto", "percentiles"]

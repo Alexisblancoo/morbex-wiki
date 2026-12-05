@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["George E. P. Box", "Norman R. Draper"]
 obras: ["Empirical Model-Building and Response Surfaces (1987)"]
 relacionados: ["simulacion-de-monte-carlo", "teoria-de-la-decision", "sistemas-complejos-y-emergencia", "reproducibilidad-cientifica", "sobreajuste"]

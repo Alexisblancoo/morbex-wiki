@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: []
 obras: []
 relacionados: ["costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "indicadores-clave-kpi", "segmentacion-de-mercado"]

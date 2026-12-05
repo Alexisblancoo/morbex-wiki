@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Stefan Banach"]
 obras: ["Théorie des opérations linéaires (1932)"]
 relacionados: ["espacios-metricos-y-completitud", "espacios-de-hilbert", "ecuaciones-en-derivadas-parciales", "sobreajuste"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Derecho comercial y contratos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Derecho comercial y contratos]]"
 autores: []
 obras: []
 relacionados: ["ley-aplicable-y-jurisdiccion", "contrato-de-compraventa-internacional", "incumplimiento-contractual-e-indemnizacion", "costos-de-transaccion"]

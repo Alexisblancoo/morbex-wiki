@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía conductual"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía conductual]]"
 autores: ["Abhijit Banerjee", "Sushil Bikhchandani", "David Hirshleifer", "Ivo Welch", "Robert Shiller"]
 obras: ["A Simple Model of Herd Behavior (Abhijit V. Banerjee, 1992)", "A Theory of Fads, Fashion, Custom, and Cultural Change as Informational Cascades (Sushil Bikhchandani, David Hirshleifer y Ivo Welch, 1992)", "Irrational Exuberance (Robert J. Shiller, 2000)"]
 relacionados: ["informacion-asimetrica", "heuristica-de-disponibilidad", "oferta-y-demanda", "posicionamiento", "economia-conductual"]

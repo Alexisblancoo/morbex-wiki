@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: []
 obras: []
 relacionados: ["cadena-de-valor", "indicadores-clave-kpi", "costo-de-oportunidad"]

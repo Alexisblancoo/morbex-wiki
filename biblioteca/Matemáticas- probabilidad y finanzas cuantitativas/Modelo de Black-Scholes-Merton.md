@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Fischer Black", "Myron Scholes", "Robert C. Merton"]
 obras: ["The Pricing of Options and Corporate Liabilities (1973)", "Theory of Rational Option Pricing (1973)"]
 relacionados: ["opciones-financieras", "calculo-de-ito", "valoracion-neutral-al-riesgo", "modelo-binomial-de-valoracion-de-opciones"]

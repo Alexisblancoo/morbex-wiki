@@ -8,6 +8,7 @@ tipo: teoria
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Michael E. Porter"]
 obras: ["Competitive Advantage: Creating and Sustaining Superior Performance (1985)"]
 relacionados: ["cinco-fuerzas-de-porter", "analisis-foda", "propuesta-de-valor", "gestion-de-inventarios-stock-de-seguridad"]

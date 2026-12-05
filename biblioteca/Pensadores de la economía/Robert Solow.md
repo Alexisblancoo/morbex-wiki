@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["A Contribution to the Theory of Economic Growth (1956)", "Technical Change and the Aggregate Production Function (1957)", "Growth Theory: An Exposition (1970)"]
 relacionados: ["crecimiento-endogeno", "paul-romer", "pib", "douglass-north"]

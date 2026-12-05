@@ -8,6 +8,7 @@ tipo: concepto
 area: "Seguros y riesgo empresarial"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Seguros y riesgo empresarial]]"
 autores: []
 obras: []
 relacionados: ["riesgo-de-contraparte", "plan-de-continuidad-del-negocio", "incoterms-2020", "transito-aduanero-y-puertos-de-salida", "negociacion-y-maan"]

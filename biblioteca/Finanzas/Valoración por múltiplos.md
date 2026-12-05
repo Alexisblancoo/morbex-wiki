@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["Benjamin Graham", "David L. Dodd"]
 obras: ["Security Analysis (1934)"]
 relacionados: ["ebitda", "valor-actual-neto", "flujo-de-caja-libre", "estado-de-resultados", "roe-y-roa"]

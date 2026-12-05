@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["factura-proforma", "orden-de-compra", "comparacion-de-cotizaciones-por-costo-total", "incoterms-2020"]

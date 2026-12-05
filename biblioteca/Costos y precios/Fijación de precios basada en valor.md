@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["fijacion-de-precios-basada-en-costos", "propuesta-de-valor", "segmentacion-de-mercado", "precio-ancla", "posicionamiento"]

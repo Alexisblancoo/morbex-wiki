@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Masaaki Imai", "Taiichi Ohno"]
 obras: ["Kaizen: The Key to Japan's Competitive Success (1986)", "Toyota Production System: Beyond Large-Scale Production (1988)"]
 relacionados: ["ciclo-pdca", "okr", "gestion-de-proveedores", "indicadores-clave-kpi", "cuadro-de-mando-integral"]

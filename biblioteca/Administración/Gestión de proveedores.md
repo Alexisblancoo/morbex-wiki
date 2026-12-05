@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: ["Peter Kraljic"]
 obras: ["Purchasing Must Become Supply Management (1983)"]
 relacionados: ["negociacion-y-maan", "gestion-de-inventarios-stock-de-seguridad", "cadena-de-valor", "ciclo-pdca", "canales-de-distribucion"]

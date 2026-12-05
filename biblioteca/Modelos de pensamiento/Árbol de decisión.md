@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Howard Raiffa"]
 obras: ["Decision Analysis (1968)"]
 relacionados: ["valor-esperado", "pensamiento-probabilistico", "pensamiento-de-segundo-orden", "valor-actual-neto"]

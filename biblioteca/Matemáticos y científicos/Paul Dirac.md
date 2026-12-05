@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["The Quantum Theory of the Electron (1928)", "The Principles of Quantum Mechanics (1930)", "Lectures on Quantum Mechanics (1964)"]
 relacionados: ["emmy-noether", "david-hilbert", "joseph-fourier"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Antoine Augustin Cournot", "Joseph Bertrand", "Heinrich von Stackelberg"]
 obras: ["Recherches sur les principes mathématiques de la théorie des richesses (1838)"]
 relacionados: ["competencia-perfecta-y-monopolio", "teoria-de-juegos", "equilibrio-de-nash", "cinco-fuerzas-de-porter", "estrategias-de-precio"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Frederick F. Reichheld"]
 obras: ["The Loyalty Effect (1996)"]
 relacionados: ["costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "net-promoter-score", "ciclo-de-vida-del-producto", "marketing-digital", "investigacion-de-mercados"]

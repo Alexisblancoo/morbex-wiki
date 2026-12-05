@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Irving Fisher", "Milton Friedman", "Anna Schwartz"]
 obras: ["The Purchasing Power of Money (1911)", "A Monetary History of the United States, 1867–1960 (1963)"]
 relacionados: ["teoria-cuantitativa-del-dinero", "politica-monetaria", "tipo-de-cambio-real", "curva-de-phillips"]

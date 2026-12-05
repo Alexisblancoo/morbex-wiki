@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Clive Granger", "Robert F. Engle", "Søren Johansen"]
 obras: ["Co-Integration and Error Correction: Representation, Estimation, and Testing (1987)"]
 relacionados: ["series-de-tiempo", "correlacion-no-implica-causalidad", "regresion-lineal", "paridad-del-poder-adquisitivo"]

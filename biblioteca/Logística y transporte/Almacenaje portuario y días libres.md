@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["sobrestadia-de-contenedores-demurrage-y-detention", "conocimiento-de-embarque-bl", "transito-aduanero-y-puertos-de-salida", "despachante-de-aduana", "flujo-de-caja"]

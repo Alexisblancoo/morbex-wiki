@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Disquisitiones Arithmeticae (1801)", "Theoria motus corporum coelestium (1809)", "Disquisitiones generales circa superficies curvas (1828)"]
 relacionados: ["regresion-lineal", "desviacion-estandar", "intervalo-de-confianza", "cisne-negro"]

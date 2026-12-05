@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Herbert Simon", "Daniel Kahneman", "Amos Tversky", "Richard Thaler"]
 obras: ["Prospect Theory: An Analysis of Decision under Risk (1979)", "Thinking, Fast and Slow (2011)", "Misbehaving (2015)"]
 relacionados: ["teoria-del-consumidor", "expectativas-racionales", "informacion-asimetrica", "riesgo-moral"]

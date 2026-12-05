@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["rotacion-de-inventario", "punto-de-pedido", "quiebre-de-stock", "obsolescencia-y-mermas", "ciclo-de-conversion-de-efectivo"]

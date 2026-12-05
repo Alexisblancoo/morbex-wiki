@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Wendell R. Smith"]
 obras: ["Product Differentiation and Market Segmentation as Alternative Marketing Strategies (1956)"]
 relacionados: ["posicionamiento", "propuesta-de-valor", "mezcla-de-marketing-4p"]

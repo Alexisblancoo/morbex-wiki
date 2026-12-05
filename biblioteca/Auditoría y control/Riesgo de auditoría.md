@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: ["American Institute of Certified Public Accountants (AICPA)"]
 obras: ["Statement on Auditing Standards No. 47 (1983)"]
 relacionados: ["materialidad", "control-interno", "evidencia-de-auditoria", "auditoria-financiera"]

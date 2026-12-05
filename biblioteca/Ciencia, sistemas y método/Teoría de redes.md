@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Leonard Euler", "Duncan Watts", "Steven Strogatz", "Albert-László Barabási", "Réka Albert"]
 obras: ["Solutio problematis ad geometriam situs pertinentis (1736)", "Collective dynamics of 'small-world' networks (1998)", "Emergence of scaling in random networks (1999)"]
 relacionados: ["sistemas-complejos-y-emergencia", "gestion-de-proveedores", "cinco-fuerzas-de-porter", "teoria-general-de-sistemas"]

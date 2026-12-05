@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["evaluacion-y-homologacion-de-proveedores", "inspeccion-previa-al-embarque", "fraudes-comunes-en-compras-internacionales", "evidencia-de-auditoria"]

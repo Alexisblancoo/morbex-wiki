@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["tipos-de-contenedor", "consolidacion-y-desconsolidacion-de-carga", "transitario-o-freight-forwarder", "punto-de-equilibrio", "capital-de-trabajo"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Antoine Augustin Cournot", "Alfred Marshall", "Joan Robinson", "Edward Chamberlin"]
 obras: ["Recherches sur les principes mathématiques de la théorie des richesses (1838)", "Principles of Economics (1890)", "The Economics of Imperfect Competition (1933)"]
 relacionados: ["oferta-y-demanda", "mano-invisible", "elasticidad-precio-de-la-demanda", "informacion-asimetrica"]

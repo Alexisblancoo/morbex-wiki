@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["control-de-calidad-por-muestreo-aql", "muestras-y-aprobacion-de-muestras", "auditoria-de-fabrica", "transito-aduanero-y-puertos-de-salida"]

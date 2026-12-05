@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["stablecoins-usdt-y-mercado-p2p", "custodia-de-pagos-escrow", "prevencion-del-lavado-de-dinero", "triangulo-del-fraude", "control-interno"]

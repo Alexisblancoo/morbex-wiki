@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Christiaan Huygens", "Andrey Kolmogorov"]
 obras: []
 relacionados: ["valor-esperado", "axiomas-de-kolmogorov", "ley-de-los-grandes-numeros", "distribucion-normal"]

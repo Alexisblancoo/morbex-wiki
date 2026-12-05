@@ -8,6 +8,7 @@ tipo: concepto
 area: "Bolivia - instituciones y tributos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Bolivia - instituciones y tributos]]"
 autores: []
 obras: []
 relacionados: ["inflacion", "valor-del-dinero-en-el-tiempo", "banco-central-de-bolivia", "servicio-de-impuestos-nacionales"]

@@ -1,0 +1,84 @@
+filters:
+  and:
+    - file.inFolder("biblioteca")
+    - 'type != "moc"'
+    - 'id != null'
+
+formulas:
+  dias_sin_tocar: '(today() - file.mtime).days'
+
+properties:
+  area:
+    displayName: "Área"
+  nivel:
+    displayName: "Nivel"
+  tipo:
+    displayName: "Tipo"
+  status:
+    displayName: "Estado"
+  formula.dias_sin_tocar:
+    displayName: "Días sin tocar"
+
+views:
+  - type: table
+    name: "Por área"
+    order:
+      - file.name
+      - nivel
+      - tipo
+      - status
+    groupBy:
+      property: area
+      direction: ASC
+  - type: table
+    name: "Para empezar (básico)"
+    filters:
+      and:
+        - 'nivel == "básico"'
+    order:
+      - file.name
+      - area
+    groupBy:
+      property: area
+      direction: ASC
+  - type: table
+    name: "Avanzado"
+    filters:
+      and:
+        - 'nivel == "avanzado"'
+    order:
+      - file.name
+      - area
+  - type: table
+    name: "Pensadores"
+    filters:
+      and:
+        - 'tipo == "pensador"'
+    order:
+      - file.name
+      - area
+  - type: table
+    name: "Borradores por auditar"
+    filters:
+      and:
+        - 'status == "borrador"'
+    order:
+      - file.name
+      - area
+      - verificado
+  - type: table
+    name: "Para elaborar"
+    filters:
+      and:
+        - file.hasTag("estado/elaborar")
+    order:
+      - file.name
+      - area
+  - type: table
+    name: "Para esquematizar"
+    filters:
+      and:
+        - file.hasTag("estado/esquematizar")
+    order:
+      - file.name
+      - area

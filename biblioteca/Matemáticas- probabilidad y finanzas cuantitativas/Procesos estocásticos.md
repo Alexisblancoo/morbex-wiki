@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Louis Bachelier", "Andrey Markov", "Andrey Kolmogorov", "Joseph Doob"]
 obras: ["Stochastic Processes (1953)"]
 relacionados: ["variable-aleatoria-y-esperanza", "cadenas-de-markov", "movimiento-browniano", "series-de-tiempo"]

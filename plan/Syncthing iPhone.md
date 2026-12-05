@@ -26,12 +26,18 @@ Syncthing no tiene app oficial para iOS. Estas son las opciones (búsqueda del 2
 | Synctrain | Gratis | Cliente general de Syncthing | Hay que apuntar la carpeta a Obsidian a mano. Algunos usuarios tuvieron que desactivar Face ID en la app |
 | Möbius Sync | De pago para uso completo | La opción más antigua | Tarda en sincronizar en segundo plano |
 
-## Pasos (con VaultSync)
-1. Instala **Obsidian** y **VaultSync** desde la App Store.
-2. En VaultSync elige agregar tu propio Syncthing y escanea o pega el **ID de la PC** de arriba.
-3. Avisa a Claude Code o abre http://127.0.0.1:8384 en la PC para **aceptar el iPhone** y compartirle la carpeta `MORBEX_wiki`.
-4. VaultSync detecta el vault y hace la primera copia. Después abres Obsidian y ahí está.
-5. **Costumbre segura:** antes de editar en el iPhone, abre VaultSync para traer lo último. Al terminar, ábrelo otra vez para enviar tus cambios. iOS no deja que la sincronización corra libre en segundo plano.
+## Pasos (con VaultSync), según su guía oficial de solución de problemas
+**Estado:** el iPhone (`76BYSPT-…-Q3MWNAD`) ya está aceptado en la PC y tiene compartida la carpeta `MORBEX_wiki` (hecho el 2026-12-05).
+1. **En Obsidian del iPhone, crea un vault vacío** con **«Store in iCloud» apagado**. El nombre da igual, por ejemplo `prueba`. Sin esto, la carpeta de Obsidian no aparece en el iPhone.
+2. **En VaultSync toca «Connect Obsidian Folder»** → abajo **Browse** → **On My iPhone → Obsidian** → **Open**. Abre la carpeta Obsidian, sin entrar en ningún vault. No crees tú una carpeta llamada "Obsidian".
+3. **En VaultSync, en «Pending Shares»**, acepta `MORBEX_wiki`. Deja la app abierta 20 a 30 segundos, con la PC prendida y en el mismo Wi-Fi.
+4. Espera la primera copia: son unos 600 archivos y 5 MB. Después abre Obsidian, cambia de vault y elige **MORBEX_wiki**. El vault `prueba` se puede borrar.
+5. Si Obsidian te pregunta por los plugins de la comunidad, actívalos: se usa solo **Templater**.
+
+**Si no aparece:**
+- Cierra y vuelve a abrir VaultSync: cambiar de app no basta.
+- Mira la sección «Sync Issues».
+- Si dice «Obsidian access expired», toca «Reconnect Obsidian Folder».
 
 ## Reglas
 - La PC tiene que estar prendida y en el mismo Wi-Fi para sincronizar.

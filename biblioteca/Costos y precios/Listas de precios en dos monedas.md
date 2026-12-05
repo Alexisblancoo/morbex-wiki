@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["tipo-de-cambio-fijo-en-bolivia", "dolarizacion", "ilusion-monetaria", "ajuste-por-inflacion"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Ronald Coase", "Oliver Williamson"]
 obras: ["The Nature of the Firm (1937)", "Markets and Hierarchies (1975)"]
 relacionados: ["informacion-asimetrica", "riesgo-moral", "cadena-de-valor", "economias-de-escala"]

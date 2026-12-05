@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["inspeccion-previa-al-embarque", "muestras-y-aprobacion-de-muestras", "muestreo-de-auditoria", "intervalo-de-confianza"]

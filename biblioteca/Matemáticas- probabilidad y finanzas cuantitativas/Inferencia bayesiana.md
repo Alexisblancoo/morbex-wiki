@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Thomas Bayes", "Pierre-Simon Laplace"]
 obras: ["An Essay towards solving a Problem in the Doctrine of Chances (1763)"]
 relacionados: ["razonamiento-bayesiano", "axiomas-de-kolmogorov", "significancia-estadistica-y-valor-p", "riesgo-de-credito"]

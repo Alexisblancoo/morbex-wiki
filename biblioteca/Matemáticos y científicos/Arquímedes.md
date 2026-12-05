@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Peri sphairas kai kylindrou (siglo III a. C.)", "Kyklou metresis (siglo III a. C.)", "Peri okhoumenon (siglo III a. C.)"]
 relacionados: ["euclides", "isaac-newton", "bernhard-riemann"]

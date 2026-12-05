@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Nassim Nicholas Taleb"]
 obras: ["Antifragile (2012)"]
 relacionados: ["cisne-negro", "margen-de-seguridad", "efecto-lindy", "diversificacion"]

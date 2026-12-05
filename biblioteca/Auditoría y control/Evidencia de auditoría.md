@@ -8,6 +8,7 @@ tipo: concepto
 area: "Auditoría y control"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Auditoría y control]]"
 autores: []
 obras: ["ISA 500 Evidencia de auditoría (2009)"]
 relacionados: ["riesgo-de-auditoria", "muestreo-de-auditoria", "pista-de-auditoria", "normas-internacionales-de-auditoria-nia"]

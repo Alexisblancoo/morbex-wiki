@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Eugenio Beltrami", "Camille Jordan", "Carl Eckart", "Gale Young", "Gene H. Golub"]
 obras: ["The approximation of one matrix by another of lower rank (1936)", "Matrix Computations (1983)"]
 relacionados: ["matrices-y-determinantes", "valores-y-vectores-propios", "espacios-vectoriales", "regresion-lineal", "modelos-de-lenguaje-llm-y-alucinaciones"]

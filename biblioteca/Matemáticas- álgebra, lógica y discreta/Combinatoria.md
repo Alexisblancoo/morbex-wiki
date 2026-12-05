@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Blaise Pascal", "Gottfried Wilhelm Leibniz", "Jakob Bernoulli", "Paul Erdős", "Gian-Carlo Rota"]
 obras: ["Dissertatio de arte combinatoria (1666)", "Ars Conjectandi (1713)"]
 relacionados: ["teoria-de-conjuntos", "teoria-de-grafos", "complejidad-computacional-y-p-vs-np", "pensamiento-probabilistico", "arbol-de-decision"]

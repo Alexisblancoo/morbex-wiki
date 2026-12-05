@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["gestion-de-inventarios-stock-de-seguridad", "quiebre-de-stock", "distribucion-normal", "punto-de-pedido", "indicadores-clave-kpi"]

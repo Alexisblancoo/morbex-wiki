@@ -8,6 +8,7 @@ tipo: concepto
 area: "Costos y precios"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Costos y precios]]"
 autores: []
 obras: []
 relacionados: ["incoterms-2020", "fob", "cif", "prorrateo-de-gastos-de-importacion-entre-productos", "valor-en-aduana"]

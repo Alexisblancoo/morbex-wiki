@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Amos Tversky", "Daniel Kahneman"]
 obras: ["Judgment under Uncertainty: Heuristics and Biases (1974)"]
 relacionados: ["estrategias-de-precio", "economia-conductual", "elasticidad-precio-de-la-demanda", "daniel-kahneman", "posicionamiento"]

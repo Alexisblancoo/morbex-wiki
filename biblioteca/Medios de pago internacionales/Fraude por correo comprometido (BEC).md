@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["verificacion-del-beneficiario-antes-de-pagar", "control-interno", "segregacion-de-funciones", "transferencia-internacional-swift", "triangulo-del-fraude"]

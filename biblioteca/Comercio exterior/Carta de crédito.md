@@ -8,6 +8,7 @@ tipo: concepto
 area: "Comercio exterior"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Comercio exterior]]"
 autores: []
 obras: []
 relacionados: ["cobranza-documentaria", "pago-anticipado-y-cuenta-abierta", "informacion-asimetrica", "riesgo-y-rendimiento"]

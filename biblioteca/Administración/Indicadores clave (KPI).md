@@ -8,6 +8,7 @@ tipo: concepto
 area: "Administración"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Administración]]"
 autores: []
 obras: []
 relacionados: ["costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "embudo-de-ventas", "gestion-de-inventarios-stock-de-seguridad"]

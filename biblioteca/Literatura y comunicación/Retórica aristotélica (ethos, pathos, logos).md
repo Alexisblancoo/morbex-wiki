@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Aristóteles"]
 obras: ["Retórica (siglo IV a. C.)"]
 relacionados: ["principio-de-la-piramide-de-minto", "narrar-con-datos", "efecto-marco-framing", "negociacion-y-maan"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Logística y transporte"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Logística y transporte]]"
 autores: []
 obras: []
 relacionados: ["peso-volumetrico-y-peso-tasable", "tiempo-de-transito", "conocimiento-de-embarque-bl", "costo-de-oportunidad", "gestion-de-inventarios-stock-de-seguridad"]

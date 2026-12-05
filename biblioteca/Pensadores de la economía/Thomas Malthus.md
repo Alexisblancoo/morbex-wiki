@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["An Essay on the Principle of Population (1798)", "Principles of Political Economy (1820)"]
 relacionados: ["david-ricardo", "adam-smith", "john-maynard-keynes", "robert-solow"]

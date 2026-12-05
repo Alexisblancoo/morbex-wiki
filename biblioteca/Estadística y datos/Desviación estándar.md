@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Karl Pearson"]
 obras: []
 relacionados: ["promedio-y-mediana", "puntaje-z", "percentiles", "ley-de-los-grandes-numeros"]

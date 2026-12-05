@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Vilfredo Pareto", "Paul Lévy", "Benoit Mandelbrot"]
 obras: []
 relacionados: ["distribucion-normal", "ley-de-potencias", "cisne-negro", "valor-en-riesgo-var"]

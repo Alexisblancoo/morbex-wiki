@@ -8,6 +8,7 @@ tipo: teoria
 area: "Economía"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Paul Romer", "Robert Lucas"]
 obras: ["Increasing Returns and Long-Run Growth (1986)", "On the Mechanics of Economic Development (1988)", "Endogenous Technological Change (1990)"]
 relacionados: ["pib", "externalidades", "ventaja-comparativa"]

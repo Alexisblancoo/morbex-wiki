@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Neil Rackham"]
 obras: ["SPIN Selling (1988)"]
 relacionados: ["embudo-de-ventas", "negociacion-y-maan", "propuesta-de-valor", "canales-de-distribucion", "gestion-de-proveedores"]

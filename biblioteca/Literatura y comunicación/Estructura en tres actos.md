@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Aristóteles", "Syd Field"]
 obras: ["Poética (siglo IV a. C.)", "Screenplay: The Foundations of Screenwriting (1979)"]
 relacionados: ["el-viaje-del-heroe", "narrar-con-datos", "retorica-aristotelica", "propuesta-de-valor"]

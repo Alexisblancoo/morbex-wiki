@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: []
 obras: []
 relacionados: ["valores-atipicos", "fuentes-primarias-y-secundarias-de-datos", "conciliacion-bancaria", "indicadores-clave-kpi"]

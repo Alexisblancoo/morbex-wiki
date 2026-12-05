@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: ["F. Donaldson Brown"]
 obras: []
 relacionados: ["roe-y-roa", "apalancamiento-financiero", "margen-bruto", "estado-de-resultados", "balance-general"]

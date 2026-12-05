@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["tipo-de-cambio-de-referencia-vs-cerrado", "exposicion-cambiaria-transaccional-contable-y-economica", "costos-de-transaccion", "diferencia-de-cambio-contable"]

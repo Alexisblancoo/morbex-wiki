@@ -8,6 +8,7 @@ tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Contabilidad]]"
 autores: ["Robert S. Kaplan", "Robin Cooper"]
 obras: ["Cost & Effect: Using Integrated Cost Systems to Drive Profitability and Performance (1998)"]
 relacionados: ["costos-fijos-y-variables", "margen-bruto", "estrategias-de-precio", "indicadores-clave-kpi"]

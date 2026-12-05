@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Alfred Korzybski"]
 obras: ["Science and Sanity (1933)"]
 relacionados: ["circulo-de-competencia", "pensamiento-de-primeros-principios", "indicadores-clave-kpi", "valuacion-de-inventarios"]

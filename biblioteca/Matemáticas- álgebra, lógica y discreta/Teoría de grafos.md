@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Leonhard Euler", "Dénes Kőnig", "Claude Berge", "Paul Erdős"]
 obras: ["Theorie der endlichen und unendlichen Graphen (1936)", "Théorie des graphes et ses applications (1958)"]
 relacionados: ["combinatoria", "matrices-y-determinantes", "complejidad-computacional-y-p-vs-np", "canales-de-distribucion", "transito-aduanero-y-puertos-de-salida"]

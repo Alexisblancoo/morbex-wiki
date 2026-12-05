@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Manifest der Kommunistischen Partei (1848)", "Zur Kritik der politischen Ökonomie (1859)", "Das Kapital, Band I (1867)"]
 relacionados: ["adam-smith", "david-ricardo", "joseph-schumpeter", "thomas-malthus"]

@@ -8,6 +8,7 @@ tipo: concepto
 area: "Marketing"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Marketing]]"
 autores: ["Al Ries", "Jack Trout"]
 obras: ["Positioning: The Battle for Your Mind (1981)"]
 relacionados: ["segmentacion-de-mercado", "propuesta-de-valor", "mezcla-de-marketing-4p"]

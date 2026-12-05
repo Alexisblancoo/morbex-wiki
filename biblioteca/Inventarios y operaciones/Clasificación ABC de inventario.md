@@ -8,6 +8,7 @@ tipo: concepto
 area: "Inventarios y operaciones"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Inventarios y operaciones]]"
 autores: []
 obras: []
 relacionados: ["principio-de-pareto-80-20", "conteo-ciclico", "rotacion-de-inventario", "valuacion-de-inventarios", "gestion-de-almacen"]

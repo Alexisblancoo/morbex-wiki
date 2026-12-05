@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["An Essay on the Influence of a Low Price of Corn on the Profits of Stock (1815)", "On the Principles of Political Economy and Taxation (1817)"]
 relacionados: ["adam-smith", "ventaja-comparativa", "libre-comercio", "rendimientos-decrecientes"]

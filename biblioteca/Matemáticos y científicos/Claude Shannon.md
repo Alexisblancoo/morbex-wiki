@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["A Symbolic Analysis of Relay and Switching Circuits (1938)", "A Mathematical Theory of Communication (1948)", "Communication Theory of Secrecy Systems (1949)"]
 relacionados: ["gottfried-leibniz", "alan-turing", "andrei-kolmogorov", "calidad-de-datos"]

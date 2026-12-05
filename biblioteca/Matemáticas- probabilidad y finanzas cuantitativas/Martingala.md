@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: probabilidad y finanzas cuantitativas"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- probabilidad y finanzas cuantitativas|Mapa - Matemáticas: probabilidad y finanzas cuantitativas]]"
 autores: ["Paul Lévy", "Jean Ville", "Joseph Doob"]
 obras: ["Étude critique de la notion de collectif (1939)", "Stochastic Processes (1953)"]
 relacionados: ["procesos-estocasticos", "valoracion-neutral-al-riesgo", "hipotesis-de-mercados-eficientes", "calculo-de-ito"]

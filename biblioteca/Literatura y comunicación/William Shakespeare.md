@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Romeo and Juliet (c. 1595)", "Hamlet (c. 1600)", "King Lear (c. 1605)", "Macbeth (c. 1606)"]
 relacionados: ["retorica-aristotelica", "estructura-en-tres-actos", "delegacion-y-estructura-organizacional", "teoria-de-juegos"]

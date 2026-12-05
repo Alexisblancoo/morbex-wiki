@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: ["International Standby Practices — ISP98 (1998)"]
 relacionados: ["carta-de-credito", "garantia-bancaria-internacional", "pago-anticipado-y-cuenta-abierta", "riesgo-de-credito"]

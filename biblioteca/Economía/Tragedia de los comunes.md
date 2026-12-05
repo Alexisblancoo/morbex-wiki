@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["William Forster Lloyd", "Garrett Hardin", "Elinor Ostrom"]
 obras: ["The Tragedy of the Commons (1968)", "Governing the Commons (1990)"]
 relacionados: ["bienes-publicos", "externalidades", "dilema-del-prisionero", "costos-de-transaccion"]

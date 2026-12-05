@@ -8,6 +8,7 @@ tipo: pensador
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: []
 obras: ["Sangre de mestizos (1936)", "Metal del diablo (1946)", "El dictador suicida (1956)"]
 relacionados: ["alcides-arguedas", "george-orwell", "fuentes-primarias-y-secundarias-de-datos", "efecto-marco-framing"]

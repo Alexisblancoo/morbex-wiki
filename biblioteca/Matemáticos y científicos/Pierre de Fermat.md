@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Varia opera mathematica (1679)", "Ad locos planos et solidos isagoge (1679)"]
 relacionados: ["rene-descartes", "blaise-pascal", "leonhard-euler"]

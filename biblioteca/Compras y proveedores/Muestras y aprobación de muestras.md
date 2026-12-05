@@ -8,6 +8,7 @@ tipo: concepto
 area: "Compras y proveedores"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Compras y proveedores]]"
 autores: []
 obras: []
 relacionados: ["inspeccion-previa-al-embarque", "control-de-calidad-por-muestreo-aql", "orden-de-compra", "informacion-asimetrica"]

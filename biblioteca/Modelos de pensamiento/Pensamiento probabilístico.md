@@ -8,6 +8,7 @@ tipo: concepto
 area: "Modelos de pensamiento"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Modelos de pensamiento]]"
 autores: ["Blaise Pascal", "Pierre de Fermat"]
 obras: []
 relacionados: ["razonamiento-bayesiano", "valor-esperado", "arbol-de-decision", "ley-de-los-grandes-numeros"]

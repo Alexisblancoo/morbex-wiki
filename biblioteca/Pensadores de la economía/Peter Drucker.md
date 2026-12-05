@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Concept of the Corporation (1946)", "The Practice of Management (1954)", "The Effective Executive (1967)", "Innovation and Entrepreneurship (1985)"]
 relacionados: ["indicadores-clave-kpi", "propuesta-de-valor", "cadena-de-valor", "joseph-schumpeter"]

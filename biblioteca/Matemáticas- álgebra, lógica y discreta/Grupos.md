@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: álgebra, lógica y discreta"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- álgebra, lógica y discreta|Mapa - Matemáticas: álgebra, lógica y discreta]]"
 autores: ["Évariste Galois", "Niels Henrik Abel", "Arthur Cayley", "Camille Jordan"]
 obras: ["Traité des substitutions et des équations algébriques (1870)", "Moderne Algebra (1930)"]
 relacionados: ["anillos-y-cuerpos", "aritmetica-modular", "espacios-vectoriales", "criptografia-de-clave-publica"]

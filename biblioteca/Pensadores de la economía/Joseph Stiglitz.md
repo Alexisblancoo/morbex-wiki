@@ -8,6 +8,7 @@ tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Credit Rationing in Markets with Imperfect Information (1981)", "Whither Socialism? (1994)", "Globalization and Its Discontents (2002)"]
 relacionados: ["informacion-asimetrica", "riesgo-moral", "externalidades", "eugene-fama"]

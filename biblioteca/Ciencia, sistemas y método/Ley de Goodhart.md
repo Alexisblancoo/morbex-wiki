@@ -8,6 +8,7 @@ tipo: teoria
 area: "Ciencia, sistemas y método"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ciencia, sistemas y método]]"
 autores: ["Charles Goodhart", "Marilyn Strathern"]
 obras: ["Problems of Monetary Management: The U.K. Experience (1975)", "Improving ratings: audit in the British University system (1997)"]
 relacionados: ["indicadores-clave-kpi", "el-mapa-no-es-el-territorio", "teoria-de-la-decision", "control-interno"]

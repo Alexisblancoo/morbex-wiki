@@ -8,6 +8,7 @@ tipo: teoria
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Émile Borel", "Henri Lebesgue", "Constantin Carathéodory"]
 obras: ["Leçons sur la théorie des fonctions (1898)", "Leçons sur l'intégration et la recherche des fonctions primitives (1904)"]
 relacionados: ["integral-de-lebesgue", "pensamiento-probabilistico", "valor-esperado", "ley-de-los-grandes-numeros"]

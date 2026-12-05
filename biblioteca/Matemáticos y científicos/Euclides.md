@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Stoicheia (c. 300 a. C.)", "Dedomena (c. 300 a. C.)", "Optika (c. 300 a. C.)"]
 relacionados: ["david-hilbert", "bernhard-riemann", "pensamiento-de-primeros-principios"]

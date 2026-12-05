@@ -8,6 +8,7 @@ tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Estadística y datos]]"
 autores: ["Ronald Fisher"]
 obras: ["Statistical Methods for Research Workers (1925)"]
 relacionados: ["intervalo-de-confianza", "correlacion-no-implica-causalidad", "ley-de-los-grandes-numeros", "sobreajuste"]

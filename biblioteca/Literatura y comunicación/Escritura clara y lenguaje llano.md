@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["William Strunk Jr.", "E. B. White", "George Orwell"]
 obras: ["The Elements of Style (1959)", "Politics and the English Language (1946)"]
 relacionados: ["george-orwell", "piramide-invertida", "principio-de-la-piramide-de-minto", "metafora-y-analogia"]

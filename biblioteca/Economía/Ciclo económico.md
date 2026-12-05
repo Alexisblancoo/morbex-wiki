@@ -8,6 +8,7 @@ tipo: concepto
 area: "Economía"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Economía]]"
 autores: ["Clément Juglar", "Wesley Clair Mitchell", "Joseph Schumpeter"]
 obras: ["Business Cycles (1913)", "Business Cycles (1939)"]
 relacionados: ["pib", "politica-fiscal", "politica-monetaria", "joseph-schumpeter", "multiplicador-keynesiano"]

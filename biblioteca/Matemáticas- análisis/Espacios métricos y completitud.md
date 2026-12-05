@@ -8,6 +8,7 @@ tipo: concepto
 area: "Matemáticas: análisis"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticas- análisis|Mapa - Matemáticas: análisis]]"
 autores: ["Maurice Fréchet", "Felix Hausdorff"]
 obras: ["Grundzüge der Mengenlehre (1914)"]
 relacionados: ["sucesiones-y-convergencia", "continuidad", "espacios-de-banach", "espacios-de-hilbert"]

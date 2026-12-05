@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Théorie analytique de la chaleur (1822)", "Mémoire sur les températures du globe terrestre et des espaces planétaires (1827)"]
 relacionados: ["series-de-tiempo", "tendencia-y-estacionalidad", "bernhard-riemann", "claude-shannon"]

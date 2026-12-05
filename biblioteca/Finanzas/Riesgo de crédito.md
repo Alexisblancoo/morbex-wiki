@@ -8,6 +8,7 @@ tipo: concepto
 area: "Finanzas"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Finanzas]]"
 autores: []
 obras: []
 relacionados: ["riesgo-y-rendimiento", "informacion-asimetrica", "riesgo-moral", "diversificacion", "factoraje-factoring"]

@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Modular Equations and Approximations to π (1914)", "Highly Composite Numbers (1915)", "Asymptotic Formulae in Combinatory Analysis (1918)", "Collected Papers of Srinivasa Ramanujan (1927)"]
 relacionados: ["leonhard-euler", "pierre-de-fermat", "blaise-pascal"]

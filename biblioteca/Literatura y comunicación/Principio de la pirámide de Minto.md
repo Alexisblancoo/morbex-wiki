@@ -8,6 +8,7 @@ tipo: concepto
 area: "Literatura y comunicación"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Literatura y comunicación]]"
 autores: ["Barbara Minto"]
 obras: ["The Pyramid Principle"]
 relacionados: ["piramide-invertida", "retorica-aristotelica", "escritura-clara-y-lenguaje-llano", "pensamiento-de-primeros-principios"]

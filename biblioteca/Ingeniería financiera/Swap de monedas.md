@@ -8,6 +8,7 @@ tipo: concepto
 area: "Ingeniería financiera"
 nivel: avanzado
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Ingeniería financiera]]"
 autores: []
 obras: []
 relacionados: ["cobertura-cambiaria", "descalce-de-monedas", "contrato-forward"]

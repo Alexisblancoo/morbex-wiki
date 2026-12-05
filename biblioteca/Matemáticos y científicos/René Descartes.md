@@ -8,6 +8,7 @@ tipo: pensador
 area: "Matemáticos y científicos"
 nivel: básico
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Matemáticos y científicos]]"
 autores: []
 obras: ["Discours de la méthode (1637)", "La Géométrie (1637)", "Meditationes de prima philosophia (1641)", "Principia philosophiae (1644)"]
 relacionados: ["pierre-de-fermat", "isaac-newton", "punto-de-equilibrio", "regresion-lineal"]

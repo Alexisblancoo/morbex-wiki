@@ -8,6 +8,7 @@ tipo: concepto
 area: "Medios de pago internacionales"
 nivel: intermedio
 verificado: "Codex, 2026-12-05"
+arriba: "[[Mapa - Medios de pago internacionales]]"
 autores: []
 obras: []
 relacionados: ["pago-anticipado-y-cuenta-abierta", "carta-de-credito", "stablecoins-usdt-y-mercado-p2p", "riesgos-del-p2p", "gestion-de-proveedores"]
