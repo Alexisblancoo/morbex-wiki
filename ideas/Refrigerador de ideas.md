@@ -25,6 +25,7 @@ Las ideas llegan con mucha emoción y a las semanas no eran para tanto. Aquí **
 - [[Beta privada con 3 a 5 comerciantes]]
 - [[Calculadora de sobrestadía (demurrage)]]
 - [[Comparador de cotizaciones de flete]]
+- [[Generador de papeletas de pago para pymes]]
 - [[Monitor de cambios normativos]]
 - [[Sectores productivos de Santa Cruz]]
 - [[Simulador de caja de una importación]]

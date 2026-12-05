@@ -356,11 +356,13 @@
       "canvas:Crear nuevo lienzo": false,
       "daily-notes:Abrir la nota de hoy": false,
       "command-palette:Abrir paleta de comandos": false,
-      "bases:Crear nueva base": false
+      "bases:Crear nueva base": false,
+      "templater-obsidian:Templater": false
     }
   },
   "active": "a0b1c2d3e4f5a6b7",
   "lastOpenFiles": [
+    "ideas/Generador de papeletas de pago para pymes.md",
     "Revisión semanal.md",
     "Revisión semanal.base",
     "diario/2026/2026-12-05.md",
@@ -393,7 +395,6 @@
     "biblioteca/Tesorería y gestión de caja/Línea de crédito rotativa.md",
     "biblioteca/Tesorería y gestión de caja/Exposición cambiaria contable (traducción).md",
     "biblioteca/Tesorería y gestión de caja/Días de cobro (DSO).md",
-    "biblioteca/Tesorería y gestión de caja/Días de pago (DPO).md",
     "biblioteca/Tesorería y gestión de caja",
     "biblioteca/Seguros y riesgo empresarial",
     "biblioteca/Medios de pago internacionales"
