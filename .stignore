@@ -1,0 +1,6 @@
+// No sincronizar: historial git (solo PC), estado de ventanas por aparato y papelera
+.git
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash
+(?d).DS_Store
