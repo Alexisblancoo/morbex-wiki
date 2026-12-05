@@ -8,6 +8,16 @@
         "type": "tabs",
         "children": [
           {
+            "id": "a0b1c2d3e4f5a6b7",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
+            }
+          },
+          {
             "id": "52a88f24aa0bd260",
             "type": "leaf",
             "state": {
@@ -93,6 +103,168 @@
         "id": "ef473d38239d07ae",
         "type": "tabs",
         "children": [
+          {
+            "id": "b1c2d3e4f5a6b7c8",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "index.md",
+                "options": {
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": true,
+                  "colorGroups": [
+                    {
+                      "query": "path:\"biblioteca/Economía conductual\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15235577
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Economía\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15680580
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Pensadores de la economía\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 16347926
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Finanzas\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 2278750
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Ingeniería financiera\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 1483594
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Contabilidad\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 1357990
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Auditoría y control\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 889992
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Matemáticos y científicos\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 3900150
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Matemáticas\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 6333946
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Estadística y datos\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 6514417
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Ciencia, sistemas y método\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 9133302
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Modelos de pensamiento\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 11032055
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Marketing\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15381256
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Administración\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 13273604
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Comercio exterior\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 16096779
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Bolivia\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 14427686
+                      }
+                    },
+                    {
+                      "query": "path:\"biblioteca/Literatura y comunicación\"",
+                      "color": {
+                        "a": 1,
+                        "rgb": 15485081
+                      }
+                    },
+                    {
+                      "query": "path:wiki",
+                      "color": {
+                        "a": 1,
+                        "rgb": 16777215
+                      }
+                    },
+                    {
+                      "query": "path:debates",
+                      "color": {
+                        "a": 1,
+                        "rgb": 9741240
+                      }
+                    },
+                    {
+                      "query": "path:plan",
+                      "color": {
+                        "a": 1,
+                        "rgb": 6583435
+                      }
+                    }
+                  ]
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Grafo local"
+            }
+          },
           {
             "id": "044449fd83d9964d",
             "type": "leaf",
@@ -188,7 +360,7 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "52a88f24aa0bd260",
+  "active": "a0b1c2d3e4f5a6b7",
   "lastOpenFiles": [
     "debates/2026-12-05 Claude vs Codex - matematicas y auditorias.md",
     "debates/2026-12-05 Claude vs Codex - siguiente gran paso.md",
