@@ -33,11 +33,18 @@ Misma tarea para todos: explicar el reporte del día en ≤110 palabras a un com
 | Gemini 4 Neon (`gemini-4-neon-medium`) | Bueno, 0 inventados | Respaldo de Hydrogen |
 | **DeepSeek v4.1 flash free** (`opencode run -m opencode/deepseek-v4.1-flash-free`) | Texto bueno, pero usó "compra y vende" (el validador lo frena). En código: escribió `validador.py` + 46 tests sin errores | **Programador de piezas con especificación exacta + tests** |
 | MiMo v2.6 flash free (`opencode/mimo-v2.6-flash-free`) | Corto y correcto | Respaldo gratis |
-| GLM, Qwen, Kimi (OpenRouter) | No corrieron: **la cuenta de OpenRouter no tiene saldo** | Pendiente (cargar crédito si se quieren) |
+| **GLM** (`opencode run -m "openrouter/~z-ai/glm-flash-latest"`) | Prueba del 2026-12-05: responde rápido, pero **inventó un dato**: dijo que el dólar oficial está fijo desde 2011, cuando desde junio de 2026 es flexible. **Cobra por uso** (OpenRouter) | **Segunda opinión de código y tareas mecánicas en lote** (renombrar, reformatear, traducir). Nunca para hechos de Bolivia ni números |
+| **Qwen 3 VL** (OpenRouter, ve imágenes) | No probado aún. **Cobra por uso** | Candidato para revisar capturas y gráficos |
+| **Qwen 3 (14B / 30B-A3B)**, modelos abiertos | No probado aún | **Candidatos al cerebro propio de MORBEX (fase 2):** se pueden instalar en el servidor de Oracle y no cobran por pregunta. Hay que compararlos antes con el validador |
 | **Codex** | — | Revisor crítico, auditor, debates |
 | **Claude Code** | — | Arquitecto: integra, decide lo técnico, revisa todo antes de subir |
 
 > Antigravity y OpenCode free funcionan con la sesión del fundador: **no corren en GitHub Actions**. Para que MORBEX redacte solo cada mañana hace falta una API con clave (candidata: Gemini API de Google AI Studio, ver [[debates/2026-12-05 Claude vs Codex - siguiente gran paso]]).
+
+## Ver videos de YouTube (2026-12-05)
+- **Gemini con permiso total** (`agy --dangerously-skip-permissions`), autorizado por el fundador el 2026-12-05. Corre en una carpeta aislada del scratchpad: baja el video con yt-dlp, lo mira fotograma a fotograma, escucha el audio y borra el video al terminar.
+- Tarda unos 10 minutos por video. Se corren 4 en paralelo.
+- **Riesgo:** con ese permiso Gemini puede ejecutar cualquier comando en la PC. Por eso se usa solo para analizar videos, con instrucciones de no salir de su carpeta.
 
 ## Protocolo de debate
 1. Claude (u otro) escribe la **propuesta** en `debates/AAAA-MM-DD <tema>.md`.

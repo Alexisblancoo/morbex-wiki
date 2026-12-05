@@ -172,6 +172,35 @@
    "y": 660,
    "width": 500,
    "height": 500
+  },
+  {
+   "id": "principal",
+   "type": "file",
+   "file": "attachments/diseno/obras/stasiak-senor-del-mundo.jpg",
+   "x": -720,
+   "y": 0,
+   "width": 620,
+   "height": 832,
+   "color": "1"
+  },
+  {
+   "id": "tp",
+   "type": "text",
+   "text": "**Pintura principal**\nStasiak, *Alegoría de Satanás (Señor del mundo)*, c. 1900.\nEl dinero que sonríe. MORBEX le quita la máscara.",
+   "x": -720,
+   "y": 880,
+   "width": 620,
+   "height": 160,
+   "color": "1"
+  },
+  {
+   "id": "pt",
+   "type": "file",
+   "file": "attachments/diseno/tramado/stasiak-senor-del-mundo-tramado.png",
+   "x": -720,
+   "y": 1080,
+   "width": 620,
+   "height": 832
   }
  ],
  "edges": [
@@ -190,6 +219,22 @@
    "toNode": "ref",
    "toSide": "left",
    "label": "B para historias"
+  },
+  {
+   "id": "e3",
+   "fromNode": "principal",
+   "fromSide": "right",
+   "toNode": "gB",
+   "toSide": "left",
+   "label": "B: portada"
+  },
+  {
+   "id": "e4",
+   "fromNode": "pt",
+   "fromSide": "right",
+   "toNode": "gA",
+   "toSide": "left",
+   "label": "A: versión tramada"
   }
  ]
 }

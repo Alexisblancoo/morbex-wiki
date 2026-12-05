@@ -10,6 +10,36 @@ cssclasses: [page-blueprint, pen-white]
 
 Aquí se diseña la **web de MORBEX** junto con el fundador, antes de pasarla a Figma y a código. **No se publica nada** sin su aprobación.
 
+## Pintura principal de MORBEX (decisión del fundador, 2026-12-05)
+![[attachments/diseno/obras/stasiak-senor-del-mundo.jpg|360]]
+***Alegoría de Satanás (Señor del mundo)***, **Ludwik Stasiak**, hacia 1900. Óleo sobre lienzo, Museo Nacional de Cracovia. **Dominio público**: Stasiak murió en 1924. [Ficha en Commons](https://commons.wikimedia.org/wiki/File:Stasiak,_Ludwik_(1858-1924)_-_Alegory_of_Satan_(Lord_of_the_World)_-_MNK_II-b-3252_-_National_Museum_Krak%C3%B3w.jpg), en alta resolución (2982 × 4000). La encontró el fundador en el video «Si el Diablo existe, tiene esta cara», del canal @Etternitum.
+
+**Por qué encaja con MORBEX:** no es un diablo con cuernos, es **el dinero con cara amable**. Sonríe con una moneda en la mano, lleva una **balanza** colgada del cuello, se sienta sobre un **trono hecho de monedas** y tiene a sus pies las calaveras, con coronas y cascos, de los que le creyeron. La lectura para MORBEX: **los números sonríen y prometen; MORBEX les quita la máscara** (ver [[Yukio Mishima - qué le aporta a MORBEX]]).
+
+> [!warning] Riesgo a tener en cuenta (opinión de Claude)
+> En Bolivia mucha gente es religiosa, y una figura de Satanás en la portada de un servicio financiero puede leerse como algo oscuro o poco serio. **Cómo bajar ese riesgo:**
+> - usar la obra en plano detalle (la sonrisa con la moneda, la balanza, el trono de monedas) y no siempre la figura completa con alas;
+> - acompañarla siempre de su lectura («el dinero que sonríe»);
+> - probar la reacción con 3 a 5 comerciantes antes de publicarla.
+
+## Prototipo de portada v1 (2026-12-05)
+![[attachments/diseno/prototipo-portada-v1.jpg|420]]
+- Archivo: `code/web/index.html`, generado con `uv run python web/generar.py` a partir de los datos reales del BCB. **Es privado:** no está publicado y lleva `noindex`.
+- Recorrido de la página:
+  1. **B:** portada con Stasiak.
+  2. **A:** el dólar del día como matriz de puntos (cada columna es una publicación del BCB y la última va en azul).
+  3. **A:** los comandos con ejemplos reales, junto al *Cambista* tramado.
+  4. **B:** «Contado, pesado y hallado falto», con *El festín de Baltasar*.
+  5. **A:** las tres promesas.
+  6. **B:** cierre.
+- Para verlo: doble clic en `code/web/index.html`.
+- Análisis del video de la pintura: [[Etternitum - Si el Diablo existe]].
+
+## Dirección elegida: A + B (decisión del fundador)
+- **A · Grabado:** blanco, grises cálidos y pinturas tramadas, para **todo lo que tenga números**.
+- **B · Museo de noche:** fondo negro y pinturas a todo color en plano detalle, para **la portada, las historias y el cierre**. La portada abre con Stasiak.
+- **Cómo se ve en video:** cartelas de museo en letra blanca sin serifa, zooms lentos y cortes al ritmo de la voz. Así lo hace Etternitum, según el análisis de Gemini.
+
 ## Material
 - [[Referencia - Arteologos]]: la estética que le gusta al fundador.
 - [[Obras de dominio público]]: 17 pinturas con licencia verificada y qué cuenta cada una del mundo financiero.
@@ -32,6 +62,6 @@ La sacó el código de 8 obras (Martin, Cole, Goya, Cabanel, Massys, Retzsch):
 `#2B261F` · `#836E53` · `#6E4F36` · `#1A1D1F` · `#4A463A` · `#472E23` · `#B9B4A9` · `#0E0E0F`
 
 ## Próximos pasos
-1. El fundador elige: A, B o la mezcla.
+1. ~~El fundador elige~~: elegida la **mezcla A + B**.
 2. Claude arma la portada en **Figma**, que está conectado.
 3. Se revisa y se pasa a código. La web queda privada hasta que el producto esté sólido.

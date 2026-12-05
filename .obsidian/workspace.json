@@ -11,14 +11,10 @@
             "id": "a0b1c2d3e4f5a6b7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "ideas/Refrigerador de ideas.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "Refrigerador de ideas"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Vista gráfica"
             }
           },
           {
@@ -366,6 +362,15 @@
   },
   "active": "a0b1c2d3e4f5a6b7",
   "lastOpenFiles": [
+    "diseño/Espacio de diseño.md",
+    "attachments/diseno/prototipo-portada-v1.jpg",
+    "diseño/videos/Etternitum - Si el Diablo existe.md",
+    "diseño/videos",
+    "wiki/Yukio Mishima - qué le aporta a MORBEX.md",
+    "attachments/diseno/tramado/stasiak-senor-del-mundo-tramado.png",
+    "attachments/diseno/obras/stasiak-senor-del-mundo.jpg",
+    "biblioteca/Biblioteca MORBEX.md",
+    "ideas/Refrigerador de ideas.md",
     "diseño/Obras de dominio público.md",
     "diseño",
     "attachments/diseno/creditos.json",
@@ -376,9 +381,6 @@
     "attachments/diseno/tramado/pacioli-de-barbari-tramado.png",
     "attachments/diseno/tramado/massys-cambista-tramado.png",
     "attachments/diseno/tramado/martin-festin-baltasar-tramado.png",
-    "attachments/diseno/obras/reymerswaele-recaudadores.jpg",
-    "attachments/diseno/obras/retzsch-jaque-mate.jpg",
-    "attachments/diseno/obras/pacioli-de-barbari.jpg",
     "attachments/diseno/tramado",
     "attachments/diseno/obras",
     "attachments/diseno",
@@ -402,15 +404,9 @@
     "biblioteca/Sectores productivos de Santa Cruz/Construcción y materiales.md",
     "biblioteca/Sectores productivos de Santa Cruz/Estacionalidad de la zafra y la cosecha.md",
     "biblioteca/Sectores productivos de Santa Cruz/Comercio mayorista y mercados populares (Los Pozos, La Ramada, Siete Calles).md",
-    "biblioteca/Sectores productivos de Santa Cruz/Complejo oleaginoso (soya y girasol).md",
-    "biblioteca/Sectores productivos de Santa Cruz/Caña de azúcar y etanol.md",
-    "biblioteca/Sectores productivos de Santa Cruz/Cadena de la carne bovina.md",
-    "biblioteca/Sectores productivos de Santa Cruz/Cadena de frío y logística agroindustrial.md",
-    "biblioteca/Sectores productivos de Santa Cruz/Avicultura.md",
     "biblioteca/Sectores productivos de Santa Cruz",
     "biblioteca/Inteligencia artificial y datos",
     "biblioteca/Emprendimiento y startups",
-    "biblioteca/Economía de Bolivia- historia y estructura",
-    "mercado/2026"
+    "biblioteca/Economía de Bolivia- historia y estructura"
   ]
 }

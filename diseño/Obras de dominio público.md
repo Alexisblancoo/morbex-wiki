@@ -7,10 +7,11 @@ tags: [diseno, arte, dominio-publico]
 # Obras de dominio público para MORBEX
 ← [[Espacio de diseño]]
 
-Son 17 obras bajadas de **Wikimedia Commons** con la licencia verificada una por una: todas son **dominio público**. Están en `attachments/diseno/obras/` a 900 px; para la web hay que bajar la versión en alta resolución desde la página de cada una. Junto a cada obra va **qué cuenta del mundo financiero**: así las usa el manual de la marca, como [getbasis.ai](https://getbasis.ai) usa a Pacioli.
+Son 18 obras bajadas de **Wikimedia Commons** con la licencia verificada una por una: todas son **dominio público**. Están en `attachments/diseno/obras/` a 900 px; para la web hay que bajar la versión en alta resolución desde la página de cada una. Junto a cada obra va **qué cuenta del mundo financiero**: así las usa el manual de la marca, como [getbasis.ai](https://getbasis.ai) usa a Pacioli.
 
 | Obra | Datos | Qué cuenta para MORBEX | Licencia |
 |---|---|---|---|
+| ![[attachments/diseno/obras/stasiak-senor-del-mundo.jpg\|120]] | **⭐ Alegoría de Satanás (Señor del mundo)** · Ludwik Stasiak · c. 1900 · Museo Nacional de Cracovia | **Pintura principal.** El dinero que sonríe: moneda, balanza, trono de monedas y calaveras coronadas | [Public domain](https://commons.wikimedia.org/wiki/File:Stasiak,_Ludwik_(1858-1924)_-_Alegory_of_Satan_(Lord_of_the_World)_-_MNK_II-b-3252_-_National_Museum_Krak%C3%B3w.jpg) |
 | ![[attachments/diseno/obras/massys-cambista.jpg\|120]] | **El cambista y su mujer** · Quentin Massys · 1514 · Louvre, París | El cambio de moneda: es literalmente el tema de MORBEX. | [Public domain](https://commons.wikimedia.org/wiki/File:Massysm_Quentin_%E2%80%94_The_Moneylender_and_his_Wife_%E2%80%94_1514.jpg) |
 | ![[attachments/diseno/obras/reymerswaele-recaudadores.jpg\|120]] | **Dos recaudadores de impuestos** · Marinus van Reymerswaele · c. 1540 · varias versiones | Impuestos y libros de cuentas. | [Public domain](https://commons.wikimedia.org/wiki/File:Marinus_Claesz._van_Reymerswaele_005.jpg) |
 | ![[attachments/diseno/obras/pacioli-de-barbari.jpg\|120]] | **Retrato de Luca Pacioli** · atribuido a Jacopo de' Barbari · 1495 · Museo de Capodimonte, Nápoles | Pacioli publicó la partida doble en 1494: el origen de la contabilidad. | [Public domain](https://commons.wikimedia.org/wiki/File:Jacopo_de%27_Barbari_(attributed_to)_Portrait_of_Luca_Pacioli_(1445_1517)_with_a_student_(Guidobaldo_da_Montefeltro)_(2).jpg) |
