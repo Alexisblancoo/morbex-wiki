@@ -56,6 +56,7 @@ tags: [index, moc]
 - [[2026-12-05 Claude vs Codex - modelos de trabajo]] — qué adoptamos y qué no
 - [[Auditoria de datos BCB - Benford y concentracion]] — Benford y cuánto pesan pocas operaciones en el oficial
 - [[2026-12-05 Claude vs Codex - matematicas y auditorias]] — /mate, /calc, /auditoria, Benford y concentración
+- [[2026-12-05 Claude vs Codex vs Gemini - bibliotecas y funciones]] — lote 4 práctico y /precio
 - [[Biblioteca MORBEX]] — conceptos, teorías y pensadores (fuente del comando /aprende)
 - [[Importar - tributos]] — cómo estima MORBEX el costo de importar
 

@@ -103,6 +103,13 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [ ] Un debate por cada decisión importante · CC vs CX
 
 ## Biblioteca y método (2026-12-05, debate 006)
+- [x] Lote 4: logística, seguros, compras, inventarios, tesorería, precios, pagos, derecho (529 fichas) · debate 008
+- [x] `/precio`: precio que mantiene el margen con el costo de reposición
+- [ ] Simulador de caja de una importación (calendario de pagos y cobros)
+- [ ] `/demurrage`: días libres y sobrestadía según fecha de arribo (datos que ingresa el usuario)
+- [ ] Comparador de cotizaciones de flete
+- [ ] Fecha de vigencia en fichas normativas (Bolivia y derecho)
+- [ ] Auditar las 14 fichas de derecho comercial
 - [x] `morbex lint` del vault (enlaces rotos, huérfanas, frontmatter) · CC
 - [x] Biblioteca lote 2 (265 fichas, 12 áreas) verificada por Codex · CC + AG + OC + CX
 - [x] Caso base `/historia` e `/incoterms` · CC
