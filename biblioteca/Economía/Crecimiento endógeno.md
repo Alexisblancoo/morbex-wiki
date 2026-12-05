@@ -7,10 +7,12 @@ ingles: "Endogenous growth"
 tipo: teoria
 area: "Economía"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: ["Paul Romer", "Robert Lucas"]
 obras: ["Increasing Returns and Long-Run Growth (1986)", "On the Mechanics of Economic Development (1988)", "Endogenous Technological Change (1990)"]
 relacionados: ["pib", "externalidades", "ventaja-comparativa"]
 sinonimos: ["teoria del crecimiento endogeno", "capital humano e innovacion", "crecimiento por innovacion", "modelo de romer"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Crecimiento endógeno

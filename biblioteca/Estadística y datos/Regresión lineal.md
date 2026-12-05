@@ -7,10 +7,12 @@ ingles: "Linear regression"
 tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Francis Galton", "Karl Pearson"]
 obras: ["Natural Inheritance (1889)"]
 relacionados: ["correlacion-no-implica-causalidad", "puntaje-z", "promedio-y-mediana"]
 sinonimos: ["regresion lineal", "recta de regresion", "modelo lineal", "minimos cuadrados"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Regresión lineal

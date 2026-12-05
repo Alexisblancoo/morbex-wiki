@@ -7,10 +7,12 @@ ingles: "Monetary policy"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["John Maynard Keynes", "Milton Friedman", "John Taylor"]
 obras: ["The General Theory of Employment, Interest and Money (1936)", "The Role of Monetary Policy (1968)"]
 relacionados: ["inflacion", "teoria-cuantitativa-del-dinero", "politica-fiscal", "curva-de-phillips"]
 sinonimos: ["banco central", "tasa de interes", "liquidez monetaria", "encaje legal"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Política monetaria

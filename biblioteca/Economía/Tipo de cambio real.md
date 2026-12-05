@@ -7,10 +7,12 @@ ingles: "Real exchange rate"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Gustav Cassel", "Béla Balassa", "Paul Samuelson"]
 obras: ["Money and Foreign Exchange After 1914 (1922)", "The Purchasing-Power Parity Doctrine: A Reappraisal (1964)"]
 relacionados: ["balanza-de-pagos", "inflacion", "ventaja-comparativa", "politica-monetaria"]
 sinonimos: ["tcr", "paridad de poder adquisitivo", "competitividad cambiaria", "apreciacion real"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Tipo de cambio real

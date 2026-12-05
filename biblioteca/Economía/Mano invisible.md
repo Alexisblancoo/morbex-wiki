@@ -7,10 +7,12 @@ ingles: "Invisible hand"
 tipo: concepto
 area: "Economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Adam Smith"]
 obras: ["The Theory of Moral Sentiments (1759)", "An Inquiry into the Nature and Causes of the Wealth of Nations (1776)"]
 relacionados: ["oferta-y-demanda", "competencia-perfecta-y-monopolio", "externalidades", "informacion-asimetrica"]
 sinonimos: ["autorregulacion del mercado", "coordinacion de mercado", "adam smith mano invisible"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Mano invisible

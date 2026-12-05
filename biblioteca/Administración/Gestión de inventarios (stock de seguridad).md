@@ -7,10 +7,12 @@ ingles: "Inventory management (safety stock)"
 tipo: concepto
 area: "Administración"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["cadena-de-valor", "indicadores-clave-kpi", "costo-de-oportunidad"]
 sinonimos: ["stock de seguridad", "inventario de reserva", "control de inventarios", "punto de reorden"]
+fuentes: []
 tags: [biblioteca, administracion]
 ---
 # Gestión de inventarios (stock de seguridad)

@@ -7,10 +7,12 @@ ingles: "Price elasticity of demand"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Alfred Marshall"]
 obras: ["Principles of Economics (1890)"]
 relacionados: ["oferta-y-demanda", "teoria-del-consumidor", "competencia-perfecta-y-monopolio"]
 sinonimos: ["elasticidad de la demanda", "sensibilidad al precio", "demanda elastica", "demanda inelastica"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Elasticidad precio de la demanda

@@ -7,10 +7,12 @@ ingles: "VAT input and output tax"
 tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["estado-de-resultados", "flujo-de-caja", "conciliacion-bancaria"]
 sinonimos: ["iva", "debito fiscal", "credito fiscal", "impuesto al valor agregado"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Crédito y débito fiscal del IVA

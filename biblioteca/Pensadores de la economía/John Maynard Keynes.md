@@ -7,10 +7,12 @@ ingles: "John Maynard Keynes"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["The Economic Consequences of the Peace (1919)", "A Treatise on Money (1930)", "The General Theory of Employment, Interest and Money (1936)"]
 relacionados: ["friedrich-hayek", "milton-friedman", "demanda-agregada", "politica-fiscal"]
 sinonimos: ["keynes", "john maynard keynes", "keynesianismo", "demanda agregada", "politica fiscal"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # John Maynard Keynes

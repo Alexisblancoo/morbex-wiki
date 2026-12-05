@@ -7,10 +7,12 @@ ingles: "SWOT analysis"
 tipo: concepto
 area: "Administración"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["cinco-fuerzas-de-porter", "cadena-de-valor", "posicionamiento"]
 sinonimos: ["foda", "dafo", "swot", "matriz foda", "diagnostico estrategico"]
+fuentes: []
 tags: [biblioteca, administracion]
 ---
 # Análisis FODA

@@ -7,10 +7,12 @@ ingles: "Working capital"
 tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["flujo-de-caja", "activo-pasivo-patrimonio", "punto-de-equilibrio"]
 sinonimos: ["capital de trabajo neto", "fondo de maniobra", "capital circulante"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Capital de trabajo

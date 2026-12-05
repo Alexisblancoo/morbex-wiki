@@ -7,10 +7,12 @@ ingles: "Fiscal policy"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["John Maynard Keynes", "Richard Musgrave"]
 obras: ["The General Theory of Employment, Interest and Money (1936)", "The Theory of Public Finance (1959)"]
 relacionados: ["pib", "politica-monetaria", "balanza-de-pagos", "inflacion"]
 sinonimos: ["gasto publico", "deficit fiscal", "impuestos y presupuesto", "finanzas publicas"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Política fiscal

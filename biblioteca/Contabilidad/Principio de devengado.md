@@ -7,10 +7,12 @@ ingles: "Accrual basis"
 tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["flujo-de-caja", "estado-de-resultados", "costo-de-ventas"]
 sinonimos: ["devengado", "base acumulativa", "principio de acumulacion"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Principio de devengado

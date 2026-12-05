@@ -7,10 +7,12 @@ ingles: "Survivorship bias"
 tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Abraham Wald"]
 obras: []
 relacionados: ["correlacion-no-implica-causalidad", "promedio-y-mediana", "ley-de-los-grandes-numeros"]
 sinonimos: ["sesgo de supervivencia", "sesgo del superviviente", "supervivientes"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Sesgo de supervivencia

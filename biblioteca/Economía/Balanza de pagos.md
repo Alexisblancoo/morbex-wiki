@@ -7,10 +7,12 @@ ingles: "Balance of payments"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["David Hume", "James Meade"]
 obras: ["Political Discourses (1752)", "The Balance of Payments (1951)"]
 relacionados: ["tipo-de-cambio-real", "ventaja-comparativa", "politica-fiscal", "politica-monetaria"]
 sinonimos: ["cuenta corriente", "balanza comercial", "reservas internacionales", "cuentas externas"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Balanza de pagos

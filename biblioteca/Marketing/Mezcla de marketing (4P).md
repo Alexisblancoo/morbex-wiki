@@ -7,10 +7,12 @@ ingles: "Marketing mix (4Ps)"
 tipo: concepto
 area: "Marketing"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["E. Jerome McCarthy"]
 obras: ["Basic Marketing: A Managerial Approach (1960)"]
 relacionados: ["segmentacion-de-mercado", "propuesta-de-valor", "posicionamiento", "estrategias-de-precio"]
 sinonimos: ["marketing mix", "cuatro p", "4p", "mezcla comercial"]
+fuentes: []
 tags: [biblioteca, marketing]
 ---
 # Mezcla de marketing (4P)

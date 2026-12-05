@@ -7,10 +7,12 @@ ingles: "Paul Samuelson"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["Foundations of Economic Analysis (1947)", "Economics: An Introductory Analysis (1948)"]
 relacionados: ["alfred-marshall", "john-maynard-keynes", "bienes-publicos", "preferencia-revelada"]
 sinonimos: ["samuelson", "paul samuelson", "sintesis neoclasica", "preferencia revelada", "bienes publicos"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Paul Samuelson
@@ -32,4 +34,4 @@ Ayuda a contrastar lo que los clientes declaran en encuestas informales con lo q
 - Obra: Economics: An Introductory Analysis (1948)
 
 ## Relacionados
-[[Alfred Marshall]] · [[John Maynard Keynes]] · bienes-publicos · preferencia-revelada
+[[Alfred Marshall]] · [[John Maynard Keynes]] · [[Bienes públicos]] · preferencia-revelada

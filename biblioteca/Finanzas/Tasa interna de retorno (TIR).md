@@ -7,10 +7,12 @@ ingles: "Internal rate of return (IRR)"
 tipo: concepto
 area: "Finanzas"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Irving Fisher", "John Maynard Keynes"]
 obras: ["The Theory of Interest (1930)", "The General Theory of Employment, Interest and Money (1936)"]
 relacionados: ["valor-actual-neto", "valor-del-dinero-en-el-tiempo", "costo-de-capital"]
 sinonimos: ["tir", "irr", "tasa de retorno", "rentabilidad interna"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Tasa interna de retorno (TIR)

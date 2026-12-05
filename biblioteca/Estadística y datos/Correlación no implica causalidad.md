@@ -7,10 +7,12 @@ ingles: "Correlation does not imply causation"
 tipo: concepto
 area: "Estadística y datos"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["regresion-lineal", "sesgo-de-supervivencia", "promedio-y-mediana"]
 sinonimos: ["correlacion no implica causalidad", "correlacion y causalidad", "causalidad", "correlacion espuria"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Correlación no implica causalidad

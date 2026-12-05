@@ -7,10 +7,12 @@ ingles: "Z-score"
 tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["desviacion-estandar", "percentiles", "regresion-lineal"]
 sinonimos: ["puntaje z", "puntuacion z", "z score", "puntaje tipico", "estandarizacion"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Puntaje z

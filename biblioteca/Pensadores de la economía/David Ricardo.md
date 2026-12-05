@@ -7,10 +7,12 @@ ingles: "David Ricardo"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["An Essay on the Influence of a Low Price of Corn on the Profits of Stock (1815)", "On the Principles of Political Economy and Taxation (1817)"]
 relacionados: ["adam-smith", "ventaja-comparativa", "libre-comercio", "rendimientos-decrecientes"]
 sinonimos: ["ricardo", "david ricardo", "ventaja comparativa", "comercio internacional", "renta diferencial"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # David Ricardo
@@ -32,4 +34,4 @@ Sirve para evaluar qué actividades generan mayor retorno relativo por cada hora
 - Obra: On the Principles of Political Economy and Taxation (1817)
 
 ## Relacionados
-[[Adam Smith]] · [[Ventaja comparativa]] · libre-comercio · rendimientos-decrecientes
+[[Adam Smith]] · [[Ventaja comparativa]] · libre-comercio · [[Rendimientos decrecientes]]

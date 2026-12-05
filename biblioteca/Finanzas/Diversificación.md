@@ -7,10 +7,12 @@ ingles: "Diversification"
 tipo: concepto
 area: "Finanzas"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Harry Markowitz"]
 obras: ["Portfolio Selection (1952)", "Portfolio Selection: Efficient Diversification of Investments (1959)"]
 relacionados: ["riesgo-y-rendimiento", "modelo-capm", "descalce-de-monedas"]
 sinonimos: ["diversificar cartera", "reparto del riesgo", "cartera diversificada"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Diversificación

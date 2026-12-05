@@ -7,10 +7,12 @@ ingles: "Daniel Kahneman"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["Judgment under Uncertainty: Heuristics and Biases (1974)", "Prospect Theory: An Analysis of Decision under Risk (1979)", "Thinking, Fast and Slow (2011)"]
 relacionados: ["economia-conductual", "aversion-a-la-perdida", "sesgo-de-anclaje", "paul-samuelson"]
 sinonimos: ["kahneman", "daniel kahneman", "economia conductual", "teoria de las perspectivas", "sesgos cognitivos"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Daniel Kahneman
@@ -33,4 +35,4 @@ Ayuda a reconocer sesgos propios al fijar precios, negociar con proveedores o re
 - Obra: Thinking, Fast and Slow (2011)
 
 ## Relacionados
-[[Economía conductual]] · aversion-a-la-perdida · sesgo-de-anclaje · [[Paul Samuelson]]
+[[Economía conductual]] · [[Aversión a la pérdida]] · sesgo-de-anclaje · [[Paul Samuelson]]

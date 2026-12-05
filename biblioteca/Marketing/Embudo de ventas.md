@@ -7,10 +7,12 @@ ingles: "Sales funnel"
 tipo: concepto
 area: "Marketing"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "indicadores-clave-kpi", "segmentacion-de-mercado"]
 sinonimos: ["funnel de ventas", "embudo comercial", "pipeline de ventas", "proceso de conversion"]
+fuentes: []
 tags: [biblioteca, marketing]
 ---
 # Embudo de ventas

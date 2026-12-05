@@ -7,10 +7,12 @@ ingles: "Customer acquisition cost and lifetime value (CAC and LTV)"
 tipo: concepto
 area: "Marketing"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["embudo-de-ventas", "indicadores-clave-kpi", "segmentacion-de-mercado"]
 sinonimos: ["cac", "ltv", "clv", "costo de adquisicion", "valor de vida del cliente"]
+fuentes: []
 tags: [biblioteca, marketing]
 ---
 # Costo de adquisición y valor de vida del cliente (CAC y LTV)

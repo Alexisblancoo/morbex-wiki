@@ -7,10 +7,12 @@ ingles: "Depreciation"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["balance-general", "estado-de-resultados", "costo-de-ventas"]
 sinonimos: ["depreciacion de activos", "depreciacion acumulada", "desgaste de activos fijos"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Depreciación

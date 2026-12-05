@@ -7,10 +7,12 @@ ingles: "Quantity theory of money"
 tipo: teoria
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Irving Fisher", "Milton Friedman"]
 obras: ["The Purchasing Power of Money (1911)", "Studies in the Quantity Theory of Money (1956)"]
 relacionados: ["inflacion", "politica-monetaria", "pib", "expectativas-racionales"]
 sinonimos: ["ecuacion de intercambio", "monetarismo", "cantidad de dinero e inflacion", "teoria monetaria clasica"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Teoría cuantitativa del dinero

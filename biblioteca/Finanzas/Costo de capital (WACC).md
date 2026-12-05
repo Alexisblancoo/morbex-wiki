@@ -7,10 +7,12 @@ ingles: "Weighted average cost of capital (WACC)"
 tipo: concepto
 area: "Finanzas"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Franco Modigliani", "Merton H. Miller"]
 obras: ["The Cost of Capital, Corporation Finance and the Theory of Investment (1958)"]
 relacionados: ["valor-actual-neto", "tasa-interna-de-retorno", "apalancamiento-financiero", "modelo-capm"]
 sinonimos: ["wacc", "costo promedio ponderado de capital", "cpcc", "coste de capital"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Costo de capital (WACC)

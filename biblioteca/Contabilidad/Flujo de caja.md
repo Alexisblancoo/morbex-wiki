@@ -7,10 +7,12 @@ ingles: "Cash flow"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["estado-de-resultados", "capital-de-trabajo", "principio-de-devengado", "conciliacion-bancaria"]
 sinonimos: ["flujo de efectivo", "cash flow", "estado de flujos de efectivo"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Flujo de caja

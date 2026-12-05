@@ -7,10 +7,12 @@ ingles: "Gross margin"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["costo-de-ventas", "punto-de-equilibrio", "estado-de-resultados"]
 sinonimos: ["margen bruto de utilidad", "utilidad bruta", "margen comercial"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Margen bruto

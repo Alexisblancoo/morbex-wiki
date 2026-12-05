@@ -7,10 +7,12 @@ ingles: "Asymmetric information"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["George Akerlof", "Michael Spence", "Joseph Stiglitz"]
 obras: ["The Market for Lemons: Quality Uncertainty and the Market Mechanism (1970)", "Job Market Signaling (1973)"]
 relacionados: ["riesgo-moral", "mano-invisible", "competencia-perfecta-y-monopolio", "externalidades"]
 sinonimos: ["asimetria de informacion", "seleccion adversa", "mercado de limones", "senalizacion"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Información asimétrica

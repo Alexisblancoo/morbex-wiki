@@ -7,10 +7,12 @@ ingles: "Key performance indicators (KPI)"
 tipo: concepto
 area: "Administración"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["costo-de-adquisicion-y-valor-de-vida-del-cliente-cac-y-ltv", "embudo-de-ventas", "gestion-de-inventarios-stock-de-seguridad"]
 sinonimos: ["kpi", "indicadores de gestion", "metricas clave", "indicadores de rendimiento"]
+fuentes: []
 tags: [biblioteca, administracion]
 ---
 # Indicadores clave (KPI)

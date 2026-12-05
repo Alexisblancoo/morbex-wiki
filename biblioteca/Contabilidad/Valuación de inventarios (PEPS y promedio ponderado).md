@@ -7,10 +7,12 @@ ingles: "Inventory valuation (FIFO and weighted average)"
 tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["costo-de-ventas", "margen-bruto", "balance-general"]
 sinonimos: ["peps", "promedio ponderado", "metodos de valuacion de inventarios", "valoracion de inventarios"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Valuación de inventarios (PEPS y promedio ponderado)

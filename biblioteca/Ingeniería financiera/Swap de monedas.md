@@ -7,10 +7,12 @@ ingles: "Currency swap"
 tipo: concepto
 area: "Ingeniería financiera"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["cobertura-cambiaria", "descalce-de-monedas", "contrato-forward"]
 sinonimos: ["permuta de divisas", "cross currency swap", "intercambio de monedas"]
+fuentes: []
 tags: [biblioteca, ingenieria-financiera]
 ---
 # Swap de monedas

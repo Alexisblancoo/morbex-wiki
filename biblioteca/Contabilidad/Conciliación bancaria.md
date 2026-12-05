@@ -7,10 +7,12 @@ ingles: "Bank reconciliation"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["flujo-de-caja", "balance-general", "credito-debito-fiscal-iva"]
 sinonimos: ["conciliacion bancaria", "reconciliacion bancaria", "conciliacion de banco"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Conciliación bancaria

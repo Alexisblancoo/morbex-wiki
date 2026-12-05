@@ -7,10 +7,12 @@ ingles: "Financial options"
 tipo: concepto
 area: "Ingeniería financiera"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: ["Fischer Black", "Myron Scholes", "Robert C. Merton"]
 obras: ["The Pricing of Options and Corporate Liabilities (1973)", "Theory of Rational Option Pricing (1973)"]
 relacionados: ["cobertura-cambiaria", "contrato-forward", "riesgo-y-rendimiento"]
 sinonimos: ["opcion call", "opcion put", "opciones de divisas", "prima de opcion"]
+fuentes: []
 tags: [biblioteca, ingenieria-financiera]
 ---
 # Opciones financieras

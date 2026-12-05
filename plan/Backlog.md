@@ -101,3 +101,12 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [ ] Lint semanal del vault (huérfanas, datos viejos) · HM · semanal
 - [ ] Revisar el log y el backlog cada lunes · TÚ + CC · semanal
 - [ ] Un debate por cada decisión importante · CC vs CX
+
+## Biblioteca y método (2026-12-05, debate 006)
+- [x] `morbex lint` del vault (enlaces rotos, huérfanas, frontmatter) · CC
+- [x] Biblioteca lote 2 (265 fichas, 12 áreas) verificada por Codex · CC + AG + OC + CX
+- [x] Caso base `/historia` e `/incoterms` · CC
+- [ ] Auditoría de las 16 fichas de Bolivia contra fuentes primarias (SIN, BCB, ASFI, Aduana) y pasarlas de borrador a activo · CC + CX
+- [ ] Lote 3 de la biblioteca: finanzas corporativas avanzadas, derecho comercial boliviano, logística, más pensadores · AG + OC + CX
+- [ ] Diario cambiario privado (registro de pagos y decisiones, con exportación y borrado) · CC
+- [ ] Más adelante: qmd (búsqueda local), Canvas por área, FIBO como vocabulario · CC

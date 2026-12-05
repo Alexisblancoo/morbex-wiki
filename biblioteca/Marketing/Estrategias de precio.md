@@ -7,10 +7,12 @@ ingles: "Pricing strategies"
 tipo: concepto
 area: "Marketing"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["mezcla-de-marketing-4p", "propuesta-de-valor", "posicionamiento", "cinco-fuerzas-de-porter"]
 sinonimos: ["fijacion de precios", "pricing", "politica de precios", "tarificacion"]
+fuentes: []
 tags: [biblioteca, marketing]
 ---
 # Estrategias de precio

@@ -7,10 +7,12 @@ ingles: "Standard deviation"
 tipo: concepto
 area: "Estadística y datos"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Karl Pearson"]
 obras: []
 relacionados: ["promedio-y-mediana", "puntaje-z", "percentiles", "ley-de-los-grandes-numeros"]
 sinonimos: ["desviacion estandar", "desvio estandar", "dispersion", "sigma"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Desviación estándar

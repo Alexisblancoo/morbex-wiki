@@ -7,10 +7,12 @@ ingles: "Weighted median"
 tipo: concepto
 area: "Estadística y datos"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["promedio-y-mediana", "percentiles", "desviacion-estandar"]
 sinonimos: ["mediana ponderada", "mediana con pesos", "percentil ponderado"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Mediana ponderada

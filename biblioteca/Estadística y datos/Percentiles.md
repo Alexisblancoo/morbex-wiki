@@ -7,10 +7,12 @@ ingles: "Percentiles"
 tipo: concepto
 area: "Estadística y datos"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["promedio-y-mediana", "mediana-ponderada", "puntaje-z", "desviacion-estandar"]
 sinonimos: ["percentil", "percentiles", "cuantiles", "cuartiles"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Percentiles

@@ -7,10 +7,12 @@ ingles: "Porter's five forces"
 tipo: teoria
 area: "Administración"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Michael E. Porter"]
 obras: ["Competitive Strategy: Techniques for Analyzing Industries and Competitors (1980)"]
 relacionados: ["analisis-foda", "cadena-de-valor", "estrategias-de-precio"]
 sinonimos: ["5 fuerzas de porter", "analisis sectorial", "fuerzas competitivas", "modelo de porter"]
+fuentes: []
 tags: [biblioteca, administracion]
 ---
 # Cinco fuerzas de Porter

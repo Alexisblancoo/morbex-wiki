@@ -7,10 +7,12 @@ ingles: "Currency mismatch"
 tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Morris Goldstein", "Philip Turner"]
 obras: ["Controlling Currency Mismatches in Emerging Markets (2004)"]
 relacionados: ["cobertura-cambiaria", "swap-de-monedas", "contrato-forward", "apalancamiento-financiero"]
 sinonimos: ["descalce cambiario", "riesgo de balance cambiario", "asimetria monetaria"]
+fuentes: []
 tags: [biblioteca, ingenieria-financiera]
 ---
 # Descalce de monedas

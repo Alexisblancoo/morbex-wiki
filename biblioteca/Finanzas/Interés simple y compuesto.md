@@ -7,10 +7,12 @@ ingles: "Simple and compound interest"
 tipo: concepto
 area: "Finanzas"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["valor-del-dinero-en-el-tiempo", "apalancamiento-financiero", "costo-de-capital"]
 sinonimos: ["interes simple", "interes compuesto", "capitalizacion de intereses", "anatocismo"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Interés simple y compuesto

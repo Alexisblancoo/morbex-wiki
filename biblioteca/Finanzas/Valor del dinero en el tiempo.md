@@ -7,10 +7,12 @@ ingles: "Time value of money"
 tipo: concepto
 area: "Finanzas"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Irving Fisher"]
 obras: ["The Theory of Interest (1930)"]
 relacionados: ["interes-simple-y-compuesto", "valor-actual-neto", "tasa-interna-de-retorno", "costo-de-capital"]
 sinonimos: ["valor temporal del dinero", "preferencia temporal", "descuento de flujos"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Valor del dinero en el tiempo

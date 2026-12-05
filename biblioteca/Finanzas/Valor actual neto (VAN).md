@@ -7,10 +7,12 @@ ingles: "Net present value (NPV)"
 tipo: concepto
 area: "Finanzas"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Irving Fisher", "Joel Dean"]
 obras: ["The Rate of Interest (1907)", "Capital Budgeting (1951)"]
 relacionados: ["valor-del-dinero-en-el-tiempo", "tasa-interna-de-retorno", "costo-de-capital"]
 sinonimos: ["van", "vna", "npv", "valor presente neto"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Valor actual neto (VAN)

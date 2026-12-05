@@ -7,10 +7,12 @@ ingles: "Mean and median"
 tipo: concepto
 area: "Estadística y datos"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["mediana-ponderada", "desviacion-estandar", "percentiles", "sesgo-de-supervivencia"]
 sinonimos: ["promedio", "media", "media aritmetica", "mediana", "tendencia central"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Promedio y mediana

@@ -7,10 +7,12 @@ ingles: "Rational expectations"
 tipo: teoria
 area: "Economía"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: ["John Muth", "Robert Lucas", "Thomas Sargent"]
 obras: ["Rational Expectations and the Theory of Price Movements (1961)", "Expectations and the Neutrality of Money (1972)"]
 relacionados: ["curva-de-phillips", "politica-monetaria", "inflacion", "economia-conductual"]
 sinonimos: ["critica de lucas", "expectativas economicas", "hipotesis de expectativas racionales", "nueva macroeconomia clasica"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Expectativas racionales

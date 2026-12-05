@@ -7,10 +7,12 @@ ingles: "Marginal utility"
 tipo: concepto
 area: "Economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["William Stanley Jevons", "Carl Menger", "Léon Walras"]
 obras: ["The Theory of Political Economy (1871)", "Grundsätze der Volkswirtschaftslehre (1871)", "Éléments d'économie politique pure (1874)"]
 relacionados: ["teoria-del-consumidor", "elasticidad-precio-de-la-demanda", "oferta-y-demanda", "costo-de-oportunidad"]
 sinonimos: ["utilidad marginal decreciente", "satisfaccion adicional", "valor marginal", "marginalismo"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Utilidad marginal

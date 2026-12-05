@@ -7,10 +7,12 @@ ingles: "Opportunity cost"
 tipo: concepto
 area: "Economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Friedrich von Wieser"]
 obras: ["Theorie der gesellschaftlichen Wirtschaft (1914)"]
 relacionados: ["ventaja-comparativa", "teoria-del-consumidor", "utilidad-marginal"]
 sinonimos: ["coste de oportunidad", "costo alternativo", "costo implicito", "costo economico"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Costo de oportunidad

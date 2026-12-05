@@ -7,10 +7,12 @@ ingles: "Cost of goods sold"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["margen-bruto", "valuacion-de-inventarios", "estado-de-resultados"]
 sinonimos: ["costo de mercaderia vendida", "costo de lo vendido", "cmv"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Costo de ventas

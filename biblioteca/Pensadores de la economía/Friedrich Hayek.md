@@ -7,10 +7,12 @@ ingles: "Friedrich Hayek"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["Prices and Production (1931)", "The Road to Serfdom (1944)", "The Constitution of Liberty (1960)"]
 relacionados: ["john-maynard-keynes", "sistema-de-precios", "ciclo-economico", "adam-smith"]
 sinonimos: ["hayek", "friedrich hayek", "escuela austriaca", "orden espontaneo", "sistema de precios"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Friedrich Hayek
@@ -33,4 +35,4 @@ Invita a leer los movimientos de precios, márgenes y plazos de entrega como se�
 - Obra: The Constitution of Liberty (1960)
 
 ## Relacionados
-[[John Maynard Keynes]] · sistema-de-precios · ciclo-economico · [[Adam Smith]]
+[[John Maynard Keynes]] · sistema-de-precios · [[Ciclo económico]] · [[Adam Smith]]

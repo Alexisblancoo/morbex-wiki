@@ -7,10 +7,12 @@ ingles: "Balance sheet"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["activo-pasivo-patrimonio", "estado-de-resultados", "flujo-de-caja", "conciliacion-bancaria"]
 sinonimos: ["balance", "estado de situacion patrimonial", "balance de situacion"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Balance general

@@ -7,10 +7,12 @@ ingles: "Forward contract"
 tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["cobertura-cambiaria", "opciones-financieras", "swap-de-monedas", "descalce-de-monedas"]
 sinonimos: ["forward de divisas", "contrato a plazo", "operacion a termino"]
+fuentes: []
 tags: [biblioteca, ingenieria-financiera]
 ---
 # Contrato forward

@@ -7,10 +7,12 @@ ingles: "Adam Smith"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["The Theory of Moral Sentiments (1759)", "An Inquiry into the Nature and Causes of the Wealth of Nations (1776)"]
 relacionados: ["david-ricardo", "division-del-trabajo", "libre-comercio", "mano-invisible"]
 sinonimos: ["smith", "adam smith", "riqueza de las naciones", "mano invisible", "economia clasica"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Adam Smith

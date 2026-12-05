@@ -7,10 +7,12 @@ ingles: "Moral hazard"
 tipo: concepto
 area: "Economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Kenneth Arrow", "Mark Pauly", "Bengt Holmström"]
 obras: ["Uncertainty and the Welfare Economics of Medical Care (1963)", "Moral Hazard and Observability (1979)"]
 relacionados: ["informacion-asimetrica", "externalidades", "economia-conductual"]
 sinonimos: ["peligro moral", "problema principal agente", "incentivos perversos", "moral hazard"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Riesgo moral

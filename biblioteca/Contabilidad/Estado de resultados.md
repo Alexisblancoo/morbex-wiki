@@ -7,10 +7,12 @@ ingles: "Income statement"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["margen-bruto", "costo-de-ventas", "balance-general", "flujo-de-caja"]
 sinonimos: ["estado de ganancias y perdidas", "estado de resultados", "p y g"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Estado de resultados

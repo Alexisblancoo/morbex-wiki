@@ -7,10 +7,12 @@ ingles: "Break-even point"
 tipo: concepto
 area: "Contabilidad"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["margen-bruto", "costo-de-ventas", "capital-de-trabajo"]
 sinonimos: ["equilibrio", "break even", "punto de equilibrio economico"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Punto de equilibrio

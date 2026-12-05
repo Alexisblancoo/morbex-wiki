@@ -7,10 +7,12 @@ ingles: "Double-entry bookkeeping"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Luca Pacioli"]
 obras: ["Summa de arithmetica, geometria, proportioni et proportionalita (1494)"]
 relacionados: ["activo-pasivo-patrimonio", "balance-general", "estado-de-resultados"]
 sinonimos: ["doble partida", "partida doble contable", "metodo de la partida doble"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Partida doble

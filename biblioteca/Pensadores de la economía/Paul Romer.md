@@ -7,10 +7,12 @@ ingles: "Paul Romer"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["Increasing Returns and Long-Run Growth (1986)", "Endogenous Technological Change (1990)", "The Origins of Endogenous Growth (1994)"]
 relacionados: ["joseph-schumpeter", "crecimiento-endogeno", "capital-humano", "innovacion"]
 sinonimos: ["romer", "paul romer", "crecimiento endogeno", "economia del conocimiento", "ideas no rivales"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Paul Romer

@@ -7,10 +7,12 @@ ingles: "Phillips curve"
 tipo: teoria
 area: "Economía"
 nivel: avanzado
+verificado: "Codex, 2026-12-05"
 autores: ["A. W. Phillips", "Paul Samuelson", "Robert Solow", "Edmund Phelps", "Milton Friedman"]
 obras: ["The Relation between Unemployment and the Rate of Change of Money Wage Rates in the United Kingdom, 1861–1957 (1958)", "The Role of Monetary Policy (1968)"]
 relacionados: ["inflacion", "politica-monetaria", "expectativas-racionales", "pib"]
 sinonimos: ["inflacion y desempleo", "tasa natural de desempleo", "estanflacion", "phillips"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # Curva de Phillips

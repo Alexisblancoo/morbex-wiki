@@ -7,10 +7,12 @@ ingles: "Assets, liabilities and equity"
 tipo: concepto
 area: "Contabilidad"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["balance-general", "partida-doble", "capital-de-trabajo"]
 sinonimos: ["activo pasivo y capital", "ecuacion patrimonial", "activo pasivo patrimonio neto"]
+fuentes: []
 tags: [biblioteca, contabilidad]
 ---
 # Activo, pasivo y patrimonio

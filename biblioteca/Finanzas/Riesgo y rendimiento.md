@@ -7,10 +7,12 @@ ingles: "Risk and return"
 tipo: concepto
 area: "Finanzas"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Frank H. Knight", "Harry Markowitz"]
 obras: ["Risk, Uncertainty and Profit (1921)", "Portfolio Selection (1952)"]
 relacionados: ["diversificacion", "modelo-capm", "costo-de-capital"]
 sinonimos: ["relacion riesgo retorno", "prima de riesgo", "riesgo y rentabilidad"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Riesgo y rendimiento

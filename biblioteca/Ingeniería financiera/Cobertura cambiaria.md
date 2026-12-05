@@ -7,10 +7,12 @@ ingles: "Currency hedging"
 tipo: concepto
 area: "Ingeniería financiera"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: []
 relacionados: ["contrato-forward", "opciones-financieras", "swap-de-monedas", "descalce-de-monedas"]
 sinonimos: ["hedging cambiario", "proteccion cambiaria", "seguro de cambio"]
+fuentes: []
 tags: [biblioteca, ingenieria-financiera]
 ---
 # Cobertura cambiaria

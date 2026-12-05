@@ -7,10 +7,12 @@ ingles: "Alfred Marshall"
 tipo: pensador
 area: "Pensadores de la economía"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: []
 obras: ["Principles of Economics (1890)", "Industry and Trade (1919)", "Money, Credit and Commerce (1923)"]
 relacionados: ["oferta-y-demanda", "elasticidad-precio", "excedente-del-consumidor", "adam-smith"]
 sinonimos: ["marshall", "alfred marshall", "oferta y demanda", "elasticidad", "economia neoclasica"]
+fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]
 ---
 # Alfred Marshall

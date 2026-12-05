@@ -7,10 +7,12 @@ ingles: "Financial leverage"
 tipo: concepto
 area: "Finanzas"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Franco Modigliani", "Merton H. Miller"]
 obras: ["The Cost of Capital, Corporation Finance and the Theory of Investment (1958)"]
 relacionados: ["costo-de-capital", "riesgo-y-rendimiento", "interes-simple-y-compuesto", "descalce-de-monedas"]
 sinonimos: ["endeudamiento empresarial", "efecto palanca", "leverage financiero"]
+fuentes: []
 tags: [biblioteca, finanzas]
 ---
 # Apalancamiento financiero

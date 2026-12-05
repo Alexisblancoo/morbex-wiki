@@ -7,10 +7,12 @@ ingles: "Law of large numbers"
 tipo: teoria
 area: "Estadística y datos"
 nivel: intermedio
+verificado: "Codex, 2026-12-05"
 autores: ["Jakob Bernoulli"]
 obras: ["Ars Conjectandi (1713)"]
 relacionados: ["promedio-y-mediana", "desviacion-estandar", "sesgo-de-supervivencia", "percentiles"]
 sinonimos: ["ley de los grandes numeros", "ley de grandes numeros", "promedio a largo plazo"]
+fuentes: []
 tags: [biblioteca, estadistica-y-datos]
 ---
 # Ley de los grandes números

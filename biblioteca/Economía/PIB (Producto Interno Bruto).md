@@ -7,10 +7,12 @@ ingles: "Gross Domestic Product (GDP)"
 tipo: concepto
 area: "Economía"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Simon Kuznets"]
 obras: ["National Income, 1929–1932 (1934)"]
 relacionados: ["inflacion", "politica-fiscal", "politica-monetaria", "crecimiento-endogeno"]
 sinonimos: ["producto interno bruto", "pbi", "producto interior bruto", "crecimiento economico"]
+fuentes: []
 tags: [biblioteca, economia]
 ---
 # PIB (Producto Interno Bruto)

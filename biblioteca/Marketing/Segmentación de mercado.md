@@ -7,10 +7,12 @@ ingles: "Market segmentation"
 tipo: concepto
 area: "Marketing"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Wendell R. Smith"]
 obras: ["Product Differentiation and Market Segmentation as Alternative Marketing Strategies (1956)"]
 relacionados: ["posicionamiento", "propuesta-de-valor", "mezcla-de-marketing-4p"]
 sinonimos: ["segmentacion", "nichos de mercado", "publico objetivo", "target"]
+fuentes: []
 tags: [biblioteca, marketing]
 ---
 # Segmentación de mercado

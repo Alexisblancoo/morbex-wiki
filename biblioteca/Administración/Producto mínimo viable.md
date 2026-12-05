@@ -7,10 +7,12 @@ ingles: "Minimum viable product (MVP)"
 tipo: concepto
 area: "Administración"
 nivel: básico
+verificado: "Codex, 2026-12-05"
 autores: ["Frank Robinson", "Eric Ries"]
 obras: ["The Lean Startup (2011)"]
 relacionados: ["propuesta-de-valor", "segmentacion-de-mercado", "indicadores-clave-kpi"]
 sinonimos: ["mvp", "pmv", "prototipo funcional", "lean startup"]
+fuentes: []
 tags: [biblioteca, administracion]
 ---
 # Producto mínimo viable
