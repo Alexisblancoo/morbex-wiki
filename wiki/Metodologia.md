@@ -6,12 +6,13 @@ tags: [metodologia, transparencia]
 ---
 # Metodología de MORBEX (v2026.12.04)
 
-> Cada número del reporte sale de este procedimiento. Código: `code/src/morbex/`. Versión de reglas: `2026.12.04-1` (va en cada manifiesto de auditoría).
+> Cada número del reporte sale de este procedimiento. Código: `code/src/morbex/`. Versión de reglas: `2026.12.05-1` (va en cada manifiesto de auditoría).
 
 ## 1. Dólar oficial (TCO)
 - **Fuente:** CSV público del Banco Central de Bolivia, con la serie desde el 26-jun-2026 (`fuentes/bcb.py`).
 - **Qué es:** según la RD 142/2026, la **mediana ponderada por monto** de las compras de USD de los bancos a sus clientes (sin operaciones entre bancos), publicada cada día hábil a las 23:30 ([[Bolivia - contexto cambiario]]). MORBEX **no lo recalcula**: usa el valor publicado. Rige en la fecha de **vigencia** (si cae en fin de semana, cubre varios días).
 - **TCO por banco:** el que el BCB reporta para cada banco. **Es una referencia observada de sus compras de USD, no una cotización a la que un cliente pueda comprar.** Solo se muestran los bancos con ≥ 5 operaciones y ≥ USD 10.000 ese día.
+- **Verificación independiente (`verificacion.py`):** MORBEX recalcula el TCO cada día con todas las operaciones del CSV: **promedio ponderado** por monto hasta el corte del 24-sep-2026 (RD 88/2026) y **mediana ponderada** desde el 25-sep (RD 142/2026), redondeando 0,005 hacia arriba como el BCB. Coincidió en los 112 días del régimen. Si un día no coincide, aparece en "Para revisar"; si coincide, el reporte lo dice ("✔ Verificado").
 
 ## 2. Referencia P2P (USDT/BOB)
 - **Fuente:** API pública de CriptoYa: el mejor precio por plataforma para **comprar 1.000 USDT** (`fuentes/p2p.py`).
