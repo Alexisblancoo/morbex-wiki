@@ -55,3 +55,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · [[Kronos - qué nos sirve]]: el modelo no (pronostica), el README sí; README del repo rehecho. [[Mentores literarios - la voz de MORBEX]]: debate Codex + Gemini, corregidas fechas (Céspedes 1997) y derechos (Ley 1322: 50 años).
 - 2026-12-05 · Claude Code · Portada v3: movimiento adaptado de Deskathon, pestañas, preguntas y borde de Hermes, Pacioli en grabado de 5 tonos. [[Referencias - Deskathon y Hermes]].
 - 2026-12-05 · Claude Code · Portada sin corte (pinturas a todo el ancho), Pacioli en grabado de 1 bit nítido, textos explícitos y «Para quién es». Scripts de despliegue en `code/deploy/` y guía [[Servidor Oracle - paso a paso]].
+- 2026-12-05 · Claude Code · Portada: la sección del bot ahora anima el proceso y trae un desglose en 4 pasos con las cuentas reales (`web/desglose.py`, con tests). El servidor Oracle se crea el lunes (fundador).
