@@ -130,3 +130,8 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 ## Servidor 24/7
 - [ ] Cuenta Oracle Cloud y máquina creada (fundador). Guía: [[Servidor Oracle - paso a paso]]
 - [ ] Instalar el bot en el servidor con `deploy/instalar.sh` (Claude)
+
+## Beta privada
+- [x] Invitaciones de un solo uso, alertas por usuario, límites, privacidad de registros (2026-12-05)
+- [ ] Reporte de las 8:07 también para los invitados (cuando el bot esté en el servidor)
+- [ ] Elegir 3 a 5 comerciantes de confianza e invitarlos (fundador)
