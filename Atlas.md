@@ -11,7 +11,7 @@ El mapa para navegar el segundo cerebro. [[index]] es el mapa técnico que leen 
 ## Aprender
 - [[Biblioteca MORBEX]]: 529 fichas en 27 áreas, cada una con su mapa
 - [[Cuarto de estudio]]: qué estudiar, por nivel y por área
-- [[Escuelas de pensamiento económico]] · [[Modelos de trabajo - investigacion]]
+- [[Escuelas de pensamiento económico]] · [[Modelos de trabajo - investigacion]] · [[Kronos - qué nos sirve]] · [[Mentores literarios - la voz de MORBEX]]
 
 ## Diseño
 - [[Espacio de diseño]]: la web de MORBEX, el moodboard con las pinturas y las dos direcciones visuales

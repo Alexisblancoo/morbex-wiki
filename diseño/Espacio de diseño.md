@@ -22,6 +22,11 @@ Aquí se diseña la **web de MORBEX** junto con el fundador, antes de pasarla a 
 > - acompañarla siempre de su lectura («el dinero que sonríe»);
 > - probar la reacción con 3 a 5 comerciantes antes de publicarla.
 
+## Prototipo de portada v2 (2026-12-05): anti-slop
+- Se suma **una respuesta real del bot** como demostración del producto, la **retícula suiza visible** de 12 columnas, los bordes finos sin sombras, la monoespaciada solo para comandos y pasos, y la sección «Cómo sale cada número» en 4 pasos.
+- Reglas: [[Diseño anti-slop - reglas MORBEX]]. Voz: [[Mentores literarios - la voz de MORBEX]].
+![[attachments/diseno/prototipo-portada-v2.jpg|420]]
+
 ## Prototipo de portada v1 (2026-12-05)
 ![[attachments/diseno/prototipo-portada-v1.jpg|420]]
 - Archivo: `code/web/index.html`, generado con `uv run python web/generar.py` a partir de los datos reales del BCB. **Es privado:** no está publicado y lleva `noindex`.

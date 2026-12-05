@@ -18,7 +18,7 @@ tags: [pensamiento, literatura, marca, filosofia]
 | **La máscara:** vivimos actuando un papel que no somos | *Confesiones de una máscara* (1949) | **La marca no usa máscaras:** nada de prometer rentabilidad ni aparentar más de lo que hay. MORBEX muestra sus supuestos y sus límites |
 
 ## Cómo NO usarlo
-- No citar sus textos largos: su obra **sigue protegida por derechos de autor** (en Japón, hasta 70 años después de su muerte). Se puede parafrasear y citar frases cortas con la fuente.
+- No citar sus textos largos. En Bolivia su obra ya es de dominio público (la Ley 1322 da 50 años tras la muerte), pero **en Japón y otros países sigue protegida** (70 años, hasta 2040), y la web puede leerse desde afuera. Se puede parafrasear y citar frases cortas con la fuente. Ver [[Mentores literarios - la voz de MORBEX]].
 - No usar su imagen ni su nombre como emblema de la marca: su figura está asociada a la violencia política.
 - Usarlo como **pensamiento interno del equipo**, no como discurso de venta.
 
