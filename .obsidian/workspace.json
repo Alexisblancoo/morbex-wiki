@@ -11,10 +11,14 @@
             "id": "a0b1c2d3e4f5a6b7",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Vista gráfica"
+              "type": "markdown",
+              "state": {
+                "file": "ideas/Refrigerador de ideas.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Refrigerador de ideas"
             }
           },
           {
@@ -362,6 +366,26 @@
   },
   "active": "a0b1c2d3e4f5a6b7",
   "lastOpenFiles": [
+    "diseño/Obras de dominio público.md",
+    "diseño",
+    "attachments/diseno/creditos.json",
+    "attachments/diseno/paleta-obras-oscuras.png",
+    "attachments/diseno/tramado/dore-lucifer-tramado.png",
+    "attachments/diseno/tramado/retzsch-jaque-mate-tramado.png",
+    "attachments/diseno/tramado/cole-curso-imperio-consumacion-tramado.png",
+    "attachments/diseno/tramado/pacioli-de-barbari-tramado.png",
+    "attachments/diseno/tramado/massys-cambista-tramado.png",
+    "attachments/diseno/tramado/martin-festin-baltasar-tramado.png",
+    "attachments/diseno/obras/reymerswaele-recaudadores.jpg",
+    "attachments/diseno/obras/retzsch-jaque-mate.jpg",
+    "attachments/diseno/obras/pacioli-de-barbari.jpg",
+    "attachments/diseno/tramado",
+    "attachments/diseno/obras",
+    "attachments/diseno",
+    "ideas/Diésel en las calculadoras de MORBEX.md",
+    "raw/2026-12-05 Gemini Neon - problemáticas Santa Cruz.md",
+    "wiki/Santa Cruz - top 10 problemáticas.md",
+    "biblioteca/Inteligencia artificial y datos/Mapa - Inteligencia artificial y datos.md",
     "mercado/Mercado por mes.md",
     "mercado/2026/Mercado 2026-12.md",
     "mercado/2026/Mercado 2026-11.md",
@@ -383,20 +407,10 @@
     "biblioteca/Sectores productivos de Santa Cruz/Cadena de la carne bovina.md",
     "biblioteca/Sectores productivos de Santa Cruz/Cadena de frío y logística agroindustrial.md",
     "biblioteca/Sectores productivos de Santa Cruz/Avicultura.md",
-    "biblioteca/Sectores productivos de Santa Cruz/Arroz.md",
-    "biblioteca/Sectores productivos de Santa Cruz/Agroquímicos e insumos agrícolas.md",
     "biblioteca/Sectores productivos de Santa Cruz",
-    "biblioteca/Inteligencia artificial y datos/Gobernanza de datos.md",
-    "biblioteca/Inteligencia artificial y datos/Sesgo algorítmico.md",
-    "biblioteca/Inteligencia artificial y datos/Regresión y clasificación.md",
     "biblioteca/Inteligencia artificial y datos",
     "biblioteca/Emprendimiento y startups",
     "biblioteca/Economía de Bolivia- historia y estructura",
-    "mercado/2026",
-    "mercado",
-    "Mercado.base",
-    "Revisión semanal.base",
-    "ideas/Refrigerador de ideas.base",
-    "Cuarto de estudio.base"
+    "mercado/2026"
   ]
 }

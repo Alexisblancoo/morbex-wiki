@@ -29,3 +29,4 @@ Las ideas llegan con mucha emoción y a las semanas no eran para tanto. Aquí **
 - [[Monitor de cambios normativos]]
 - [[Sectores productivos de Santa Cruz]]
 - [[Simulador de caja de una importación]]
+- [[Diésel en las calculadoras de MORBEX]]

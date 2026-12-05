@@ -18,6 +18,8 @@ Este vault es el cerebro de MORBEX. Sigue el patrón **LLM Wiki** de Karpathy: l
 
 Archivos raíz: `index.md` (mapa técnico para agentes), `log.md` (bitácora con fecha, solo se agregan entradas), `Atlas.md` (mapa personal del fundador), `Cuarto de estudio` y `Revisión semanal` (notas con vistas de **Bases**, archivos `.base`).
 
+- `diseño/`: el espacio de diseño de la web (moodboard en Canvas, referencias y obras de dominio público). Las imágenes van en `attachments/diseno/`. Solo se usan obras con licencia verificada; nada de capturas de videos ajenos.
+
 ## Reglas para agentes
 1. **Orienta primero**: lee `index.md` y las últimas 20 líneas de `log.md`.
 2. **Ingesta**: una fuente nueva va a `raw/`. Luego se crea o actualiza su página en `wiki/` y se enlaza desde `index.md`.

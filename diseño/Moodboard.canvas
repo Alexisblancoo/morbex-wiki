@@ -1,0 +1,195 @@
+{
+ "nodes": [
+  {
+   "id": "gA",
+   "type": "group",
+   "x": -40,
+   "y": -80,
+   "width": 1960,
+   "height": 640,
+   "label": "A · Grabado (manual de la marca): tramado 1 bit"
+  },
+  {
+   "id": "a0",
+   "type": "file",
+   "file": "attachments/diseno/tramado/martin-festin-baltasar-tramado.png",
+   "x": 0,
+   "y": 0,
+   "width": 300,
+   "height": 260
+  },
+  {
+   "id": "a1",
+   "type": "file",
+   "file": "attachments/diseno/tramado/massys-cambista-tramado.png",
+   "x": 320,
+   "y": 0,
+   "width": 300,
+   "height": 260
+  },
+  {
+   "id": "a2",
+   "type": "file",
+   "file": "attachments/diseno/tramado/pacioli-de-barbari-tramado.png",
+   "x": 640,
+   "y": 0,
+   "width": 300,
+   "height": 260
+  },
+  {
+   "id": "a3",
+   "type": "file",
+   "file": "attachments/diseno/tramado/retzsch-jaque-mate-tramado.png",
+   "x": 960,
+   "y": 0,
+   "width": 300,
+   "height": 260
+  },
+  {
+   "id": "a4",
+   "type": "file",
+   "file": "attachments/diseno/tramado/cole-curso-imperio-consumacion-tramado.png",
+   "x": 1280,
+   "y": 0,
+   "width": 300,
+   "height": 200
+  },
+  {
+   "id": "a5",
+   "type": "file",
+   "file": "attachments/diseno/tramado/dore-lucifer-tramado.png",
+   "x": 1600,
+   "y": 0,
+   "width": 300,
+   "height": 260
+  },
+  {
+   "id": "ta",
+   "type": "text",
+   "text": "**A · Grabado**\nFondo blanco y #EEEDE9, tinta #0F0D0B, azul señal #1F5BFF solo para lo que detecta MORBEX.\nIdeal para números: calculadoras, panel, tablas.",
+   "x": 0,
+   "y": 300,
+   "width": 620,
+   "height": 200,
+   "color": "5"
+  },
+  {
+   "id": "gB",
+   "type": "group",
+   "x": -40,
+   "y": 640,
+   "width": 1960,
+   "height": 760,
+   "label": "B · Museo de noche (Arteologos): color y claroscuro"
+  },
+  {
+   "id": "b0",
+   "type": "file",
+   "file": "attachments/diseno/obras/martin-festin-baltasar.jpg",
+   "x": 0,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "b1",
+   "type": "file",
+   "file": "attachments/diseno/obras/goya-saturno.jpg",
+   "x": 320,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "b2",
+   "type": "file",
+   "file": "attachments/diseno/obras/cabanel-angel-caido.jpg",
+   "x": 640,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "b3",
+   "type": "file",
+   "file": "attachments/diseno/obras/cole-curso-imperio-destruccion.jpg",
+   "x": 960,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "b4",
+   "type": "file",
+   "file": "attachments/diseno/obras/martin-josue.jpg",
+   "x": 1280,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "b5",
+   "type": "file",
+   "file": "attachments/diseno/obras/massys-cambista.jpg",
+   "x": 1600,
+   "y": 720,
+   "width": 300,
+   "height": 300
+  },
+  {
+   "id": "tb",
+   "type": "text",
+   "text": "**B · Museo de noche**\nFondo #0E0E0F, pinturas a todo color en plano detalle, ocres #836E53 / #6E4F36.\nIdeal para historias: portada, biblioteca, cierre.",
+   "x": 0,
+   "y": 1060,
+   "width": 620,
+   "height": 200,
+   "color": "2"
+  },
+  {
+   "id": "pal",
+   "type": "file",
+   "file": "attachments/diseno/paleta-obras-oscuras.png",
+   "x": 680,
+   "y": 1060,
+   "width": 800,
+   "height": 100
+  },
+  {
+   "id": "nota",
+   "type": "file",
+   "file": "diseño/Espacio de diseño.md",
+   "x": 2000,
+   "y": 0,
+   "width": 500,
+   "height": 600
+  },
+  {
+   "id": "ref",
+   "type": "file",
+   "file": "diseño/Referencia - Arteologos.md",
+   "x": 2000,
+   "y": 660,
+   "width": 500,
+   "height": 500
+  }
+ ],
+ "edges": [
+  {
+   "id": "e1",
+   "fromNode": "ta",
+   "fromSide": "right",
+   "toNode": "nota",
+   "toSide": "left",
+   "label": "propuesta: A para datos"
+  },
+  {
+   "id": "e2",
+   "fromNode": "tb",
+   "fromSide": "right",
+   "toNode": "ref",
+   "toSide": "left",
+   "label": "B para historias"
+  }
+ ]
+}

@@ -13,7 +13,11 @@ El mapa para navegar el segundo cerebro. [[index]] es el mapa técnico que leen 
 - [[Cuarto de estudio]]: qué estudiar, por nivel y por área
 - [[Escuelas de pensamiento económico]] · [[Modelos de trabajo - investigacion]]
 
+## Diseño
+- [[Espacio de diseño]]: la web de MORBEX, el moodboard con las pinturas y las dos direcciones visuales
+
 ## Mercado
+- [[Santa Cruz - top 10 problemáticas]]: los 10 problemas de Santa Cruz, con fuentes, soluciones y qué puede hacer MORBEX
 - [[Panel del mercado]]: el dólar oficial, el P2P y la brecha de cada día (lo escribe MORBEX solo)
 
 ## Pensar y decidir
