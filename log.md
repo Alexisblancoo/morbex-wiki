@@ -30,3 +30,7 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · RD 142/2026 verificada en el PDF oficial y archivada en `raw/`: TCO = mediana ponderada por monto, publicado 23:30 cada día hábil · [[Bolivia - contexto cambiario]], [[Metodologia]]
 - 2026-12-05 · Codex · Revisión del código nuevo: 4 hallazgos (duplicado si falla el texto tras la foto, reenvío manual sin chequeo, validación de TCO débil, `inf` en la calculadora)
 - 2026-12-05 · Claude Code · **Verificación independiente del TCO**: MORBEX lo recalcula con las operaciones del BCB (promedio ponderado hasta 24-sep, mediana ponderada desde 25-sep, redondeo hacia arriba) y coincide en los 112 días. Va en el reporte ("✔ Verificado") y en la auditoría. Calculadora rechaza `inf`/`nan`. 71 tests · [[Metodologia]]
+- 2026-12-05 · Claude Code · Prueba de modelos con la misma tarea (Gemini Hydrogen/Carbon/Neon, DeepSeek free, MiMo free; GLM/Qwen/Kimi sin saldo en OpenRouter) → roles en [[Equipo de agentes]]
+- 2026-12-05 · OpenCode (DeepSeek free) · `validador.py` + 46 tests (números inventados y frases de consejo); revisado por Claude
+- 2026-12-05 · Claude Code · Reporte con "🗣️ En palabras simples" y "📖 Palabra del día" (glosario de 10 términos). 120 tests; commit 7aa8de8
+- 2026-12-05 · Codex · Debate 005: siguiente gran paso · [[debates/2026-12-05 Claude vs Codex - siguiente gran paso]]

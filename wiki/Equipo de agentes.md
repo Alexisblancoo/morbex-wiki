@@ -23,6 +23,22 @@ Seis agentes son muchos. Cada uno tiene un rol para no pagar dos veces por el mi
 - Antigravity: `agy` (v1.5) o el IDE
 - Hermes Agent y Mistral Vibe: **no están en el PATH**. Se usan desde su propia app por ahora.
 
+## Qué modelo para qué (prueba del 2026-12-05)
+Misma tarea para todos: explicar el reporte del día en ≤110 palabras a un comerciante de Los Pozos, usando **solo** los números dados y sin consejos. Revisado con `code/src/morbex/validador.py`.
+
+| Modelo (cómo se llama) | Resultado | Rol asignado |
+|---|---|---|
+| **Gemini 4 Hydrogen** (`agy --model gemini-4-hydrogen-medium -p=...`) | El mejor texto: claro, explica P2P, incluye la verificación. 0 números inventados. ~90 s | **Redactor en lenguaje simple** (borradores, textos para clientes) |
+| Gemini 4 Carbon (`gemini-4-carbon-medium`) | El más local ("cabalito"). 0 inventados. Muy lento (~250 s) | Tono y estilo cuando no hay apuro |
+| Gemini 4 Neon (`gemini-4-neon-medium`) | Bueno, 0 inventados | Respaldo de Hydrogen |
+| **DeepSeek v4.1 flash free** (`opencode run -m opencode/deepseek-v4.1-flash-free`) | Texto bueno, pero usó "compra y vende" (el validador lo frena). En código: escribió `validador.py` + 46 tests sin errores | **Programador de piezas con especificación exacta + tests** |
+| MiMo v2.6 flash free (`opencode/mimo-v2.6-flash-free`) | Corto y correcto | Respaldo gratis |
+| GLM, Qwen, Kimi (OpenRouter) | No corrieron: **la cuenta de OpenRouter no tiene saldo** | Pendiente (cargar crédito si se quieren) |
+| **Codex** | — | Revisor crítico, auditor, debates |
+| **Claude Code** | — | Arquitecto: integra, decide lo técnico, revisa todo antes de subir |
+
+> Antigravity y OpenCode free funcionan con la sesión del fundador: **no corren en GitHub Actions**. Para que MORBEX redacte solo cada mañana hace falta una API con clave (candidata: Gemini API de Google AI Studio, ver [[debates/2026-12-05 Claude vs Codex - siguiente gran paso]]).
+
 ## Protocolo de debate
 1. Claude (u otro) escribe la **propuesta** en `debates/AAAA-MM-DD <tema>.md`.
 2. Codex responde con **riesgos, recortes y veredicto** (vía `codex exec`).

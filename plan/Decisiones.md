@@ -24,3 +24,5 @@ tags: [decisiones]
 | 14 | 2026-12-04 | Gráficos | 1 / 2 gráficos | 1: TCO vs P2P, 45 días | Debate 003: lo que responde "¿cuánto me cuesta el dólar?" | decidido (Claude + Codex) |
 | 15 | 2026-12-04 | Auditoría | código corto / manifiesto | Manifiesto JSON diario + código corto | Debate 003: hace reproducible cada número | decidido (Claude + Codex) |
 | 16 | 2026-12-05 | Confiabilidad del envío diario | 1 cron / cron + respaldos / servidor propio | 3 crons (08:07, 08:41, 09:53 BOT) + "ya enviado hoy" según el archivo de auditoría | El cron gratis de GitHub no garantiza hora (el 04-dic llegó 8 h tarde); los respaldos no cuestan y nunca duplican | decidido (Claude, delegado por el fundador) |
+| 17 | 2026-12-05 | Roles por modelo | — | Hydrogen redacta, DeepSeek free programa piezas con tests, Codex revisa, Claude integra | Prueba con la misma tarea y validador automático | decidido (Claude, delegado por el fundador) |
+| 18 | 2026-12-05 | Lenguaje simple | LLM / plantillas | Plantillas deterministas ahora; LLM después, siempre detrás del validador | El LLM no calcula; si falla el validador se usa el texto por reglas | decidido (Claude + Codex) |

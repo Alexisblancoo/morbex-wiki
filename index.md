@@ -45,6 +45,7 @@ tags: [index, moc]
 - [[debates/2026-12-04 Claude vs Codex - Bolivia automatizar primero]]: "viable como experimento de audiencia; el diferencial debe ser un cálculo fiable para importar"
 - [[debates/2026-12-04 Claude vs Codex - P2P graficos auditoria personalidad]]: "primero robustecer vigencia y trazabilidad; P2P como referencia secundaria, un gráfico sencillo"
 - [[debates/2026-12-04 Claude vs Codex - calculadora validaciones]]: "calculadora como sección fija; primero calidad de datos y derechos de uso"
+- [[debates/2026-12-05 Claude vs Codex - siguiente gran paso]]: "primero demuestra que una explicación verificable ayuda a un importador; luego automatiza"
 
 ## Bitácora
 - [[log]]
