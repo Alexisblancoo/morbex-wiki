@@ -51,5 +51,10 @@ tags: [index, moc]
 - [[log]]
 
 ## Biblioteca
+- [[Modelos de trabajo - investigacion]] — LLM-wiki, sus variantes, memorias de agentes, modelos de pensamiento
+- [[2026-12-05 Claude vs Codex - modelos de trabajo]] — qué adoptamos y qué no
 - [[Biblioteca MORBEX]] — conceptos, teorías y pensadores (fuente del comando /aprende)
 - [[Importar - tributos]] — cómo estima MORBEX el costo de importar
+
+## Inbox
+- [[Ideas sueltas]]

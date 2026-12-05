@@ -38,3 +38,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · Bot con estilo sobrio (pedido del fundador): sin emojis, negritas y tablas monoespaciadas en HTML; base de datos propia del bot. 319 tests
 - 2026-12-05 · Claude Code · Calculadora de importación (/importar) con supuestos visibles; fuentes y confianza en [[Importar - tributos]]. 334 tests
 - 2026-12-05 · Claude Code · Biblioteca MORBEX: 82 fichas (8 áreas) en [[Biblioteca MORBEX]], redactadas por Gemini/DeepSeek/MiMo, verificadas por Codex (6 correcciones). Bot: /aprende y /biblioteca. 339 tests
+- 2026-12-05 · Claude Code · Investigación de modelos de trabajo ([[Modelos de trabajo - investigacion]]) y debate con Codex ([[2026-12-05 Claude vs Codex - modelos de trabajo]]); nuevo `morbex lint`: vault limpio (113 notas, 0 enlaces rotos)
