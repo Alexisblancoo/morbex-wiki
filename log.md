@@ -53,3 +53,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · Gemini con permiso total analizando 45 videos (@Arteologos, @12358zzz, @Etternitum) en segundo plano.
 - 2026-12-05 · Claude Code · Guardada la investigación de diseño del fundador ([[2026-12-05 Fundador - ADN visual Hermes Basis Deskathon]]) y destilada en [[Diseño anti-slop - reglas MORBEX]]. Portada v2: demo real del bot, retícula suiza, método 01–04.
 - 2026-12-05 · Claude Code · [[Kronos - qué nos sirve]]: el modelo no (pronostica), el README sí; README del repo rehecho. [[Mentores literarios - la voz de MORBEX]]: debate Codex + Gemini, corregidas fechas (Céspedes 1997) y derechos (Ley 1322: 50 años).
+- 2026-12-05 · Claude Code · Portada v3: movimiento adaptado de Deskathon, pestañas, preguntas y borde de Hermes, Pacioli en grabado de 5 tonos. [[Referencias - Deskathon y Hermes]].

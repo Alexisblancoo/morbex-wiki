@@ -22,6 +22,24 @@ Aquí se diseña la **web de MORBEX** junto con el fundador, antes de pasarla a 
 > - acompañarla siempre de su lectura («el dinero que sonríe»);
 > - probar la reacción con 3 a 5 comerciantes antes de publicarla.
 
+## Prototipo de portada v3 (2026-12-05): movimiento
+![[attachments/diseno/prototipo-portada-v3.jpg|420]]
+Lo que se tomó de las referencias del fundador, adaptado a MORBEX (detalle en [[Referencias - Deskathon y Hermes]]):
+- **De Deskathon:**
+  - la pintura principal «deriva» muy lento (26 s, de ida y vuelta);
+  - las secciones de papel entran como una hoja que se apoya;
+  - las respuestas del bot llegan fila por fila;
+  - un cursor que parpadea mientras se «escribe» el comando;
+  - el botón **Pausar movimiento**, que se recuerda en el navegador y respeta «reducir movimiento»;
+  - láminas numeradas (Lámina I, II, III).
+- **De Hermes:**
+  - **comandos en pestañas** con la respuesta real del bot para 5 comandos;
+  - un borde que recorre el botón principal;
+  - un punto «en vivo» con la **cuenta regresiva al próximo reporte de las 8:07**;
+  - **preguntas frecuentes** que se abren con animación.
+- *El cambista* (que también usa Deskathon) se reemplazó por el **Retrato de Luca Pacioli** (1495), el padre de la partida doble, en un grabado nuevo de 5 tonos (`web/tramar.py`) que deja reconocer la pintura.
+- Probado en el navegador: 61 cuadros por segundo con el movimiento encendido, todo visible al bajar y sin desborde en el celular.
+
 ## Prototipo de portada v2 (2026-12-05): anti-slop
 - Se suma **una respuesta real del bot** como demostración del producto, la **retícula suiza visible** de 12 columnas, los bordes finos sin sombras, la monoespaciada solo para comandos y pasos, y la sección «Cómo sale cada número» en 4 pasos.
 - Reglas: [[Diseño anti-slop - reglas MORBEX]]. Voz: [[Mentores literarios - la voz de MORBEX]].
