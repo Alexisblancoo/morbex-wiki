@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "plan/Roadmap.md",
+                "file": "debates/2026-12-05 Claude vs Codex - modelos de trabajo.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Roadmap"
+              "title": "2026-12-05 Claude vs Codex - modelos de trabajo"
             }
           }
         ]
@@ -190,17 +190,22 @@
   },
   "active": "52a88f24aa0bd260",
   "lastOpenFiles": [
+    "debates/2026-12-05 Claude vs Codex - matematicas y auditorias.md",
+    "debates/2026-12-05 Claude vs Codex - siguiente gran paso.md",
+    "debates/2026-12-04 Claude vs Codex - Bolivia automatizar primero.md",
+    "inbox/Ideas sueltas.md",
+    "plan/Backlog.md",
+    "raw/2026-09-24 BCB RD 142-2026 Reglamento de Operaciones Cambiarias.pdf",
+    "CLAUDE.md",
+    "wiki/Equipo de agentes.md",
+    "plan/Roadmap.md",
     "plan/Lo que necesitamos.md",
     "plan/Email CriptoYa.md",
     "plan/Aprendizaje.md",
     "wiki/Arquitectura.md",
     "wiki/Competencia.md",
     "plan/Decisiones.md",
-    "plan/Roadmap.md",
-    "plan/Backlog.md",
-    "inbox/Ideas sueltas.md",
     "debates/2026-12-04 Claude vs Codex - plan inicial.md",
-    "debates/2026-12-04 Claude vs Codex - P2P graficos auditoria personalidad.md",
-    "debates/2026-12-04 Claude vs Codex - Bolivia automatizar primero.md"
+    "debates/2026-12-04 Claude vs Codex - P2P graficos auditoria personalidad.md"
   ]
 }

@@ -11,14 +11,21 @@ Fichas que el bot muestra con `/aprende` y `/biblioteca`. Nota generada por `uv 
 - **Fuente de verdad:** las notas de cada área. Si editas una, recompila.
 - **Proceso:** redactan Gemini (Hydrogen, Neon, Carbon) y DeepSeek; Codex verifica hechos; el código valida largo, campos y que no haya consejos ni pronósticos.
 - **Tabla comparativa:** [[Escuelas de pensamiento económico]]
+- **Auditoría:** [[Auditoría de la biblioteca]] (cada corrección de Codex, ficha por ficha)
 
-Total: 265 fichas en 12 áreas.
+Total: 419 fichas en 19 áreas.
 
 ## Administración (15)
 [[Análisis FODA]] · [[Cadena de valor]] · [[Ciclo PDCA]] · [[Cinco fuerzas de Porter]] · [[Cuadro de mando integral (Balanced Scorecard)]] · [[Delegación y estructura organizacional]] · [[Estrategia del océano azul]] · [[Gestión de inventarios (stock de seguridad)]] · [[Gestión de proveedores]] · [[Indicadores clave (KPI)]] · [[Mejora continua (kaizen)]] · [[Negociación y MAAN (BATNA)]] · [[OKR]] · [[Producto mínimo viable]] · [[Ventaja competitiva]]
 
+## Auditoría y control (19)
+[[Auditoría de sistemas de información]] · [[Auditoría financiera]] · [[Auditoría forense]] · [[Auditoría interna]] · [[Cumplimiento normativo (compliance)]] · [[Evidencia de auditoría]] · [[Gobierno corporativo]] · [[Ley de Benford]] · [[Marco COSO de control interno]] · [[Materialidad]] · [[Muestreo de auditoría]] · [[Normas Internacionales de Auditoría (NIA)]] · [[Pista de auditoría]] · [[Prevención del lavado de dinero]] · [[Reproducibilidad y trazabilidad de cálculos]] · [[Riesgo de auditoría]] · [[Segregación de funciones]] · [[Tipos de opinión del auditor]] · [[Triángulo del fraude]]
+
 ## Bolivia - instituciones y tributos (16)
 [[ASFI (Autoridad de Supervisión del Sistema Financiero)]] · [[Banco Central de Bolivia (BCB)]] · [[Bolivianización]] · [[Encaje legal]] · [[Facturación electrónica en Bolivia]] · [[Impuesto a las Transacciones (IT, 3 %)]] · [[Impuesto sobre las Utilidades de las Empresas (IUE, 25 %)]] · [[IVA en Bolivia (13 %)]] · [[NIT (Número de Identificación Tributaria)]] · [[RC-IVA (Régimen Complementario al IVA)]] · [[Régimen Tributario Simplificado (RTS)]] · [[SEPREC y Registro de Comercio]] · [[Servicio de Impuestos Nacionales (SIN)]] · [[Sistema financiero boliviano]] · [[Tipo de cambio fijo en Bolivia (2011-2026)]] · [[UFV (Unidad de Fomento de Vivienda)]]
+
+## Ciencia, sistemas y método (16)
+[[Entropía termodinámica]] · [[Falsacionismo]] · [[Ley de Goodhart]] · [[Modelos y simulación]] · [[Método científico]] · [[Navaja de la evidencia]] · [[Paradigmas científicos]] · [[Principio de incertidumbre de Heisenberg]] · [[Reproducibilidad científica]] · [[Retroalimentación positiva y negativa]] · [[Sistemas complejos y emergencia]] · [[Teoría de control]] · [[Teoría de la decisión]] · [[Teoría de redes]] · [[Teoría del caos y efecto mariposa]] · [[Teoría general de sistemas]]
 
 ## Comercio exterior (18)
 [[Admisión temporal]] · [[Carta de crédito]] · [[Certificado de origen y preferencias arancelarias]] · [[CIF (Costo, seguro y flete)]] · [[Cobranza documentaria]] · [[Contrabando y competencia desleal]] · [[DAP (Entregado en lugar)]] · [[DDP (Entregado derechos pagados)]] · [[Declaración de importación (DIM, antes DUI)]] · [[Despachante de aduana]] · [[EXW (En fábrica)]] · [[FOB (Franco a bordo)]] · [[Incoterms 2020 (visión general)]] · [[Pago anticipado y cuenta abierta]] · [[Partida arancelaria y Sistema Armonizado]] · [[Tránsito aduanero y puertos de salida al mar (país sin litoral)]] · [[Valor en aduana (Acuerdo de Valoración de la OMC)]] · [[Zona franca]]
@@ -41,8 +48,23 @@ Total: 265 fichas en 12 áreas.
 ## Ingeniería financiera (13)
 [[Cobertura cambiaria]] · [[Cobertura natural]] · [[Contrato forward]] · [[Descalce de monedas]] · [[Exposición cambiaria (transaccional, contable y económica)]] · [[Frontera eficiente]] · [[Hipótesis de mercados eficientes]] · [[Modelo CAPM]] · [[Opciones financieras]] · [[Prueba de estrés]] · [[Simulación de Monte Carlo]] · [[Swap de monedas]] · [[Valor en riesgo (VaR)]]
 
+## Literatura y comunicación (23)
+[[Adela Zamudio]] · [[Alcides Arguedas]] · [[Augusto Céspedes]] · [[El viaje del héroe]] · [[Escritura clara y lenguaje llano]] · [[Estructura en tres actos]] · [[Fiódor Dostoievski]] · [[Franz Kafka]] · [[Franz Tamayo]] · [[Gabriel García Márquez]] · [[George Orwell]] · [[Homero]] · [[Jaime Saenz]] · [[Jorge Luis Borges]] · [[León Tolstói]] · [[Mario Vargas Llosa]] · [[Metáfora y analogía]] · [[Miguel de Cervantes]] · [[Narrar con datos]] · [[Pirámide invertida]] · [[Principio de la pirámide de Minto]] · [[Retórica aristotélica (ethos, pathos, logos)]] · [[William Shakespeare]]
+
 ## Marketing (16)
 [[Canales de distribución]] · [[Ciclo de vida del producto]] · [[Costo de adquisición y valor de vida del cliente (CAC y LTV)]] · [[Embudo de ventas]] · [[Estrategias de precio]] · [[Investigación de mercados]] · [[Marca (branding)]] · [[Marketing digital]] · [[Mezcla de marketing (4P)]] · [[Net Promoter Score (NPS)]] · [[Posicionamiento]] · [[Precio ancla]] · [[Propuesta de valor]] · [[Retención y tasa de abandono (churn)]] · [[Segmentación de mercado]] · [[Ventas B2B]]
+
+## Matemáticas: análisis (25)
+[[Análisis complejo y fórmula integral de Cauchy]] · [[Continuidad]] · [[Cálculo vectorial (gradiente, divergencia y rotacional)]] · [[Derivada]] · [[Ecuaciones diferenciales ordinarias]] · [[Ecuaciones en derivadas parciales]] · [[El número e]] · [[Espacios de Banach]] · [[Espacios de Hilbert]] · [[Espacios métricos y completitud]] · [[Función zeta e hipótesis de Riemann]] · [[Integral de Lebesgue]] · [[Integral de Riemann]] · [[Límite]] · [[Multiplicadores de Lagrange]] · [[Serie de Taylor]] · [[Serie geométrica]] · [[Series de Fourier]] · [[Series infinitas y criterios de convergencia]] · [[Sucesiones y convergencia]] · [[Teorema de Stokes]] · [[Teorema fundamental del cálculo]] · [[Teoría de la medida]] · [[Transformada de Fourier]] · [[Variedades diferenciables]]
+
+## Matemáticas: probabilidad y finanzas cuantitativas (24)
+[[Axiomas de Kolmogorov]] · [[Cadenas de Markov]] · [[Cointegración]] · [[Cálculo de Itô]] · [[Cópulas]] · [[Distribuciones de colas pesadas]] · [[Distribución normal]] · [[Duración y convexidad de bonos]] · [[Estructura temporal de tasas de interés]] · [[Inferencia bayesiana]] · [[Ley de potencias]] · [[Martingala]] · [[Modelo binomial de valoración de opciones]] · [[Modelo de Black-Scholes-Merton]] · [[Modelos GARCH]] · [[Movimiento browniano]] · [[Método de Newton-Raphson]] · [[Mínimos cuadrados]] · [[Optimización convexa]] · [[Procesos estocásticos]] · [[Programación lineal]] · [[Teorema central del límite]] · [[Valoración neutral al riesgo]] · [[Variable aleatoria y esperanza]]
+
+## Matemáticas: álgebra, lógica y discreta (22)
+[[Anillos y cuerpos]] · [[Aritmética modular]] · [[Combinatoria]] · [[Complejidad computacional y P vs NP]] · [[Criptografía de clave pública]] · [[Descomposición en valores singulares (SVD)]] · [[Entropía de Shannon]] · [[Espacios vectoriales]] · [[Funciones y relaciones]] · [[Grupos]] · [[Inducción matemática]] · [[Lógica proposicional y de predicados]] · [[Matrices y determinantes]] · [[Máquina de Turing y computabilidad]] · [[Números primos]] · [[Problemas del milenio]] · [[Teorema fundamental de la aritmética]] · [[Teoremas de incompletitud de Gödel]] · [[Teoría de conjuntos]] · [[Teoría de grafos]] · [[Valores y vectores propios]] · [[Último teorema de Fermat]]
+
+## Matemáticos y científicos (25)
+[[Al-Juarismi]] · [[Alan Turing]] · [[Andréi Kolmogorov]] · [[Arquímedes]] · [[Augustin-Louis Cauchy]] · [[Bernhard Riemann]] · [[Blaise Pascal]] · [[Carl Friedrich Gauss]] · [[Claude Shannon]] · [[David Hilbert]] · [[Emmy Noether]] · [[Euclides]] · [[Gottfried Leibniz]] · [[Henri Poincaré]] · [[Isaac Newton]] · [[John von Neumann]] · [[Joseph Fourier]] · [[Kiyoshi Itô]] · [[Kurt Gödel]] · [[Leonardo de Pisa (Fibonacci)]] · [[Leonhard Euler]] · [[Paul Dirac]] · [[Pierre de Fermat]] · [[René Descartes]] · [[Srinivasa Ramanujan]]
 
 ## Modelos de pensamiento (20)
 [[Antifragilidad]] · [[Análisis premortem]] · [[Cisne negro]] · [[Círculo de competencia]] · [[Efecto Lindy]] · [[El mapa no es el territorio]] · [[Falacia del costo hundido]] · [[Inversión (pensar al revés)]] · [[Margen de seguridad]] · [[Matriz de Eisenhower]] · [[Navaja de Hanlon]] · [[Navaja de Occam]] · [[Pensamiento de primeros principios]] · [[Pensamiento de segundo orden]] · [[Pensamiento probabilístico]] · [[Planificación por escenarios]] · [[Principio de Pareto (80-20)|Principio de Pareto (80/20)]] · [[Razonamiento bayesiano]] · [[Valor esperado]] · [[Árbol de decisión]]
