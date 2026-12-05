@@ -34,3 +34,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · OpenCode (DeepSeek free) · `validador.py` + 46 tests (números inventados y frases de consejo); revisado por Claude
 - 2026-12-05 · Claude Code · Reporte con "🗣️ En palabras simples" y "📖 Palabra del día" (glosario de 10 términos). 120 tests; commit 7aa8de8
 - 2026-12-05 · Codex · Debate 005: siguiente gran paso · [[debates/2026-12-05 Claude vs Codex - siguiente gran paso]]
+- 2026-12-05 · Claude Code + OpenCode (DeepSeek, MiMo) + Gemini Hydrogen + Codex · **Asistente MORBEX en Telegram** (`morbex escuchar`): /cuanto, /bs, /dolar, /grafico, /bancos, /fecha, alertas de precio, diccionario de 24 términos; solo responde al chat privado del fundador; sin LLM ni APIs pagas. Gemini: glosario (la definición de TCO venía desactualizada y se corrigió). Codex: 8 hallazgos de seguridad y robustez, corregidos. 318 tests; commits 1819d55, a2390ad · [[Arquitectura]]

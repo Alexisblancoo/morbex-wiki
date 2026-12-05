@@ -52,7 +52,7 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [x] Gráfico diario (TCO vs P2P, 30 días) con los colores de `marca/` · CC · 2h
 - [x] Publicación automática en Telegram · CC · 2h *(privado, solo el fundador)*
 - [ ] Publicación en X (revisar el costo de la API; si no, publicar a mano) · CC · 2h
-- [ ] Comando `/quiero_alerta` + formulario: qué alerta quieres, empresa, rubro · CC · 2h
+- [x] Comando `/quiero_alerta` + formulario: qué alerta quieres, empresa, rubro · CC · 2h *(hecho como asistente privado: /alerta, /cuanto, /bs, /fecha…)*
 - [ ] Guardar las solicitudes (métrica de demanda real) · CC · 1h
 - [x] Texto fijo: método, límites, "no es asesoría, no predecimos" · CC · 0.5h
 - [x] Modo seguro: si falta un dato, no se publica número inventado · CC · 1h
@@ -72,7 +72,7 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 
 ## Fase 5: Plan pago beta (sem 12–16)
 - [x] **Calculadora de costo de importación**: monto USD, método (banco/P2P), comisiones, spread y supuestos → costo en Bs · CC · 6h *(v1: sección fija con 3 montos; interactiva después)*
-- [ ] Alertas personalizadas por umbral (TCO, P2P, prima, volatilidad) · CC · 4h
+- [x] Alertas personalizadas por umbral (TCO, P2P, prima, volatilidad) · CC · 4h *(TCO hecho; P2P/prima después)*
 - [ ] Anti-spam de alertas (cooldown) · CC · 1h
 - [ ] Informe semanal por empresa (PDF con la marca) · CC · 4h
 - [ ] Historial descargable (CSV) · CC · 1h
