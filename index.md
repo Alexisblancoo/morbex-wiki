@@ -49,3 +49,7 @@ tags: [index, moc]
 
 ## Bitácora
 - [[log]]
+
+## Biblioteca
+- [[Biblioteca MORBEX]] — conceptos, teorías y pensadores (fuente del comando /aprende)
+- [[Importar - tributos]] — cómo estima MORBEX el costo de importar
