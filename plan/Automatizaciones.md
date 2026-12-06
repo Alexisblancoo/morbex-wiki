@@ -5,7 +5,7 @@ created: 2026-12-05
 tags: [automatizacion, operacion, github-actions]
 ---
 # Automatizaciones de MORBEX
-← [[Backlog]] · [[Reporte de mejoras 2026-12-05]]
+← [[Backlog]] · [[Reporte de mejoras 2026-12-05]] · [[Plan de incidentes]]
 
 Las tres IAs coincidieron en lo mismo: *los grandes no tienen más talento, tienen más documentado y automatizado.* Todo corre gratis en GitHub Actions y avisa por el Telegram privado del fundador.
 
