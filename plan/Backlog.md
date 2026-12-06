@@ -157,3 +157,16 @@ Ver [[2026-12-05 COBOL, nivel bancario, base de datos y grafos]].
 - [ ] Conectar la API a Postgres (usuarios, alertas, historial de pagos)
 - [ ] Embeddings con pgvector para búsqueda híbrida en la biblioteca
 - [ ] Buscador de la biblioteca en la web (usa `/api/biblioteca/buscar`)
+
+## Camino a nivel empresa (reporte del 2026-12-05)
+Ver [[Reporte de mejoras 2026-12-05]] y [[Dossier para bancos]].
+- [x] Web: /metodologia, /estado, /mercado, /cambios, CSV de verificación
+- [x] Calculadora web: regla de tasas, diferencia frente al oficial, comparaciones a 7 y 30 publicaciones, serie
+- [ ] Bot: /brecha, /escenario, /semana, /mes
+- [ ] Alertas por variación % y por brecha, con contexto, silencio nocturno y anti-repetición
+- [ ] Onboarding del bot en 3 pasos + /privacidad
+- [ ] API /v1 versionada y documentada (OpenAPI 3.1), con claves y cuotas
+- [ ] Datos: IPC del INE y precios ANH con vigencia; después ASFI y reservas
+- [ ] Accesibilidad WCAG 2.2 AA y Core Web Vitals
+- [ ] Plantillas de Obsidian: fuente, ADR, incidente, indicador, cambio de método
+- [ ] Informe B2B de muestra (cartera ficticia)
