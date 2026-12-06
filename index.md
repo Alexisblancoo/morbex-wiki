@@ -65,3 +65,5 @@ tags: [index, moc]
 
 ## Inbox
 - [[Ideas sueltas]]
+
+- [[Qué es MORBEX - posicionamiento]] · [[Automatizaciones]] · [[Reporte de mejoras 2026-12-05]]
