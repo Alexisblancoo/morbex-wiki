@@ -1,6 +1,6 @@
 ---
 type: debate
-status: reemplazado
+status: decidido
 created: 2026-12-05
 tags: [web, stack, decision]
 ---

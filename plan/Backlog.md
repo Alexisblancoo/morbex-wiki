@@ -135,3 +135,14 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [x] Invitaciones de un solo uso, alertas por usuario, límites, privacidad de registros (2026-12-05)
 - [ ] Reporte de las 8:07 también para los invitados (cuando el bot esté en el servidor)
 - [ ] Elegir 3 a 5 comerciantes de confianza e invitarlos (fundador)
+
+## Web como producto principal (Next.js + FastAPI), decidido el 2026-12-05
+Ver [[2026-12-05 Stack web 2 - Next.js + FastAPI]].
+- [x] Etapa 1: portada migrada a Next.js (`code/webapp`), con React Bits (tablero del dólar y lectura que se entinta)
+- [x] Etapa 2: API FastAPI de solo lectura (`morbex.api`: `/dolar`, `/cuanto`, `/precio`, `/consulta`) con tests y candado entre hilos
+- [x] Calculadora en vivo en la portada (llama a la API; tipos TS generados desde el OpenAPI)
+- [ ] Etapa 3: panel de calculadoras (`/importar`, `/caja`, `/precio`) como páginas propias
+- [ ] Etapa 4: cuentas (Auth.js + Postgres), alertas por web e historial de pagos
+- [ ] Etapa 5: desplegar en Oracle con Docker Compose + Caddy + copias de seguridad de Postgres (necesita la cuenta de Oracle)
+- [ ] Etapa 6: asistente de chat (Qwen) detrás del validador
+- [ ] Sumar más componentes (Magic UI, Motion Primitives) donde aporten, midiendo el peso del JS

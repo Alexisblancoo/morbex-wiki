@@ -60,3 +60,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-05 · Claude Code · [[Bibliotecas de animación]]: corrección sobre la licencia de React Bits (sí se puede usar en la web) y comparación con Magic UI, Aceternity, Motion Primitives, Animata, GSAP y Lenis.
 - 2026-12-05 · Claude Code · Stack web decidido: **Astro + islas de React** ([[2026-12-05 Stack web - Astro vs Next.js]]).
 - 2026-12-05 · Claude Code · Stack decidido otra vez: **Next.js + FastAPI** (la web es el producto principal). [[2026-12-05 Stack web 2 - Next.js + FastAPI]]
+- 2026-12-05 · Claude Code · Web migrada a **Next.js** (code/webapp) + **API FastAPI** (morbex.api). Calculadora en vivo con datos reales. Codex encontró una condición de carrera en la API: arreglada con candado. Prototipo Astro eliminado. 510 tests.
