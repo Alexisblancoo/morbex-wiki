@@ -170,3 +170,9 @@ Ver [[Reporte de mejoras 2026-12-05]] y [[Dossier para bancos]].
 - [ ] Accesibilidad WCAG 2.2 AA y Core Web Vitals
 - [ ] Plantillas de Obsidian: fuente, ADR, incidente, indicador, cambio de método
 - [ ] Informe B2B de muestra (cartera ficticia)
+
+## Distribución (2026-12-06)
+- [x] Widget embebible del dólar verificado (/widget/dolar)
+- [ ] Piloto con despachantes de aduana: elegir 1 a 3, ofrecer el widget y la calculadora con la marca de ambos (ver [[2026-12-06 Widgets y ruta B2B2C]])
+- [ ] Calculadora de importación embebible con marca del despachante
+- [ ] Modo inline del bot de Telegram (monto en cualquier chat)
