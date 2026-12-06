@@ -1,10 +1,11 @@
 ---
 type: debate
-status: decidido
+status: reemplazado
 created: 2026-12-05
 tags: [web, stack, decision]
 ---
 # Stack de la web: Astro vs Next.js
+> [!warning] Reemplazado el mismo día por [[2026-12-05 Stack web 2 - Next.js + FastAPI]]: la web pasó a ser el producto principal.
 ← [[Decisiones]] · [[Bibliotecas de animación]] · [[Espacio de diseño]]
 
 **Pregunta del fundador:** ¿usamos Next.js? Consultados: DeepSeek (OpenCode) y Codex, por separado y con la misma pregunta. Veredicto: Claude.
