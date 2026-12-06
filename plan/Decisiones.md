@@ -29,3 +29,7 @@ tags: [decisiones]
 | 19 | 2026-12-05 | Asistente interactivo | API LLM (Gemini) / determinista en la PC | Determinista, long polling desde la PC del fundador, solo su chat privado | El fundador no quiere que un desconocido le gaste tokens; los números ya los calcula el código | **decidido (fundador)** |
 | 2026-12-05 | Stack de la web | Astro con islas de React (no Next.js por ahora) | DeepSeek y Codex coinciden; web de contenido, poco JS, React Bits como islas. [[2026-12-05 Stack web - Astro vs Next.js]] | **decidido (luz verde del fundador)** |
 | 2026-12-05 | Stack de la web (2) | **Next.js + FastAPI**, Postgres y Auth.js en Oracle (reemplaza a Astro) | La web es el producto principal; DeepSeek, Codex y Gemini coinciden. [[2026-12-05 Stack web 2 - Next.js + FastAPI]] | **decidido (fundador)** |
+| 2026-12-05 | COBOL | No; solo leer sus formatos si aparece un caso real | Codex, DeepSeek y Gemini coinciden | **decidido** |
+| 2026-12-05 | Base de datos | PostgreSQL (verdad) + DuckDB (análisis) | Usuarios concurrentes, NUMERIC, triggers y roles | **decidido** |
+| 2026-12-05 | Grafos | Grafo de propiedades para buscar + RDF/SKOS para exportar | Kùzu archivado; AGE o pgvector después | **decidido** |
+| 2026-12-05 | Nivel bancario | Decimal exacto, libro de solo agregar, idempotencia, auditoría, roles mínimos | Lo regulatorio solo si se mueve dinero | **decidido** |

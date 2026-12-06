@@ -11,7 +11,7 @@ verificado: "Codex, 2026-12-05"
 arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Judgment under Uncertainty: Heuristics and Biases (1974)", "Prospect Theory: An Analysis of Decision under Risk (1979)", "Thinking, Fast and Slow (2011)"]
-relacionados: ["economia-conductual", "aversion-a-la-perdida", "sesgo-de-anclaje", "paul-samuelson"]
+relacionados: ["economia-conductual", "aversion-a-la-perdida", "anclaje", "paul-samuelson"]
 sinonimos: ["kahneman", "daniel kahneman", "economia conductual", "teoria de las perspectivas", "sesgos cognitivos"]
 fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]

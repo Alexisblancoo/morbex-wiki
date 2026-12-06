@@ -146,3 +146,14 @@ Ver [[2026-12-05 Stack web 2 - Next.js + FastAPI]].
 - [ ] Etapa 5: desplegar en Oracle con Docker Compose + Caddy + copias de seguridad de Postgres (necesita la cuenta de Oracle)
 - [ ] Etapa 6: asistente de chat (Qwen) detrás del validador
 - [ ] Sumar más componentes (Magic UI, Motion Primitives) donde aporten, midiendo el peso del JS
+
+## Datos y nivel bancario (decidido el 2026-12-05)
+Ver [[2026-12-05 COBOL, nivel bancario, base de datos y grafos]].
+- [x] `dinero.py`: aritmética decimal con redondeo mitad hacia arriba en la calculadora, el precio y la API
+- [x] Esquema de Postgres con historial de pagos de solo agregar, idempotencia, reversos, auditoría y rol de app sin privilegios (5 tests contra Postgres real)
+- [x] Docker Compose para Oracle (Postgres cerrado, API, web y Caddy) — **falta probarlo en la VM**
+- [x] Grafo de la biblioteca (propiedades + RDF/SKOS) y búsqueda GraphRAG (`morbex grafo`, `/api/biblioteca/buscar`)
+- [x] 15 fichas que faltaban (tipo de cambio, demanda agregada, libre comercio…), verificadas por Codex: 0 enlaces rotos
+- [ ] Conectar la API a Postgres (usuarios, alertas, historial de pagos)
+- [ ] Embeddings con pgvector para búsqueda híbrida en la biblioteca
+- [ ] Buscador de la biblioteca en la web (usa `/api/biblioteca/buscar`)

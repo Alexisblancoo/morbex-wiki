@@ -11,7 +11,7 @@ verificado: "Codex, 2026-12-05"
 arriba: "[[Mapa - Pensadores de la economía]]"
 autores: []
 obras: ["Principles of Economics (1890)", "Industry and Trade (1919)", "Money, Credit and Commerce (1923)"]
-relacionados: ["oferta-y-demanda", "elasticidad-precio", "excedente-del-consumidor", "adam-smith"]
+relacionados: ["oferta-y-demanda", "elasticidad-precio-de-la-demanda", "excedente-del-consumidor", "adam-smith"]
 sinonimos: ["marshall", "alfred marshall", "oferta y demanda", "elasticidad", "economia neoclasica"]
 fuentes: []
 tags: [biblioteca, pensadores-de-la-economia]

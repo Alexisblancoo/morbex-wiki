@@ -11,7 +11,7 @@ verificado: "Codex, 2026-12-05"
 arriba: "[[Mapa - Ciencia de datos y Python]]"
 autores: []
 obras: []
-relacionados: ["variable-y-tipo-de-dato", "prueba-automatizada", "reproducibilidad"]
+relacionados: ["variable-y-tipo-de-dato", "prueba-automatizada", "reproducibilidad-y-trazabilidad-de-calculos"]
 sinonimos: ["funcion", "subrutina", "metodo"]
 fuentes: []
 tags: [biblioteca, ciencia-de-datos-y-python]

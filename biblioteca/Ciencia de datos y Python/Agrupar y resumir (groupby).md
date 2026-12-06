@@ -11,7 +11,7 @@ verificado: "Codex, 2026-12-05"
 arriba: "[[Mapa - Ciencia de datos y Python]]"
 autores: ["Hadley Wickham"]
 obras: ["The Split-Apply-Combine Strategy for Data Analysis (2011)"]
-relacionados: ["dataframe", "biblioteca-pandas", "visualizacion-de-datos", "serie-de-tiempo"]
+relacionados: ["dataframe", "biblioteca-pandas", "visualizacion-de-datos", "series-de-tiempo"]
 sinonimos: ["groupby", "agrupar", "resumir por grupos", "agregacion"]
 fuentes: []
 tags: [biblioteca, ciencia-de-datos-y-python]
