@@ -35,4 +35,4 @@ Permite evaluar cómo las reglas aduaneras, aranceles y permisos afectan tanto e
 - Autor: David Ricardo
 
 ## Relacionados
-aranceles-y-guerras-comerciales · ventaja-comparativa · balanza-de-pagos · division-del-trabajo
+[[Aranceles y guerras comerciales]] · [[Ventaja comparativa]] · [[Balanza de pagos]] · [[División del trabajo]]

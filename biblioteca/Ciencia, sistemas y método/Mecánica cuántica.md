@@ -37,4 +37,4 @@ No requiere dominio matemático en la gestión cotidiana, pero ayuda a comprende
 - Autor: Erwin Schrödinger
 
 ## Relacionados
-innovacion · crecimiento-endogeno · prototipo
+[[Innovación]] · [[Crecimiento endógeno]] · [[Prototipo]]

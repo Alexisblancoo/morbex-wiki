@@ -36,4 +36,4 @@ Ayuda a distinguir qué productos de su catálogo son sensibles al precio y cuá
 - Obra: Money, Credit and Commerce (1923)
 
 ## Relacionados
-[[Oferta y demanda]] · elasticidad-precio · excedente-del-consumidor · [[Adam Smith]]
+[[Oferta y demanda]] · [[Elasticidad precio de la demanda]] · [[Excedente del consumidor]] · [[Adam Smith]]

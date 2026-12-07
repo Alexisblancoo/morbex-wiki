@@ -34,4 +34,4 @@ Basar decisiones de surtido y precios en el historial real de ventas, devolucion
 - Autor: Paul Samuelson
 
 ## Relacionados
-teoria-del-consumidor · excedente-del-consumidor · elasticidad-precio-de-la-demanda
+[[Teoría del consumidor]] · [[Excedente del consumidor]] · [[Elasticidad precio de la demanda]]

@@ -37,4 +37,4 @@ Ayuda a distinguir entre un aumento temporal de ventas por ingresos extraordinar
 - Obra: A Monetary History of the United States, 1867-1960 (1963)
 
 ## Relacionados
-[[John Maynard Keynes]] · [[Inflación]] · [[Política monetaria]] · tipo-de-cambio
+[[John Maynard Keynes]] · [[Inflación]] · [[Política monetaria]] · [[Tipo de cambio]]

@@ -35,4 +35,4 @@ Ayuda a analizar cómo dividir tareas repetitivas en su empresa para ganar efici
 - Obra: An Inquiry into the Nature and Causes of the Wealth of Nations (1776)
 
 ## Relacionados
-[[David Ricardo]] · division-del-trabajo · libre-comercio · [[Mano invisible]]
+[[David Ricardo]] · [[División del trabajo]] · [[Libre comercio]] · [[Mano invisible]]

@@ -34,4 +34,4 @@ Ayuda a diferenciar una caída puntual de ventas por competencia directa de una 
 - Autor: John Maynard Keynes
 
 ## Relacionados
-oferta-y-demanda · inflacion · balanza-de-pagos
+[[Oferta y demanda]] · [[Inflación]] · [[Balanza de pagos]]

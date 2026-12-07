@@ -36,4 +36,4 @@ Entrena la distinción entre incertidumbre fundamental y falta de datos. Se usa 
 - Obra: Physics and Philosophy (1958)
 
 ## Relacionados
-mecanica-cuantica · [[Pensamiento probabilístico]] · [[Modelos y simulación]] · [[Teoría de la decisión]]
+[[Mecánica cuántica]] · [[Pensamiento probabilístico]] · [[Modelos y simulación]] · [[Teoría de la decisión]]

@@ -35,4 +35,4 @@ Sirve para evaluar qué actividades generan mayor retorno relativo por cada hora
 - Obra: On the Principles of Political Economy and Taxation (1817)
 
 ## Relacionados
-[[Adam Smith]] · [[Ventaja comparativa]] · libre-comercio · [[Rendimientos decrecientes]]
+[[Adam Smith]] · [[Ventaja comparativa]] · [[Libre comercio]] · [[Rendimientos decrecientes]]

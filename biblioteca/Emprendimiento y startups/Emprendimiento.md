@@ -35,4 +35,4 @@ Recuerda que la iniciativa comercial requiere disciplina financiera desde el ini
 - Autor: Joseph Schumpeter
 
 ## Relacionados
-innovacion · destruccion-creativa · capital-de-trabajo · prototipo
+[[Innovación]] · [[Destrucción creativa]] · [[Capital de trabajo]] · [[Prototipo]]

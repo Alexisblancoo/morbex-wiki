@@ -34,4 +34,4 @@ Recuerda que la estabilidad de un rubro nunca es permanente y que resulta necesa
 - Autor: Joseph Schumpeter
 
 ## Relacionados
-innovacion · emprendimiento · crecimiento-endogeno · productividad
+[[Innovación]] · [[Emprendimiento]] · [[Crecimiento endógeno]] · [[Productividad]]

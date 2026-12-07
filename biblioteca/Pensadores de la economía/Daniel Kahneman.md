@@ -36,4 +36,4 @@ Ayuda a reconocer sesgos propios al fijar precios, negociar con proveedores o re
 - Obra: Thinking, Fast and Slow (2011)
 
 ## Relacionados
-[[Economía conductual]] · [[Aversión a la pérdida]] · sesgo-de-anclaje · [[Paul Samuelson]]
+[[Economía conductual]] · [[Aversión a la pérdida]] · [[Anclaje]] · [[Paul Samuelson]]

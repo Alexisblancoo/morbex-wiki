@@ -36,4 +36,4 @@ Permite comprender por qué las ventas pueden caer por un freno general del cons
 - Obra: The General Theory of Employment, Interest and Money (1936)
 
 ## Relacionados
-[[Friedrich Hayek]] · [[Milton Friedman]] · demanda-agregada · [[Política fiscal]]
+[[Friedrich Hayek]] · [[Milton Friedman]] · [[Demanda agregada]] · [[Política fiscal]]

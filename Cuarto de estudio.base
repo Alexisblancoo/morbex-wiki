@@ -1,73 +1,70 @@
 filters:
   and:
     - file.inFolder("biblioteca")
-    - 'type != "moc"'
-    - 'id != null'
-
+    - type != "moc"
+    - id != null
 formulas:
-  dias_sin_tocar: '(today() - file.mtime).days'
-
+  dias_sin_tocar: (today() - file.mtime).days
 properties:
   area:
-    displayName: "Área"
+    displayName: Área
   nivel:
-    displayName: "Nivel"
+    displayName: Nivel
   tipo:
-    displayName: "Tipo"
+    displayName: Tipo
   status:
-    displayName: "Estado"
+    displayName: Estado
   formula.dias_sin_tocar:
-    displayName: "Días sin tocar"
-
+    displayName: Días sin tocar
 views:
   - type: table
-    name: "Por área"
+    name: Por área
+    groupBy:
+      property: area
+      direction: ASC
     order:
       - file.name
       - nivel
       - tipo
       - status
+  - type: table
+    name: Para empezar (básico)
+    filters:
+      and:
+        - nivel == "básico"
     groupBy:
       property: area
       direction: ASC
-  - type: table
-    name: "Para empezar (básico)"
-    filters:
-      and:
-        - 'nivel == "básico"'
-    order:
-      - file.name
-      - area
-    groupBy:
-      property: area
-      direction: ASC
-  - type: table
-    name: "Avanzado"
-    filters:
-      and:
-        - 'nivel == "avanzado"'
     order:
       - file.name
       - area
   - type: table
-    name: "Pensadores"
+    name: Avanzado
     filters:
       and:
-        - 'tipo == "pensador"'
+        - nivel == "avanzado"
     order:
       - file.name
       - area
   - type: table
-    name: "Borradores por auditar"
+    name: Pensadores
     filters:
       and:
-        - 'status == "borrador"'
+        - tipo == "pensador"
+    order:
+      - file.name
+      - area
+  - type: table
+    name: Borradores por auditar
+    filters:
+      and:
+        - status == "borrador"
     order:
       - file.name
       - area
       - verificado
   - type: table
-    name: "Para elaborar"
+    name: Para elaborar
     filters:
       and:
         - file.hasTag("estado/elaborar")
@@ -75,7 +72,7 @@ views:
       - file.name
       - area
   - type: table
-    name: "Para esquematizar"
+    name: Para esquematizar
     filters:
       and:
         - file.hasTag("estado/esquematizar")

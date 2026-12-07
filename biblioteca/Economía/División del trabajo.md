@@ -34,4 +34,4 @@ Ayuda a detectar tareas mezcladas que frenan la operación diaria o generan erro
 - Autor: Adam Smith
 
 ## Relacionados
-productividad · mano-invisible · libre-comercio · capital-humano
+[[Productividad]] · [[Mano invisible]] · [[Libre comercio]] · [[Capital humano]]

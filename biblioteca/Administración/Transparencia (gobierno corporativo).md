@@ -31,4 +31,4 @@ Supongamos una empresa familiar agroindustrial en Santa Cruz donde dos hermanos 
 Establecer reportes periódicos simples pero verificables ordena la relación entre socios, facilita el acceso a financiamiento formal y reduce el riesgo de fraudes o sorpresas de caja en la administración diaria.
 
 ## Relacionados
-gobierno-corporativo · control-interno
+[[Gobierno corporativo]] · [[Control interno]]

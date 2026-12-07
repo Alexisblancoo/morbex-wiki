@@ -31,4 +31,4 @@ Supongamos que una tienda en Los Pozos se queda tres días sin un artículo que 
 Ayuda a mirar el costo completo de no tener un artículo, no solo la venta del día. Con esa cuenta, la discusión sobre reservas y plazos se vuelve concreta y se puede priorizar por familia de productos.
 
 ## Relacionados
-[[Nivel de servicio]] · [[Gestión de inventarios (stock de seguridad)]] · [[Punto de pedido]] · [[Tiempo de reposición (lead time)]] · ventas-perdidas
+[[Nivel de servicio]] · [[Gestión de inventarios (stock de seguridad)]] · [[Punto de pedido]] · [[Tiempo de reposición (lead time)]] · [[Ventas perdidas]]

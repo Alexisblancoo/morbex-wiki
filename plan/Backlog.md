@@ -56,7 +56,7 @@ Fuentes del plan: [[Roadmap]], [[debates/2026-12-04 Claude vs Codex - Bolivia au
 - [ ] Guardar las solicitudes (métrica de demanda real) · CC · 1h
 - [x] Texto fijo: método, límites, "no es asesoría, no predecimos" · CC · 0.5h
 - [x] Modo seguro: si falta un dato, no se publica número inventado · CC · 1h
-- [ ] Resumen semanal automático los lunes · CC · 2h
+- [x] Resumen semanal automático los lunes · CC · 2h
 - [ ] Revisión de seguridad (tokens, secretos en Actions) · CX · 1h
 - [ ] Lanzamiento: anunciar en grupos públicos de Facebook/Telegram de comercio cruceño · TÚ · 2h
 
@@ -176,3 +176,95 @@ Ver [[Reporte de mejoras 2026-12-05]] y [[Dossier para bancos]].
 - [ ] Piloto con despachantes de aduana: elegir 1 a 3, ofrecer el widget y la calculadora con la marca de ambos (ver [[2026-12-06 Widgets y ruta B2B2C]])
 - [ ] Calculadora de importación embebible con marca del despachante
 - [ ] Modo inline del bot de Telegram (monto en cualquier chat)
+
+## Libro de movimientos (2026-12-06)
+- [x] Libro en Bs y USD en el bot, con idempotencia, SMS a revisión, CSV/Excel, recibos, presupuesto, resumen y «año en números» · CC
+- [x] /reventa en el bot y en la web (cuarta pestaña) · CC
+- [x] Respaldo diario con restauración probada · CC
+- [x] Auditoría de seguridad del libro (6 arreglos) · CX
+- [ ] Copia de los respaldos fuera del servidor de Oracle (Object Storage gratis, cifrada) · CC · lunes
+- [ ] Probar el parser de SMS con avisos reales de BNB, Mercantil, Unión, BISA y Ganadero (anonimizados por el fundador) · TÚ + CC
+- [ ] Que el resumen semanal del lunes incluya el libro de cada usuario (opcional, con su permiso) · CC
+
+## Piloto (debate 2026-12-06)
+- [x] `/empezar`: primera cuenta en 3 toques
+- [x] `/uso`: retención semanal de invitados (solo comando y día)
+- [x] Precio de reposición guardado por producto + alerta cuando el dólar mueve el margen (`/producto`, `/productos`)
+- [ ] `/semana` personal con los movimientos del usuario
+- [ ] Cobro manual por QR cuando 2+ invitados vuelvan 3 semanas seguidas
+- [x] Apartado «Sectores» (vitrina): /sector en el bot y /sectores en la web. Repuestos, ferretería, agroinsumos. Ver [[2026-12-06 Sectores de MORBEX]]
+- [ ] Piloto manual «10 insumos» (repuestos, ferretería; odontología/laboratorio chico si aparece). Sin datos de pacientes. Ver [[2026-12-06 MORBEX para clínicas y otros sectores]]
+
+## Sectores y precios reales (debate 2026-12-06)
+Ver [[2026-12-06 Sectores, competencia, precios reales y valor]] y [[Precios reales - metodologia]].
+- [x] Sector «Maquinaria pesada y sus repuestos» + `/parada` (máquina parada: esperar o pagar urgente)
+- [x] Esquema único de precios reales (`datos/precios/observaciones.csv`), validador `morbex precios`, `/referencia`
+- [ ] Lunes 8/12: primeras 20–30 observaciones por rubro (repuestos, ferretería, agroinsumos, maquinaria)
+- [ ] Perfiles de rubro con supuestos editables (flete, GA, merma, margen)
+- [ ] Índice semanal de costo por rubro (cuando haya productos publicables)
+- [ ] Comparativa dealer vs alternativo vs P2P
+- [ ] Informe semanal por rubro para reenviar
+- [ ] Revisar con un abogado la publicación de precios agregados antes de abrir `/referencia` a invitados
+
+## Ingeniería y seguridad (debate 2026-12-06)
+Ver [[2026-12-06 Ingenieros y formas de trabajo]] y [[Operacion de MORBEX]].
+- [x] Pruebas de propiedades con Hypothesis (márgenes, parada, formato boliviano, reglas de publicación)
+- [x] Pruebas de fallas: BCB y P2P caídos, dato vencido, arranque sin datos
+- [x] `morbex probar-respaldo` (restaura el último respaldo en un archivo aparte)
+- [x] CI de seguridad: gitleaks, pip-audit, npm audit
+- [x] `instalar.sh`: SSH solo con llave, fail2ban; servicio con tope de memoria
+- [ ] Respaldo fuera de Oracle (Object Storage u otro) + `probar-respaldo` semanal automático
+- [ ] Logs en JSON con `run_id`, sin datos personales
+- [ ] Reintentos con espera y tiempo límite por fuente (BCB, CriptoYa)
+- [ ] Token de Telegram nuevo para producción; 2FA en GitHub y Oracle
+- [ ] Revisar la VM ya creada contra la lista de [[Operacion de MORBEX]]
+- [x] Reintentos con espera y tiempo límite por fuente (BCB, CriptoYa): `fuentes/red.py`
+- [x] `/caja`: «¿Y si el dólar sube antes de pagar?» (prueba de estrés +5/+10/+20 %)
+- [x] `/descartar` anula en vez de borrar (como Alegra)
+- [ ] Instalar REA (`npx rea-agents setup`) en la PC nueva y repetir el análisis con sus herramientas
+- [ ] REA: leer el detalle de monedas de la API de Alegra y la página de facturación de Siigo
+- [x] `/montos`: segmentación de las operaciones del BCB por tamaño (chicas vs grandes)
+- [x] Formularios de control: `/arqueo` (arqueo de caja) y `/control` (lista mensual COSO para pymes)
+- [x] Punto de miles boliviano unificado (`/producto costo 1.250` = mil doscientos cincuenta)
+- [x] README para no técnicos, con diagramas
+- [ ] Medir el JavaScript de la portada web (Alegra carga ~120 KB)
+- [x] `/conciliar`: conciliación bancaria (tránsito, cheques, cargos, abonos; pista del múltiplo de 9)
+- [ ] Segmentación en la web y serie histórica de la brecha chicas vs grandes
+- [x] README corto sin emojis, con banner SVG claro/oscuro (consulta a Codex, Gemini y DeepSeek)
+
+## Respuestas cortas y perfil (debate 2026-12-06)
+Ver [[2026-12-06 Respuestas cortas, perfil y calculos avanzados]].
+- [x] Versión corta + botón «Ver detalle» en los 8 comandos principales
+- [x] `/formato corto|largo` y `/perfil margen monto`
+- [x] Sin emojis en el reporte diario y el resumen semanal
+- [ ] Sensibilidad por variable en `/caja` (dólar, flete, demora, ventas)
+- [ ] Punto de equilibrio de ventas en `/caja`
+- [ ] Acortar el reporte diario con la misma regla
+- [ ] Analizar los 16 videos pendientes (1 de 12358zzz, 15 de Etternitum) en la PC nueva
+
+## Caja, Monte Carlo y web (debate 2026-12-06)
+Ver [[2026-12-06 Monte Carlo, caja en la web y referencias globales]].
+- [x] Sensibilidad por variable en `/caja` («qué pesa más») y punto de equilibrio
+- [x] Monte Carlo del dólar en `/caja` (bot y web), sin tendencia, semilla fija
+- [x] Pestaña web «¿Me alcanza la caja?» con cuadrícula de 100 y barras
+- [x] Recibo del cálculo (imagen o PDF con tasa, fecha, supuestos y enlace BCB): lo pidieron las 3 IAs
+- [x] Guardar los últimos 5 cálculos en el navegador y «repetir con el dólar de hoy»
+- [ ] Botón del bot que abre la web ya llenada (`/cuanto?usd=5000`)
+- [ ] Página «Método y límites» (qué calcula MORBEX, qué no y por qué no pronostica)
+- [x] Libro del diferencial: el usuario anota qué dólar pagó y MORBEX suma lo que le costó la brecha en el año (DeepSeek)
+- [ ] Microlecciones de 3 minutos en la Biblioteca (idea de Bancóldex)
+- [ ] Monte Carlo con plazos propios (anticipo, embarque y llegada) en la web
+
+## Adaptado de competidores (2026-12-06)
+Ver [[2026-12-06 Analisis de competidores y lo que se adapto]].
+- [x] Recibo del cálculo (bot `/recibo` + botón; web imprimir/PDF)
+- [x] Últimos 5 cálculos en el navegador con «Repetir con el dólar de hoy»
+- [x] Libro del diferencial: `/compre` y `/diferencial`
+- [x] `/cotizacion 12,40 5000` (Xe/Fluenccy)
+- [x] Dólar de presupuesto en `/perfil` (Kantox)
+- [ ] Chequeo cambiario de 2 minutos (Xe FX Health Check)
+- [ ] `/cotizacion` y dólar de presupuesto en la web
+- [ ] Repetir REA con Chromium aislado (nunca Edge) en la PC nueva
+- [ ] Arreglar el aviso de lint `set-state-in-effect` en `Calculadora.tsx` (ya estaba antes)
+- [ ] Antes de cada función grande: ronda de preguntas al fundador (Grill Me) y anotar la decisión en Decisiones
+- [x] Radios: el fundador eligió dejar los actuales (2–5 px); /guia actualizada

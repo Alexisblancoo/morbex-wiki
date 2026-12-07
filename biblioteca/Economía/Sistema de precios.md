@@ -35,4 +35,4 @@ Leer las variaciones de precios de proveedores y competidores como señales de e
 - Autor: Friedrich Hayek
 
 ## Relacionados
-oferta-y-demanda · mano-invisible · inflacion · tipo-de-cambio
+[[Oferta y demanda]] · [[Mano invisible]] · [[Inflación]] · [[Tipo de cambio]]

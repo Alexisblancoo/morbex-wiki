@@ -31,4 +31,4 @@ Supongamos un importador de repuestos en La Ramada que paga a sus proveedores de
 Permite calcular el costo efectivo de mercadería importada, fletes y servicios externos en moneda local. Seguir la brecha entre cotización de referencia y costo real de reposición ayuda a fijar precios sin descapitalizar el inventario.
 
 ## Relacionados
-tipo-de-cambio-real · cobertura-cambiaria · balanza-de-pagos · sistema-de-precios
+[[Tipo de cambio real]] · [[Cobertura cambiaria]] · [[Balanza de pagos]] · [[Sistema de precios]]

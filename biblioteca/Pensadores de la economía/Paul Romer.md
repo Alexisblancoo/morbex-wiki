@@ -36,4 +36,4 @@ Invita a diferenciar entre comprar activos físicos que se desgastan y crear con
 - Obra: The Origins of Endogenous Growth (1994)
 
 ## Relacionados
-[[Joseph Schumpeter]] · [[Crecimiento endógeno]] · capital-humano · innovacion
+[[Joseph Schumpeter]] · [[Crecimiento endógeno]] · [[Capital humano]] · [[Innovación]]

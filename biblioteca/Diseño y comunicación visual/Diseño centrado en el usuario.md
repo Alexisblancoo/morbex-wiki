@@ -37,4 +37,4 @@ Ayuda a pensar qué decisiones de una tienda, un catálogo o un formulario se pu
 - Obra: Usability Engineering (1993)
 
 ## Relacionados
-[[Accesibilidad visual]] · [[Producto mínimo viable]] · prototipo · [[Jerarquía visual]]
+[[Accesibilidad visual]] · [[Producto mínimo viable]] · [[Prototipo]] · [[Jerarquía visual]]

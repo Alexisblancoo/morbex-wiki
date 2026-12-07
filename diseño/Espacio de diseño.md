@@ -10,6 +10,10 @@ cssclasses: [page-blueprint, pen-white]
 
 Aquí se diseña la **web de MORBEX** junto con el fundador, antes de pasarla a Figma y a código. **No se publica nada** sin su aprobación.
 
+## Biblioteca y referencias (2026-12-06)
+- **Biblioteca de diseño:** [[Mapa - Diseño gráfico]] (29 fichas: color, tipografía, duotono, grabado, imprenta, cartel), [[Mapa - Diseño web e interfaces]] (29: UX, sistemas de diseño, WCAG, Core Web Vitals, movimiento) y [[Mapa - Historia del arte y del diseño]] (26: de Gutenberg y Durero a Müller-Brockmann y Vignelli). Revisadas por Codex, que corrigió 8 errores.
+- **Referencias:** [[Referencias - estudios WebGL tipo Active Theory]] (24 sitios verificados, técnicas que sirven y técnicas que no) y [[Referencias - carteles de la carpeta diseño]] (31 carteles del escritorio del fundador, agrupados por técnica, solo para estudio).
+
 ## Pintura principal de MORBEX (decisión del fundador, 2026-12-05)
 ![[attachments/diseno/obras/stasiak-senor-del-mundo.jpg|360]]
 ***Alegoría de Satanás (Señor del mundo)***, **Ludwik Stasiak**, hacia 1900. Óleo sobre lienzo, Museo Nacional de Cracovia. **Dominio público**: Stasiak murió en 1924. [Ficha en Commons](https://commons.wikimedia.org/wiki/File:Stasiak,_Ludwik_(1858-1924)_-_Alegory_of_Satan_(Lord_of_the_World)_-_MNK_II-b-3252_-_National_Museum_Krak%C3%B3w.jpg), en alta resolución (2982 × 4000). La encontró el fundador en el video «Si el Diablo existe, tiene esta cara», del canal @Etternitum.
@@ -88,3 +92,15 @@ La sacó el código de 8 obras (Martin, Cole, Goya, Cabanel, Massys, Retzsch):
 1. ~~El fundador elige~~: elegida la **mezcla A + B**.
 2. Claude arma la portada en **Figma**, que está conectado.
 3. Se revisa y se pasa a código. La web queda privada hasta que el producto esté sólido.
+
+## Lo que enseñan los videos (Gemini, 29 analizados, 2026-12-07)
+Notas completas: [[Videos - Arteologos]] (15/15), [[Videos - 12358zzz]] (14/15) y [[Videos - Etternitum]] (pendientes; el video principal está en [[Etternitum - Si el Diablo existe]]).
+
+Lo que se repite en casi todos:
+1. **Negro profundo y claroscuro cálido** (ocres, tierra, un solo acento). *Ya lo usamos* en la portada y en el cierre con Rembrandt.
+2. **Serif editorial blanca, frases cortas.** *Ya lo usamos* en titulares y citas.
+3. **Ficha de museo mínima** («Título / Autor, año»), en una esquina y sin recuadro. *Ya lo usamos* en las cartelas.
+4. **Zoom casi imperceptible** sobre el óleo. *En la web lo descartamos* (se traba en celulares baratos); sirve para videos y redes de MORBEX.
+5. **Color puntual solo para alertas**: todo sobrio y un único color cuando algo pide atención. *Idea nueva*: aplicarlo al «🔎 Para revisar» y a las alertas de la web.
+6. **Ficha bilateral**: el cuadro a la izquierda y la tesis financiera a la derecha. *Idea nueva*: así se pueden presentar las fichas de la Biblioteca en la web.
+7. **Capítulos breves** que van de la excusa del dueño de la pyme («después ordeno mis números») a una acción concreta. *Idea nueva* para los textos del bot y de la web.

@@ -31,4 +31,4 @@ Un importador de repuestos en Santa Cruz calcula el margen con una función que 
 Ayuda a identificar reglas repetidas y a exigir que cada una tenga una definición única, entradas claras y un resultado comprobable antes de usarla en varios reportes.
 
 ## Relacionados
-[[Variable y tipo de dato]] · [[Prueba automatizada]] · reproducibilidad
+[[Variable y tipo de dato]] · [[Prueba automatizada]] · [[Reproducibilidad y trazabilidad de cálculos]]

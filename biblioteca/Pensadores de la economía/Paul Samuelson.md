@@ -35,4 +35,4 @@ Ayuda a contrastar lo que los clientes declaran en encuestas informales con lo q
 - Obra: Economics: An Introductory Analysis (1948)
 
 ## Relacionados
-[[Alfred Marshall]] · [[John Maynard Keynes]] · [[Bienes públicos]] · preferencia-revelada
+[[Alfred Marshall]] · [[John Maynard Keynes]] · [[Bienes públicos]] · [[Preferencia revelada]]

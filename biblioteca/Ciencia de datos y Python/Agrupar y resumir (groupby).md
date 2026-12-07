@@ -35,4 +35,4 @@ Ayuda a formular preguntas por categoría, sucursal o período, y a comprobar qu
 - Obra: The Split-Apply-Combine Strategy for Data Analysis (2011)
 
 ## Relacionados
-[[DataFrame]] · [[Biblioteca pandas]] · [[Visualización de datos]] · serie-de-tiempo
+[[DataFrame]] · [[Biblioteca pandas]] · [[Visualización de datos]] · [[Series de tiempo]]

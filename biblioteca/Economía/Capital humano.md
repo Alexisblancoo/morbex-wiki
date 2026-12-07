@@ -35,4 +35,4 @@ Documentar procedimientos y capacitar al personal reduce errores costosos, merma
 - Autor: Gary Becker
 
 ## Relacionados
-productividad · crecimiento-endogeno · division-del-trabajo
+[[Productividad]] · [[Crecimiento endógeno]] · [[División del trabajo]]

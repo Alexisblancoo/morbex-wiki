@@ -35,4 +35,4 @@ Comprender qué valor percibe cada segmento de clientes ayuda a estructurar pres
 - Autor: Alfred Marshall
 
 ## Relacionados
-oferta-y-demanda · teoria-del-consumidor · elasticidad-precio-de-la-demanda · preferencia-revelada
+[[Oferta y demanda]] · [[Teoría del consumidor]] · [[Elasticidad precio de la demanda]] · [[Preferencia revelada]]

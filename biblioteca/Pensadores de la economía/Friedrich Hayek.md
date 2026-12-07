@@ -36,4 +36,4 @@ Invita a leer los movimientos de precios, márgenes y plazos de entrega como se�
 - Obra: The Constitution of Liberty (1960)
 
 ## Relacionados
-[[John Maynard Keynes]] · sistema-de-precios · [[Ciclo económico]] · [[Adam Smith]]
+[[John Maynard Keynes]] · [[Sistema de precios]] · [[Ciclo económico]] · [[Adam Smith]]

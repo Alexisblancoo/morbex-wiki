@@ -31,4 +31,4 @@ Supongamos un puesto de artículos escolares y papelería en Los Pozos que agota
 Registrar consultas no atendidas y medir días sin inventario en artículos clave permite ver la demanda real más allá de las ventas facturadas. Ajustar puntos de reposición evita perder clientes habituales y ventas cruzadas por falta de stock.
 
 ## Relacionados
-quiebre-de-stock · capital-de-trabajo · costo-de-oportunidad
+[[Quiebre de stock]] · [[Capital de trabajo]] · [[Costo de oportunidad]]

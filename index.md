@@ -21,11 +21,13 @@ tags: [index, moc]
 - [[Nicho - candidatos]]: matriz de nichos → propuesto: Bolivia/Santa Cruz
 - [[Bolivia - contexto cambiario]]: régimen flexible desde el 29-jun-2026, TCO vs P2P, regulación
 - [[Competencia]]: webs de cotización existentes y el hueco
+- [[Operacion de MORBEX]]: qué hacer cuando algo falla y lista de seguridad del servidor
 - [[Viabilidad economica]]: costos, precios, punto de equilibrio
 - [[Riesgos y legal]]: regulación, alucinaciones, datos
 
 ## Técnico
 - [[Arquitectura]]: flujo de datos y stack
+- [[Arquitectura y MORBEX - lecciones]]: qué tomamos de Le Corbusier, Ando, Barragán y de la ingeniería de software (compiladores, autómatas, agentes de IA)
 - [[Metodologia]]: cómo se calcula cada número (para mostrar afuera)
 - [[Fuentes de datos]]: BCB (✅ implementado), Binance P2P, bancos, INE
 - [[Canales de entrega]]: por qué un bot, Telegram vs WhatsApp vs web vs email

@@ -37,4 +37,4 @@ Ayuda a pensar la relación entre dueños, gerentes y terceros antes de que surj
 - Obra: Report of the Committee on the Financial Aspects of Corporate Governance (1992)
 
 ## Relacionados
-[[Auditoría interna]] · [[Control interno]] · [[Cumplimiento normativo (compliance)]] · transparencia
+[[Auditoría interna]] · [[Control interno]] · [[Cumplimiento normativo (compliance)]] · [[Transparencia (gobierno corporativo)]]

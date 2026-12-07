@@ -1,13 +1,11 @@
 formulas:
-  dias: '(today() - file.mtime).days'
-
+  dias: (today() - file.mtime).days
 properties:
   formula.dias:
-    displayName: "Días desde el último cambio"
-
+    displayName: Días desde el último cambio
 views:
   - type: table
-    name: "Inbox por procesar"
+    name: Inbox por procesar
     filters:
       and:
         - file.inFolder("inbox")
@@ -15,31 +13,31 @@ views:
       - file.name
       - formula.dias
   - type: table
-    name: "Ideas listas para revisar"
+    name: Ideas listas para revisar
     filters:
       and:
         - file.inFolder("ideas")
-        - 'type == "idea"'
-        - 'estado == "reposo"'
-        - 'date(revisar_desde) <= today()'
+        - type == "idea"
+        - estado == "reposo"
+        - date(revisar_desde) <= today()
     order:
       - file.name
       - origen
   - type: table
-    name: "Diario de la semana"
+    name: Diario de la semana
     filters:
       and:
         - file.inFolder("diario")
-        - '(today() - file.mtime).days <= 7'
+        - (today() - file.mtime).days <= 7
     order:
       - file.name
   - type: table
-    name: "Editado esta semana"
+    name: Editado esta semana
     filters:
       and:
-        - '(today() - file.mtime).days <= 7'
+        - (today() - file.mtime).days <= 7
         - '!file.inFolder("diario")'
-        - 'file.ext == "md"'
+        - file.ext == "md"
     order:
       - file.name
       - file.folder

@@ -34,4 +34,4 @@ Enfoca la mejora continua en problemas medibles: mermas, tiempos de espera, cost
 - Autor: Joseph Schumpeter
 
 ## Relacionados
-destruccion-creativa · emprendimiento · prototipo · crecimiento-endogeno
+[[Destrucción creativa]] · [[Emprendimiento]] · [[Prototipo]] · [[Crecimiento endógeno]]

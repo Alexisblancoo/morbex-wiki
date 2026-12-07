@@ -1,1 +1,6 @@
 .stfolder/
+# estado de la ventana de Obsidian (cambia en cada PC)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.trash/
+.DS_Store

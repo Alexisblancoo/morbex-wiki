@@ -31,4 +31,4 @@ Supongamos una empresa agroindustrial en Santa Cruz que planea lanzar frascos de
 Probar una muestra pequeña o una versión piloto con clientes reales antes de ordenar producción masiva o compras grandes reduce pérdidas por defectos de diseño, empaque o usabilidad.
 
 ## Relacionados
-diseno-centrado-en-el-usuario · innovacion · emprendimiento
+[[Diseño centrado en el usuario]] · [[Innovación]] · [[Emprendimiento]]

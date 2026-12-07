@@ -36,4 +36,4 @@ Sirve para recordar que competir únicamente bajando precios tiene límites cuan
 - Obra: History of Economic Analysis (1954)
 
 ## Relacionados
-destruccion-creativa · [[Paul Romer]] · innovacion · emprendimiento
+[[Destrucción creativa]] · [[Paul Romer]] · [[Innovación]] · [[Emprendimiento]]
