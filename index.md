@@ -43,6 +43,7 @@ tags: [index, moc]
 - [[Lo que necesitamos]]: qué tienes, qué falta y qué no hace falta
 - [[Aprendizaje]]: ruta para aprender
 - [[Decisiones]]: registro de decisiones
+- [[Equipo de IAs - quién hace qué]]: oficio de cada IA (nube y locales), reglas y plantillas para pedirle tareas
 - [[Syncthing iPhone]]: vault en `C:/MORBEX_wiki` sincronizado con el iPhone
 
 ## Debates
