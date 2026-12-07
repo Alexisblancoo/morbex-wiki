@@ -63,3 +63,6 @@ Todo quedó anotado en `code/webapp/DESIGN.md`, sección 12.
   - Se tomó el momento de DeepSeek, **«la vela prende»**: la pintura arranca en penumbra y la luz se abre desde la llama, una sola vez.
   - Se mantienen el título «Mire los números antes de moverse.» y la cita de Quevedo.
   - El botón ahora es «Calcular mi pago», con el aviso de que el bot es por invitación.
+
+## Seguimiento
+- [[debates/2026-12-07 Imagen del cierre y revision de mejoras]]: se queda Rembrandt en el cierre; la web ya no dice «hoy» con un dato vencido.

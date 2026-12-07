@@ -1,6 +1,6 @@
 ---
 type: debate
-status: cerrado
+status: decidido
 created: 2026-12-07
 tags: [debate, web, diseno]
 ---
