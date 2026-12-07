@@ -23,7 +23,7 @@ tags: [debate, web, diseno]
 | «Verificado hoy» decía «hoy» aunque el BCB no hubiera publicado | DeepSeek y Gemini | **Corregido.** `calidad.al_dia()` compara la vigencia del BCB con la fecha de hoy. Si ya venció, dice «Último dato del BCB … vigente hasta el …» y no usa azul. Tiene pruebas |
 | Acceso a las calculadoras en 1 clic desde la portada | Gemini | Ya estaba: botón «Calcular mi pago» en la portada |
 | La luz del cierre se despega de la vela en el celular | Gemini | Corregido con el mismo punto en la imagen y en la luz |
-| Dos botones de pausa confunden (cinta y general) | DeepSeek | Pendiente: decidirá el fundador |
-| La cinta que corre parece de bolsa o cripto | Gemini | Pendiente: decidirá el fundador (alternativa: barra fija de 4 celdas) |
-| Quevedo compite con el botón del cierre | Gemini | Pendiente |
+| Dos botones de pausa confunden (cinta y general) | DeepSeek | **Decidido:** queda solo «Pausar movimiento»; la cinta sigue corriendo |
+| La cinta que corre parece de bolsa o cripto | Gemini | **Decidido por el fundador:** la cinta sigue corriendo |
+| Quevedo compite con el botón del cierre | Gemini | **Hecho:** más chico y debajo del botón |
 | Hora del corte junto a «Verificado» | Codex y DeepSeek | Idea para después |
