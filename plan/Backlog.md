@@ -193,6 +193,7 @@ Ver [[Reporte de mejoras 2026-12-05]] y [[Dossier para bancos]].
 - [ ] `/semana` personal con los movimientos del usuario
 - [ ] Cobro manual por QR cuando 2+ invitados vuelvan 3 semanas seguidas
 - [x] Apartado «Sectores» (vitrina): /sector en el bot y /sectores en la web. Repuestos, ferretería, agroinsumos. Ver [[2026-12-06 Sectores de MORBEX]]
+- [x] Rubros nuevos: dentistas, llantas, celulares; agro mejorado; guion por rubro. Ver [[2026-12-08 Nuevos rubros y guiones por sector]]
 - [ ] Piloto manual «10 insumos» (repuestos, ferretería; odontología/laboratorio chico si aparece). Sin datos de pacientes. Ver [[2026-12-06 MORBEX para clínicas y otros sectores]]
 
 ## Sectores y precios reales (debate 2026-12-06)
