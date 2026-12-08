@@ -274,3 +274,5 @@ Ver [[2026-12-06 Analisis de competidores y lo que se adapto]].
 - [ ] /health + logs JSON sin datos sensibles + respaldos probados en Oracle
 - [ ] Cálculo de costo por hectárea (dosis × área × precio) para agro
 - [ ] Validar con datos inventados el caso «distribuidora de insumos dentales»
+- [x] Selector de rubros en /sectores (una ficha a la vez), sin duplicado, multimercado como 8.º rubro. Ver [[2026-12-08 Selector de rubros y multimercado]]
+- [ ] Multimercado: importar lista de productos desde Excel/CSV para cargar cientos de una vez
