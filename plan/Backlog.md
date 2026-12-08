@@ -269,3 +269,8 @@ Ver [[2026-12-06 Analisis de competidores y lo que se adapto]].
 - [ ] Arreglar el aviso de lint `set-state-in-effect` en `Calculadora.tsx` (ya estaba antes)
 - [ ] Antes de cada función grande: ronda de preguntas al fundador (Grill Me) y anotar la decisión en Decisiones
 - [x] Radios: el fundador eligió dejar los actuales (2–5 px); /guia actualizada
+- [x] Arquitectura: paridad bot/API, aislamiento por chat_id, contrato OpenAPI, esquema de sectores. Ver [[2026-12-08 Arquitectura, agro y salud con 7 IAs]]
+- [ ] Partir bot/respuestas.py por comando (un handler por vez, con test de regresión)
+- [ ] /health + logs JSON sin datos sensibles + respaldos probados en Oracle
+- [ ] Cálculo de costo por hectárea (dosis × área × precio) para agro
+- [ ] Validar con datos inventados el caso «distribuidora de insumos dentales»
