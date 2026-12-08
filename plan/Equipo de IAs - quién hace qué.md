@@ -16,8 +16,9 @@ MORBEX funciona como un equipo pequeño. Claude Code es el jefe de obra, cada IA
 | **OpenCode + DeepSeek v4.1 flash** | Nube, gratis | Albañil. Pruebas, fichas de la Biblioteca, cambios en 1 o 2 archivos, borradores largos | Decisiones de arquitectura o de diseño |
 | **OpenCode + GLM / Qwen nube** | Nube | Albañil de reserva cuando DeepSeek falla o se satura | Lo mismo que DeepSeek |
 | **Gemini** (agy, neon medium) | Nube | Ojos. Ve videos de YouTube (uno por vez), lee capturas y pinturas, revisa la web como la vería una persona | Datos privados o secretos |
-| **Mistral Vibe** | Nube | Tercera opinión y scripts. Shell y despliegue en Oracle (bash, systemd), documentación; reemplaza a Codex cuando se queda sin cuota | Cálculos financieros |
-| **Pi** (agente mínimo) | Local | La "carcasa" para los Qwen locales: un agente simple que trabaja en la terminal con un modelo de tu PC. Todavía no está instalado | Tareas que necesitan internet |
+| **Mistral Vibe** (GLM 5.3 flash, gratis) | Nube | Tercera opinión y revisor de diffs; scripts de shell y despliegue en Oracle (bash, systemd). Reemplaza a Codex cuando se queda sin cuota. Se usa con `vibe --prompt-file archivo.txt --max-price 0` | Cálculos financieros |
+| **Pi** (Kimi K2.7 por OpenRouter) | Nube / local | Programador de reserva con Kimi y, en la PC nueva, la carcasa para los Qwen locales. **Kimi necesita crédito en OpenRouter** (hoy da error 402). Mientras tanto sirve con un modelo gratis (`--model openrouter/nvidia/nemotron-3-ultra-550b-a55b:free`), pero hay que verificar lo que dice: el 8/12 inventó una cita | Datos privados (va a la nube) |
+| **Hermes Agent** | Nube (OpenRouter) | Agente con herramientas y memoria; candidato a correr 24/7 en el servidor Oracle (tareas programadas, vigilar fuentes). **Necesita crédito en OpenRouter** (hoy da error 402) | Hasta tener crédito o un modelo gratis configurado |
 | **Qwen 3.8 27B** (local) | PC nueva | Caja fuerte. Todo lo que tenga **datos privados**: libro de movimientos, SMS del banco, precios reales de comercios. Nada de eso sale a la nube | Diseño o código grande: es más lento |
 | **Qwen 3.8 9B** (local) | PC nueva | Ayudante rápido. Etiquetar y enlazar notas, resumir `raw/`, revisar el frontmatter, inventar mensajes de prueba para el bot | Razonamiento difícil |
 
@@ -50,7 +51,8 @@ MORBEX funciona como un equipo pequeño. Claude Code es el jefe de obra, cada IA
 | Instalar Ollama o LM Studio | PC nueva | Para correr los Qwen locales |
 | Bajar Qwen 3.8 9B | PC nueva | En 4 bits pesa unos 6 GB. Necesita una gráfica de 8 GB o 16 GB de RAM |
 | Bajar Qwen 3.8 27B | PC nueva | En 4 bits pesa unos 17 GB. Necesita una gráfica de 24 GB, o 32 GB de RAM y paciencia (en CPU es lento) |
-| Instalar Pi | PC nueva | Para que los Qwen trabajen como agentes en la terminal |
+| Crédito en OpenRouter (unos USD 5) | Cuenta | Activa Kimi K2.7 en Pi y Hermes. Sin crédito, las dos usan solo modelos gratis |
+| Conectar Pi a los Qwen | PC nueva | Pi ya está instalado (v1.8). Falta apuntarlo a Ollama |
 | Ramas por IA | Repo | Ramas `ia/…` y Claude integra |
 | Evaluaciones del bot | Repo | 50 mensajes reales con la orden esperada (ver [[wiki/Arquitectura y MORBEX - lecciones]]); sirven para comparar modelos con números y no a ojo |
 

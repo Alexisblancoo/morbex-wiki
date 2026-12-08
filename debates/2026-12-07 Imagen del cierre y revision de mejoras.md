@@ -27,3 +27,6 @@ tags: [debate, web, diseno]
 | La cinta que corre parece de bolsa o cripto | Gemini | **Decidido por el fundador:** la cinta sigue corriendo |
 | Quevedo compite con el botón del cierre | Gemini | **Hecho:** más chico y debajo del botón |
 | Hora del corte junto a «Verificado» | Codex y DeepSeek | Idea para después |
+
+## Seguimiento
+- [[debates/2026-12-08 Cierre con Caravaggio y arquitectura de la portada]]: Caravaggio reemplaza a Rembrandt en el cierre.
