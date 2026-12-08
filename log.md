@@ -99,3 +99,4 @@ Solo se agregan líneas, nunca se borran. Formato: `- AAAA-MM-DD · agente · qu
 - 2026-12-07 · Claude Code · Código y bóveda subidos a GitHub (repo privado morbex-wiki), con script de instalación para otra PC en code/instalar/; plan del equipo de IAs en plan/.
 - 2026-12-07 · Claude Code · Debate de la imagen del cierre: se queda Rembrandt (3 de 3). Luz anclada a la llama. «Verificado hoy» ya no miente si el BCB no publicó (calidad.al_dia + pruebas).
 - 2026-12-08 · Claude Code · Cierre con Caravaggio (El martirio de San Mateo, alta resolución), portada que explica qué es MORBEX, «Cómo funciona» en 3 pasos y Preguntas dentro de Promesas. Opinaron 5 IAs (primera ronda con Vibe/GLM y Pi).
+- 2026-12-08 · Claude Code · Cierre explorable: 5 puntos de detalle verificados por Codex y Gemini, linterna con el mouse, colores en variables (Hallmark: 0 fallas en el cierre). Arreglos de título de portada, celular y tablet.
